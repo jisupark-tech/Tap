@@ -1,0 +1,38 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4220b0c
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TicketsBarView__OnDestroy(Code_Views_TicketsBarView *__this,void *method)
+
+{
+  DG_Tweening_Sequence *tween;
+  DG_Tweening_Tween *tween_00;
+  UnityEngine_UI_Button_ButtonClickedEvent *__this_00;
+  
+  tween = __this->_sequence;
+  if (tween != (DG_Tweening_Sequence *)0x0) {
+    Code_Extensions_TweenExtensions__KillTween((DG_Tweening_Tween *)tween,0);
+  }
+  __this->_sequence = (DG_Tweening_Sequence *)0x0;
+  Il2CppCodeGenWriteBarrier(&__this->_sequence);
+  tween_00 = __this->_glowTween;
+  if (tween_00 != (DG_Tweening_Tween *)0x0) {
+    Code_Extensions_TweenExtensions__KillTween(tween_00,0);
+  }
+  __this->_glowTween = (DG_Tweening_Tween *)0x0;
+  Il2CppCodeGenWriteBarrier(&__this->_glowTween);
+  if (__this->_button == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_00 = __this->_button->m_OnClick;
+  if (__this_00 == (UnityEngine_UI_Button_ButtonClickedEvent *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Events_UnityEventBase__RemoveAllListeners
+            ((UnityEngine_Events_UnityEventBase *)__this_00,(void *)0x0);
+  return;
+}
+

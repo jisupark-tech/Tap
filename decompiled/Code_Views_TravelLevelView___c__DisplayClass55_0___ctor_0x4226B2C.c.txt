@@ -1,0 +1,13 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4226b2c
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TravelLevelView___c__DisplayClass55_0___ctor
+          (Code_Views_TravelLevelView___c__DisplayClass55_0 *__this,void *method)
+
+{
+  System_Object___ctor((System_Object *)__this);
+  return;
+}
+

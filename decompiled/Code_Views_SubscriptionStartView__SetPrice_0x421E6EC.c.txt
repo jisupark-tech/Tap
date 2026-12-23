@@ -1,0 +1,14 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421e6ec
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_SubscriptionStartView__SetPrice
+          (Code_Views_SubscriptionStartView *__this,System_String *priceString,void *method)
+
+{
+  __this->_priceString = priceString;
+  Il2CppCodeGenWriteBarrier(&__this->_priceString);
+  return;
+}
+

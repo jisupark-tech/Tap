@@ -1,0 +1,12 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421f69c
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TextOutlineColor__Awake(Code_Views_TextOutlineColor *__this,void *method)
+
+{
+  Code_Extensions_TextExtensions__SetOutlineColor(__this->Text,__this->Color);
+  return;
+}
+

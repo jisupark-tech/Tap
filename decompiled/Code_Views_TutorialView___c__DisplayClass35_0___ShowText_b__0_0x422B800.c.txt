@@ -1,0 +1,17 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422b800
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialView___c__DisplayClass35_0___ShowText_b__0
+          (Code_Views_TutorialView___c__DisplayClass35_0 *__this,void *method)
+
+{
+  if (__this->promise == (RSG_Promise *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  RSG_Promise__Resolve(__this->promise);
+  return;
+}
+

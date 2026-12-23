@@ -1,0 +1,28 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x42216ec
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TileRushCardView__UpdateTime
+          (Code_Views_TileRushCardView *__this,System_String *timer,void *method)
+
+{
+  System_String *pSVar1;
+  TMPro_TextMeshProUGUI *pTVar2;
+  
+  if (cRam05cf4f40 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&StringLiteral__sprite_1__);
+    cRam05cf4f40 = '\x01';
+  }
+  pTVar2 = __this->_timer;
+  pSVar1 = System_String__Concat(StringLiteral__sprite_1__,timer);
+  if (pTVar2 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+                    /* WARNING: Could not recover jumptable at 0x04221764. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*pTVar2->klass->vtable[0x42].methodPtr)(pTVar2,pSVar1,pTVar2->klass->vtable[0x42].method);
+  return;
+}
+

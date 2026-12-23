@@ -1,0 +1,72 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421f4c8
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TermsView__OnPointerClick
+          (Code_Views_TermsView *__this,UnityEngine_EventSystems_PointerEventData *eventData,
+          void *method)
+
+{
+  UnityEngine_Camera *camera;
+  uint uVar1;
+  TMPro_TMP_TextInfo *pTVar2;
+  System_String *url;
+  Il2CppArray *pIVar3;
+  TMPro_TextMeshProUGUI *text;
+  UnityEngine_Vector3 position;
+  TMPro_TMP_LinkInfo TStack_40;
+  
+  if (cRam05cf4f2a == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Application_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&TMPro_TMP_TextUtilities_TypeInfo);
+    cRam05cf4f2a = '\x01';
+  }
+  TStack_40.hashCode = *(int *)((undefined1  [16])0x0 + (undefined1  [16])0x4);
+  TStack_40.linkIdFirstCharacterIndex = *(int *)((undefined1  [16])0x0 + (undefined1  [16])0x8);
+  TStack_40.linkID = *(Il2CppArray **)((undefined1  [16])0x0 + (undefined1  [16])0xc);
+  text = __this->_termsText;
+  TStack_40.textComponent = (TMPro_TMP_Text *)0x0;
+  TStack_40.linkIdLength = 0;
+  TStack_40.linkTextfirstCharacterIndex = TStack_40.hashCode;
+  TStack_40.linkTextLength = TStack_40.linkIdFirstCharacterIndex;
+  if (eventData == (UnityEngine_EventSystems_PointerEventData *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  camera = UnityEngine_EventSystems_PointerEventData__get_pressEventCamera(eventData);
+  if (TMPro_TMP_TextUtilities_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(TMPro_TMP_TextUtilities_TypeInfo);
+  }
+  position.z = 0.0;
+  position.x = (eventData->_position_k__BackingField).x;
+  position.y = (eventData->_position_k__BackingField).y;
+  uVar1 = TMPro_TMP_TextUtilities__FindIntersectingLink((TMPro_TMP_Text *)text,position,camera);
+  if (__this->_termsText == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pTVar2 = TMPro_TMP_Text__get_textInfo((TMPro_TMP_Text *)__this->_termsText);
+  if (pTVar2 == (TMPro_TMP_TextInfo *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pIVar3 = pTVar2->linkInfo;
+  if (((pIVar3 != (Il2CppArray *)0x0) && (-1 < (int)uVar1)) &&
+     ((int)uVar1 < (int)pIVar3->max_length)) {
+    if (pIVar3->max_length <= uVar1) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_index_out_of_range_exception();
+    }
+    memmove(&TStack_40,(int)pIVar3 + uVar1 * 0x1c + 0x10,0x1c);
+    url = TMPro_TMP_LinkInfo__GetLinkID(&TStack_40);
+    if (UnityEngine_Application_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_runtime_class_init(UnityEngine_Application_TypeInfo);
+    }
+    UnityEngine_Application__OpenURL(url);
+  }
+  return;
+}
+

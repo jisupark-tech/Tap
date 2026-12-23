@@ -1,0 +1,117 @@
+Using inspector 2026.2+6df17addf07dfde5f030f356e36ae8a679b42b31
+SUCCESS:  SignalR initialized!
+Setting image base to 0x0
+Processing binary
+Finding relocations
+Processing relocations (6%)
+Processing relocations (14%)
+Processing relocations (26%)
+Processing relocations (37%)
+Processing relocations (49%)
+Processing relocations (59%)
+Processing relocations (67%)
+Processing relocations (74%)
+Processing relocations (82%)
+Processing relocations (88%)
+Processing relocations (97%)
+Processed 801327 relocations
+SUCCESS:  Loaded binary from 
+D:\TapGallery\extracted\config.armeabi_v7a\lib\armeabi-v7a\libil2cpp.so
+Processing metadata
+SUCCESS:  Loaded metadata 
+(v39.0-TypeDefinitionIndex2_GenericContainerIndex2_TypeIndex4_ParameterIndex4) 
+from 
+D:\TapGallery\extracted\com.tap.gallery\assets\bin\Data\Managed\Metadata\global-
+metadata.dat
+Container format: ELF
+Container endianness: Little
+Architecture word size: 32-bit
+Instruction set: ARM
+Global offset: 0x0000000000000000
+Symbol table(s) found with 2710 entries
+No matches in symbol table
+Searching for binary metadata
+Required structures acquired from data heuristics
+CodeRegistration struct found at 0x000000000587EF24 (file offset 0x0587AF24)
+MetadataRegistration struct found at 0x00000000059D1A60 (file offset 0x059CDA60)
+Analyzing IL2CPP data for ELF/ARM image
+IL2CPP binary version 
+39.0-TypeDefinitionIndex2_GenericContainerIndex2_TypeIndex4_ParameterIndex4
+Building .NET type model for ELF/ARM image
+No exact match for IL2CPP APIs found in binary - IL2CPP API availability in C++ 
+project will be partial
+SUCCESS:  Successfully loaded IL2CPP 
+(v39.0-TypeDefinitionIndex2_GenericContainerIndex2_TypeIndex4_ParameterIndex4) 
+data!
+Selected Unity version(s) 2023.2.0 - 6000.6.0a6 (types: 106.1.0 - 6000.6.0a6, 
+APIs: 2023.2.0+)
+Warning: selected version 6000.3.0b1 (metadata version 106.1) does not match 
+metadata version 
+39.0-TypeDefinitionIndex2_GenericContainerIndex2_TypeIndex4_ParameterIndex4.
+Building application model for Unity 6000.3.0b1/GCC
+Writing C++ types
+Writing disassembler metadata
+Generating .NET dummy assemblies
+Preparing UnityEngine.UIElementsModule.dll
+Preparing YooKassa.gRPC.dll
+Populating pallete.core.dll
+Populating mscorlib.dll
+Populating UnityEngine.UIElementsModule.dll
+Populating Unity.RenderPipelines.Core.Runtime.dll
+Populating System.Xml.dll
+Populating System.dll
+Populating Unity.RenderPipelines.Universal.Runtime.dll
+Populating Newtonsoft.Json.dll
+Populating Grpc.Core.dll
+Populating System.Core.dll
+Populating Unity.Burst.dll
+Populating UserProfile.gRPC.dll
+Populating YooKassa.gRPC.dll
+Populating Unity.ResourceManager.dll
+Populating AppMetrica.dll
+Populating UnityEngine.AudioModule.dll
+Populating UnityEngine.TextCoreFontEngineModule.dll
+Populating UnityEngine.SpriteShapeModule.dll
+Generating pallete.core.dll
+Generating mscorlib.dll
+Generating UnityEngine.UIElementsModule.dll
+Generating Unity.RenderPipelines.Core.Runtime.dll
+Generating System.Xml.dll
+Generating UnityEngine.CoreModule.dll
+Generating System.dll
+Generating Unity.RenderPipelines.Universal.Runtime.dll
+Generating Unity.Mathematics.dll
+Generating System.Data.dll
+Generating Grpc.Core.dll
+Generating Unity.TextMeshPro.dll
+Generating Unity.Purchasing.dll
+Generating Unity.Burst.dll
+Generating Unity.Purchasing.Stores.dll
+Generating UnityEngine.UI.dll
+Generating Unity.RenderPipelines.GPUDriven.Runtime.dll
+Generating com.azur.altpayments.grpc.dll
+Generating Facebook.Unity.dll
+Generating Sirenix.Utilities.dll
+Generating UnityEngine.IMGUIModule.dll
+Generating Sirenix.OdinInspector.Attributes.dll
+Generating Unity.UnifiedRayTracing.Runtime.dll
+Generating UnityEngine.dll
+Generating Firebase.Auth.dll
+Generating UCM.dll
+Generating MaxSdk.Scripts.dll
+Generating Unity.Purchasing.LiveContentAdapterService.dll
+Generating AFPSCounter.Runtime.dll
+Generating Firebase.Storage.dll
+Generating Unity.Purchasing.WebshopService.dll
+Generating UnityEngine.AudioModule.dll
+Generating System.Drawing.dll
+Generating RSG.Promise.dll
+Generating Firebase.Crashlytics.dll
+Generating UnityEngine.XRModule.dll
+Generating UnityEngine.VideoModule.dll
+Generating UnityEngine.VFXModule.dll
+Generating UnityEngine.UnityWebRequestAssetBundleModule.dll
+Generating GoogleMobileAds.Core.dll
+Generating DesperateDevs.Logging.dll
+Generating __Generated
+SUCCESS:  Export finished

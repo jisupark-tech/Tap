@@ -1,0 +1,37 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421bd0c
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_SubscriptionPopupAdsFirstView__remove_OnClose
+          (Code_Views_SubscriptionPopupAdsFirstView *__this,System_Action *value,void *method)
+
+{
+  System_Action *source;
+  System_Delegate *obj;
+  System_Action *pSVar1;
+  System_Delegate *value_00;
+  bool bVar2;
+  
+  if (cRam05cf4efe == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&System_Action_TypeInfo);
+    cRam05cf4efe = '\x01';
+  }
+  source = __this->OnClose;
+  while( true ) {
+    obj = System_Delegate__Remove((System_Delegate *)source,(System_Delegate *)value);
+    value_00 = (System_Delegate *)0x0;
+    if ((obj != (System_Delegate *)0x0) && (value_00 = obj, obj->klass != System_Action_TypeInfo))
+    break;
+    pSVar1 = il2cpp__icalls__mscorlib__System__Threading__Interlocked__CompareExchange_T
+                       (&__this->OnClose,value_00,source);
+    bVar2 = pSVar1 == source;
+    source = pSVar1;
+    if (bVar2) {
+      return;
+    }
+  }
+                    /* WARNING: Subroutine does not return */
+  RaiseInvalidCastException(obj,System_Action_TypeInfo);
+}
+

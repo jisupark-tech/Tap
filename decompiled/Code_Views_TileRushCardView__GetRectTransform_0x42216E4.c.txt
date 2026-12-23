@@ -1,0 +1,11 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x42216e4
+// Exception landing pads: processed.
+
+UnityEngine_RectTransform * __stdcall_softfp
+Code_Views_TileRushCardView__GetRectTransform(Code_Views_TileRushCardView *__this,void *method)
+
+{
+  return __this->_rectTransform;
+}
+

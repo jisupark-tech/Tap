@@ -1,0 +1,16 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4220ba0
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TicketsBarView__TogglePlus(Code_Views_TicketsBarView *__this,bool32 active,void *method)
+
+{
+  if (__this->_plusGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_plusGo,active);
+  return;
+}
+

@@ -1,0 +1,106 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422ab08
+// Exception landing pads: processed.
+
+RSG_IPromise * __stdcall_softfp
+Code_Views_TutorialView__ShowText
+          (Code_Views_TutorialView *__this,System_String *text,float screenHeightPercent,bool32 dark
+          ,void *method)
+
+{
+  System_Object *__this_00;
+  Il2CppClass *__this_01;
+  DG_Tweening_Tween *pDVar1;
+  UnityEngine_GameObject *__this_02;
+  DG_Tweening_Core_TweenerCore_3 *t;
+  DG_Tweening_TweenCallback *__this_03;
+  UnityEngine_Transform *pUVar2;
+  UnityEngine_Rect aUStack_48 [2];
+  
+  if (cRam05cf4f99 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&RSG_Promise_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Rect_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_TweenCallback_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_DG_Tweening_TweenSettingsExtensions__OnComplete<TweenerCore_3<Vector3,_Vector3,_VectorOptions>>
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_Code_Views_TutorialView_<>c__DisplayClass35_0_<ShowText>b__0);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Code_Views_TutorialView___c__DisplayClass35_0_TypeInfo);
+    cRam05cf4f99 = '\x01';
+  }
+  __this_00 = il2cpp_codegen_object_new(Code_Views_TutorialView___c__DisplayClass35_0_TypeInfo);
+  System_Object___ctor(__this_00);
+  __this_01 = il2cpp_codegen_object_new(RSG_Promise_TypeInfo);
+  RSG_Promise___ctor((RSG_Promise *)__this_01);
+  if (__this_00 == (System_Object *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_00[1].klass = __this_01;
+  Il2CppCodeGenWriteBarrier(__this_00 + 1);
+  pDVar1 = __this->_textTween;
+  if (pDVar1 != (DG_Tweening_Tween *)0x0) {
+    DG_Tweening_TweenExtensions__Kill(pDVar1,0);
+  }
+  Code_Views_TutorialView__SetColor(__this,dark);
+  if (__this->_textRt == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__get_rect(aUStack_48,__this->_textRt);
+  if (UnityEngine_Rect_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(UnityEngine_Rect_TypeInfo);
+  }
+  if (__this->_textRt == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__set_anchoredPosition
+            (__this->_textRt,
+             (UnityEngine_Vector2)
+             ((ulonglong)(uint)(aUStack_48[0].m_Height * 0.5 + screenHeightPercent * 2436.0) << 0x20
+             ),(void *)0x0);
+  pUVar2 = (UnityEngine_Transform *)__this->_textRt;
+  if (cRam05ceaae7 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+    cRam05ceaae7 = '\x01';
+  }
+  if (pUVar2 == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Transform__set_localScale
+            (pUVar2,UnityEngine_Vector3_TypeInfo->static_fields->zeroVector);
+  Code_Extensions_LocalizationExtensions__SetTranslation(__this->_text,text);
+  if ((UnityEngine_Component *)__this->_textRt == (UnityEngine_Component *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_02 = UnityEngine_Component__get_gameObject((UnityEngine_Component *)__this->_textRt);
+  if (__this_02 == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this_02,1);
+  pUVar2 = (UnityEngine_Transform *)__this->_textRt;
+  if (cRam05ceaae5 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+    cRam05ceaae5 = '\x01';
+  }
+  t = DG_Tweening_ShortcutExtensions__DOScale
+                (pUVar2,UnityEngine_Vector3_TypeInfo->static_fields->oneVector,__this->_duration);
+  __this_03 = il2cpp_codegen_object_new(DG_Tweening_TweenCallback_TypeInfo);
+  DG_Tweening_TweenCallback___ctor
+            (__this_03,__this_00,Method_Code_Views_TutorialView_<>c__DisplayClass35_0_<ShowText>b__0
+             ,(void *)0x0);
+  pDVar1 = (DG_Tweening_Tween *)
+           DG_Tweening_TweenSettingsExtensions__OnComplete<Object>((System_Object *)t,__this_03);
+  __this->_textTween = pDVar1;
+  Il2CppCodeGenWriteBarrier(&__this->_textTween);
+  return (RSG_IPromise *)__this_00[1].klass;
+}
+

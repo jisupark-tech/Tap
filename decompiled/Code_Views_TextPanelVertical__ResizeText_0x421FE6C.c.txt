@@ -1,0 +1,63 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421fe6c
+// Exception landing pads: processed.
+
+/* IL2CPP hidden argument `MethodInfo* method` is never read by this body: dropped from the
+   signature so callers do not show the stale register passed in it
+   (Tools/RecoverMappedFunctions.java). */
+
+void __stdcall_softfp Code_Views_TextPanelVertical__ResizeText(Code_Views_TextPanelVertical *__this)
+
+{
+  byte bVar1;
+  TMPro_TextMeshProUGUI *pTVar3;
+  UnityEngine_RectTransform *pUVar4;
+  float fVar5;
+  UnityEngine_Vector2 value;
+  UnityEngine_Vector2 value_00;
+  UnityEngine_Vector2 aUStack_28 [3];
+  float fVar2;
+  
+  pTVar3 = __this->Text;
+  if (pTVar3 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (*pTVar3->klass->vtable[0x6a].methodPtr)(pTVar3,0,0,pTVar3->klass->vtable[0x6a].method);
+  pTVar3 = __this->Text;
+  if (pTVar3 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  bVar1 = (*pTVar3->klass->vtable[0x55].methodPtr)(pTVar3,pTVar3->klass->vtable[0x55].method);
+  fVar2 = (float)(uint)bVar1;
+  if (__this->UseMaxHeight != false) {
+    if (__this->MaxTextHeight < fVar2) {
+      fVar2 = __this->MaxTextHeight;
+    }
+  }
+  fVar5 = fVar2 + __this->PanelNoTextSize;
+  if ((__this->UseMinTotalHeight != false) && (fVar5 < __this->MinTotalHeight)) {
+    fVar5 = __this->MinTotalHeight;
+  }
+  pUVar4 = __this->TextRect;
+  if (pUVar4 != (UnityEngine_RectTransform *)0x0) {
+    UnityEngine_RectTransform__get_sizeDelta(aUStack_28,pUVar4);
+    value.y = fVar2;
+    value.x = aUStack_28[0].x;
+    UnityEngine_RectTransform__set_sizeDelta(pUVar4,value,(void *)0x0);
+    pUVar4 = __this->PanelRectTransform;
+    if (pUVar4 != (UnityEngine_RectTransform *)0x0) {
+      UnityEngine_RectTransform__get_sizeDelta(aUStack_28,pUVar4);
+      value_00.y = fVar5;
+      value_00.x = aUStack_28[0].x;
+      UnityEngine_RectTransform__set_sizeDelta(pUVar4,value_00,(void *)0x0);
+      return;
+    }
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+                    /* WARNING: Subroutine does not return */
+  il2cpp_codegen_raise_null_reference_exception();
+}
+

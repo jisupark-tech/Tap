@@ -1,0 +1,16 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421ee8c
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TabMainButton__SetIsActive(Code_Views_TabMainButton *__this,bool32 isActive,void *method)
+
+{
+  if (__this->_gameObject == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_gameObject,isActive);
+  return;
+}
+

@@ -1,0 +1,90 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4221000
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TileRushAnimView__Setup
+          (Code_Views_TileRushAnimView *__this,int tilesAmount,int coinsAmount,void *method)
+
+{
+  System_String *pSVar1;
+  DG_Tweening_Core_TweenerCore_3 *pDVar2;
+  TMPro_TextMeshProUGUI *pTVar3;
+  UnityEngine_RectTransform *__this_00;
+  float fVar4;
+  float fVar5;
+  UnityEngine_Vector2 value;
+  System_Int32 SStack_28;
+  System_Int32 SStack_24;
+  
+  SStack_28.m_value = coinsAmount;
+  SStack_24.m_value = tilesAmount;
+  if (cRam05cf4f3b == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_DG_Tweening_TweenSettingsExtensions__SetLoops<TweenerCore_3<Quaternion,_Vector3,_QuaternionOptions>>
+              );
+    cRam05cf4f3b = '\x01';
+  }
+  pTVar3 = __this->_amountText;
+  fVar5 = 0.0;
+  pSVar1 = System_Int32__ToString(&SStack_24);
+  if (pTVar3 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (*pTVar3->klass->vtable[0x42].methodPtr)(pTVar3,pSVar1,pTVar3->klass->vtable[0x42].method);
+  DG_Tweening_ShortcutExtensions__DOKill
+            ((UnityEngine_Component *)__this->_raysTilesRect,0,(void *)0x0);
+  pDVar2 = DG_Tweening_ShortcutExtensions__DORotate
+                     ((UnityEngine_Transform *)__this->_raysTilesRect,
+                      (UnityEngine_Vector3)(ZEXT412(0xc3b40000) << 0x40),7.0,1);
+  DG_Tweening_TweenSettingsExtensions__SetLoops<Object>
+            ((System_Object *)pDVar2,-1,
+             Method_DG_Tweening_TweenSettingsExtensions__SetLoops<TweenerCore_3<Quaternion,_Vector3,_QuaternionOptions>>
+            );
+  __this_00 = __this->TileRect;
+  if (coinsAmount < 1) {
+    if (cRam05ceaae3 == '\0') {
+      il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector2_TypeInfo);
+      cRam05ceaae3 = '\x01';
+    }
+    fVar4 = (UnityEngine_Vector2_TypeInfo->static_fields->zeroVector).x;
+    fVar5 = (UnityEngine_Vector2_TypeInfo->static_fields->zeroVector).y;
+  }
+  else {
+    fVar4 = -200.0;
+  }
+  if (__this_00 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  value.y = fVar5;
+  value.x = fVar4;
+  UnityEngine_RectTransform__set_anchoredPosition(__this_00,value,(void *)0x0);
+  if (__this->_coinsGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_coinsGo,(uint)(0 < coinsAmount));
+  if (0 < coinsAmount) {
+    pTVar3 = __this->_coinsAmountText;
+    pSVar1 = System_Int32__ToString(&SStack_28);
+    if (pTVar3 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    (*pTVar3->klass->vtable[0x42].methodPtr)(pTVar3,pSVar1,pTVar3->klass->vtable[0x42].method);
+    DG_Tweening_ShortcutExtensions__DOKill
+              ((UnityEngine_Component *)__this->_raysCoinsRect,0,(void *)0x0);
+    pDVar2 = DG_Tweening_ShortcutExtensions__DORotate
+                       ((UnityEngine_Transform *)__this->_raysCoinsRect,
+                        (UnityEngine_Vector3)(ZEXT412(0xc3b40000) << 0x40),7.0,1);
+    DG_Tweening_TweenSettingsExtensions__SetLoops<Object>
+              ((System_Object *)pDVar2,-1,
+               Method_DG_Tweening_TweenSettingsExtensions__SetLoops<TweenerCore_3<Quaternion,_Vector3,_QuaternionOptions>>
+              );
+  }
+  return;
+}
+

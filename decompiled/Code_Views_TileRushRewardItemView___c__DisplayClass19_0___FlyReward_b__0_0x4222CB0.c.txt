@@ -1,0 +1,44 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4222cb0
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TileRushRewardItemView___c__DisplayClass19_0___FlyReward_b__0
+          (Code_Views_TileRushRewardItemView___c__DisplayClass19_0 *__this,void *method)
+
+{
+  Code_Views_TileRushRewardItemView *pCVar1;
+  UnityEngine_Transform *__this_00;
+  UnityEngine_Vector3 value;
+  
+  if (__this->__4__this == (Code_Views_TileRushRewardItemView *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_00 = (UnityEngine_Transform *)__this->__4__this->_rectTransform;
+  if (__this_00 == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Transform__SetParent(__this_00,(UnityEngine_Transform *)__this->initParent);
+  pCVar1 = __this->__4__this;
+  if (pCVar1 == (Code_Views_TileRushRewardItemView *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  if ((UnityEngine_Transform *)pCVar1->_rectTransform == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  value.z = 0.0;
+  value.x = (pCVar1->_savedPosition).x;
+  value.y = (pCVar1->_savedPosition).y;
+  UnityEngine_Transform__set_position((UnityEngine_Transform *)pCVar1->_rectTransform,value);
+  if (__this->promise == (RSG_Promise *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  RSG_Promise__Resolve(__this->promise);
+  return;
+}
+

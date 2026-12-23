@@ -1,0 +1,45 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422ae54
+// Exception landing pads: processed.
+
+/* IL2CPP hidden argument `MethodInfo* method` is never read by this body: dropped from the
+   signature so callers do not show the stale register passed in it
+   (Tools/RecoverMappedFunctions.java). */
+
+void __stdcall_softfp Code_Views_TutorialView__SetColor(Code_Views_TutorialView *__this,bool32 dark)
+
+{
+  bool32 value;
+  UnityEngine_UI_Image *pUVar1;
+  
+  pUVar1 = __this->_bgDark;
+  if (dark == 0) {
+    if (pUVar1 == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_Behaviour__set_enabled((UnityEngine_Behaviour *)pUVar1,0);
+    pUVar1 = __this->_bgLight;
+    if (pUVar1 == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    value = 1;
+  }
+  else {
+    if (pUVar1 == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_Behaviour__set_enabled((UnityEngine_Behaviour *)pUVar1,1);
+    pUVar1 = __this->_bgLight;
+    if (pUVar1 == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    value = 0;
+  }
+  UnityEngine_Behaviour__set_enabled((UnityEngine_Behaviour *)pUVar1,value);
+  return;
+}
+

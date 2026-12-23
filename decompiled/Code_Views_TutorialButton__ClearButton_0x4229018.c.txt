@@ -1,0 +1,50 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4229018
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialButton__ClearButton(Code_Views_TutorialButton *__this,void *method)
+
+{
+  bool bVar1;
+  UnityEngine_Events_UnityAction *__this_00;
+  UnityEngine_UI_Button **p;
+  UnityEngine_Events_UnityEvent *__this_01;
+  
+  if (cRam05cf4f8f == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Object_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&Method_Code_Views_TutorialButton_InvokeOnClick);
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Events_UnityAction_TypeInfo);
+    cRam05cf4f8f = '\x01';
+  }
+  p = &__this->_targetButton;
+  if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+  }
+  bVar1 = UnityEngine_Object__op_Equality
+                    ((UnityEngine_Object *)*p,(UnityEngine_Object *)0x0,(void *)0x0);
+  if (bVar1) {
+    return;
+  }
+  __this->OnAdditionalClick = (System_Action *)0x0;
+  Il2CppCodeGenWriteBarrier(&__this->OnAdditionalClick);
+  if (__this->_targetButton == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_01 = (UnityEngine_Events_UnityEvent *)__this->_targetButton->m_OnClick;
+  __this_00 = il2cpp_codegen_object_new(UnityEngine_Events_UnityAction_TypeInfo);
+  UnityEngine_Events_UnityAction___ctor
+            (__this_00,(System_Object *)__this,Method_Code_Views_TutorialButton_InvokeOnClick,
+             (void *)0x0);
+  if (__this_01 == (UnityEngine_Events_UnityEvent *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Events_UnityEvent__RemoveListener(__this_01,__this_00);
+  *p = (UnityEngine_UI_Button *)0x0;
+  Il2CppCodeGenWriteBarrier(p);
+  return;
+}
+

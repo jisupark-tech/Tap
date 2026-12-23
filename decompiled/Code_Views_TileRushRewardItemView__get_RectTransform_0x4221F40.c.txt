@@ -1,0 +1,12 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4221f40
+// Exception landing pads: processed.
+
+UnityEngine_RectTransform * __stdcall_softfp
+Code_Views_TileRushRewardItemView__get_RectTransform
+          (Code_Views_TileRushRewardItemView *__this,void *method)
+
+{
+  return __this->_rectTransform;
+}
+

@@ -1,0 +1,29 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422b7a8
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialView___c__DisplayClass34_0___HideTap_b__0
+          (Code_Views_TutorialView___c__DisplayClass34_0 *__this,void *method)
+
+{
+  UnityEngine_GameObject *__this_00;
+  
+  if (__this->__4__this == (Code_Views_TutorialView *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_00 = __this->__4__this->_tapGo;
+  if (__this_00 == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this_00,0);
+  if (__this->promise == (RSG_Promise *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  RSG_Promise__Resolve(__this->promise);
+  return;
+}
+

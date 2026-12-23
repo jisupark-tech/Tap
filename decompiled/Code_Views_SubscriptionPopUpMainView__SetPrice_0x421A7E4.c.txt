@@ -1,0 +1,70 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421a7e4
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_SubscriptionPopUpMainView__SetPrice
+          (Code_Views_SubscriptionPopUpMainView *__this,System_String *price,
+          System_String *weekPrice,int index,void *method)
+
+{
+  Code_Views_SubscriptionDescriptionItemView *__this_00;
+  Code_Views_SubscriptionDescriptionVerticalItemView *__this_01;
+  
+  if (cRam05cf4ef1 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_System_Collections_Generic_List_1<SubscriptionDescriptionVerticalItemView>__get_Count
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_System_Collections_Generic_List_1<SubscriptionDescriptionItemView>__get_Count
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_System_Collections_Generic_List_1<SubscriptionDescriptionVerticalItemView>__get_Item
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_System_Collections_Generic_List_1<SubscriptionDescriptionItemView>__get_Item)
+    ;
+    cRam05cf4ef1 = '\x01';
+  }
+  if (__this->_descriptionViews == (System_Collections_Generic_List_1 *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  if (index < __this->_descriptionViews->_size) {
+    if (__this->_descriptionViews == (System_Collections_Generic_List_1 *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    __this_00 = (Code_Views_SubscriptionDescriptionItemView *)
+                System_Collections_Generic_List_1<Object>__get_Item(__this->_descriptionViews,index)
+    ;
+    if (__this_00 == (Code_Views_SubscriptionDescriptionItemView *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    Code_Views_SubscriptionDescriptionItemView__SetPriceText(__this_00,price);
+  }
+  if (__this->_descriptionVerticalViews == (System_Collections_Generic_List_1 *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  if (index < __this->_descriptionVerticalViews->_size) {
+    if (__this->_descriptionVerticalViews == (System_Collections_Generic_List_1 *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    __this_01 = (Code_Views_SubscriptionDescriptionVerticalItemView *)
+                System_Collections_Generic_List_1<Object>__get_Item
+                          (__this->_descriptionVerticalViews,index);
+    if (__this_01 == (Code_Views_SubscriptionDescriptionVerticalItemView *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    Code_Views_SubscriptionDescriptionVerticalItemView__SetPriceTexts(__this_01,price,weekPrice);
+    return;
+  }
+  return;
+}
+

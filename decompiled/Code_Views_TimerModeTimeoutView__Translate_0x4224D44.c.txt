@@ -1,0 +1,52 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4224d44
+// Exception landing pads: processed.
+
+/* IL2CPP hidden argument `MethodInfo* method` is never read by this body: dropped from the
+   signature so callers do not show the stale register passed in it
+   (Tools/RecoverMappedFunctions.java). */
+
+void __stdcall_softfp
+Code_Views_TimerModeTimeoutView__Translate(Code_Views_TimerModeTimeoutView *__this)
+
+{
+  System_String *pSVar1;
+  System_String *pSVar2;
+  TMPro_TextMeshProUGUI *pTVar3;
+  
+  if (cRam05cf4f61 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&Code_Utils_TmpSpriteIds_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&StringLiteral_1);
+    cRam05cf4f61 = '\x01';
+  }
+  Code_Extensions_LocalizationExtensions__SetTranslation(__this->_titleText,__this->_titleTerm);
+  Code_Extensions_LocalizationExtensions__SetTranslation
+            (__this->_adButtonText,__this->_adButtonTerm);
+  pSVar1 = Code_Extensions_LocalizationExtensions__GetTranslation(__this->_adButtonTerm);
+  pTVar3 = __this->_adButtonText;
+  if (__this->_isTicket == false) {
+    if (Code_Utils_TmpSpriteIds_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_runtime_class_init(Code_Utils_TmpSpriteIds_TypeInfo);
+    }
+    pSVar2 = Code_Utils_TmpSpriteIds__GetSpriteText(4);
+    pSVar1 = System_String__Concat(pSVar2,pSVar1);
+  }
+  else {
+    if (Code_Utils_TmpSpriteIds_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_runtime_class_init(Code_Utils_TmpSpriteIds_TypeInfo);
+    }
+    pSVar2 = Code_Utils_TmpSpriteIds__GetSpriteText(2);
+    pSVar1 = System_String__Concat(pSVar1,pSVar2,StringLiteral_1);
+  }
+  if (pTVar3 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+                    /* WARNING: Could not recover jumptable at 0x04224e54. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*pTVar3->klass->vtable[0x42].methodPtr)(pTVar3,pSVar1,pTVar3->klass->vtable[0x42].method);
+  return;
+}
+

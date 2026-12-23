@@ -1,0 +1,22 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4220ef4
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TicketsBarView__SetTickets
+          (Code_Views_TicketsBarView *__this,System_String *coins,void *method)
+
+{
+  TMPro_TextMeshProUGUI *pTVar1;
+  
+  pTVar1 = __this->_amountText;
+  if (pTVar1 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+                    /* WARNING: Could not recover jumptable at 0x04220f24. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*pTVar1->klass->vtable[0x42].methodPtr)(pTVar1,coins,pTVar1->klass->vtable[0x42].method);
+  return;
+}
+

@@ -1,0 +1,12 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421e0c4
+// Exception landing pads: processed.
+
+Code_Views_SubscriptionBonusLayout * __stdcall_softfp
+Code_Views_SubscriptionStartView__get_BonusLayout
+          (Code_Views_SubscriptionStartView *__this,void *method)
+
+{
+  return __this->_bonusLayout;
+}
+

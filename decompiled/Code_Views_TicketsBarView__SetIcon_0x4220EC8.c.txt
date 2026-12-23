@@ -1,0 +1,17 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4220ec8
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TicketsBarView__SetIcon
+          (Code_Views_TicketsBarView *__this,UnityEngine_Sprite *icon,void *method)
+
+{
+  if (__this->_icon == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_UI_Image__set_sprite(__this->_icon,icon);
+  return;
+}
+

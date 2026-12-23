@@ -1,0 +1,39 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4228c94
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialButton__OnPointerDown
+          (Code_Views_TutorialButton *__this,UnityEngine_EventSystems_PointerEventData *eventData,
+          void *method)
+
+{
+  bool bVar1;
+  UnityEngine_UI_Button *pUVar2;
+  
+  if (cRam05cf4f8a == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Object_TypeInfo);
+    cRam05cf4f8a = '\x01';
+  }
+  UnityEngine_UI_Selectable__OnPointerDown((UnityEngine_UI_Selectable *)__this,eventData);
+  if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+  }
+  bVar1 = UnityEngine_Object__op_Inequality
+                    ((UnityEngine_Object *)__this->_targetButton,(UnityEngine_Object *)0x0,
+                     (void *)0x0);
+  if (!bVar1) {
+    return;
+  }
+  pUVar2 = __this->_targetButton;
+  if (pUVar2 == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+                    /* WARNING: Could not recover jumptable at 0x04228d38. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*pUVar2->klass->vtable[0x20].methodPtr)(pUVar2,eventData,pUVar2->klass->vtable[0x20].method);
+  return;
+}
+

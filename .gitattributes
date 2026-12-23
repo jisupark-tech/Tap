@@ -1,0 +1,9 @@
+# Preserve the original bytes of the analysis outputs on all platforms.
+* -text
+*.xapk filter=lfs diff=lfs merge=lfs -text
+*.gbf filter=lfs diff=lfs merge=lfs -text
+libil2cpp.so filter=lfs diff=lfs merge=lfs -text
+il2cpp.json filter=lfs diff=lfs merge=lfs -text
+il2cpp.h filter=lfs diff=lfs merge=lfs -text
+il2cpp_usages.json filter=lfs diff=lfs merge=lfs -text
+/usages_test.json filter=lfs diff=lfs merge=lfs -text

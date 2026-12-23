@@ -1,0 +1,91 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x42273ec
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialBoosterView__Setup
+          (Code_Views_TutorialBoosterView *__this,UnityEngine_Sprite *sprite,
+          System_String *titleTerm,System_String *descriptionTerm,System_String *claimTerm,
+          float rewardScaleDelay,float punchScale,float punchScaleDuration,
+          float defaultScaleDuration,void *method)
+
+{
+  UnityEngine_Vector2 value;
+  UnityEngine_Transform *pUVar1;
+  
+  if (__this->_rewardIcon == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_UI_Image__set_sprite(__this->_rewardIcon,sprite);
+  __this->_titleTerm = titleTerm;
+  Il2CppCodeGenWriteBarrier(&__this->_titleTerm);
+  __this->_descriptionTerm = descriptionTerm;
+  Il2CppCodeGenWriteBarrier(&__this->_descriptionTerm);
+  __this->_claimTerm = claimTerm;
+  Il2CppCodeGenWriteBarrier(&__this->_claimTerm);
+  __this->_rewardScaleDelay = rewardScaleDelay;
+  __this->_punchScale = punchScale;
+  __this->_punchScaleDuration = punchScaleDuration;
+  __this->_defaultScaleDuration = defaultScaleDuration;
+  if ((UnityEngine_Transform *)__this->_rewardRect == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Transform__SetParent
+            ((UnityEngine_Transform *)__this->_rewardRect,
+             (UnityEngine_Transform *)__this->_rewardRectParent);
+  value.x = (__this->_rewardDefaultPos).x;
+  value.y = (__this->_rewardDefaultPos).y;
+  if (__this->_rewardRect == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__set_anchoredPosition(__this->_rewardRect,value,(void *)0x0);
+  DG_Tweening_DOTweenModuleUI__DOFade(__this->_bg,__this->_bgAlpha,0.0);
+  pUVar1 = (UnityEngine_Transform *)__this->_rewardRect;
+  if (cRam05ceaae7 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+    cRam05ceaae7 = '\x01';
+  }
+  if (pUVar1 == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Transform__set_localScale
+            (pUVar1,UnityEngine_Vector3_TypeInfo->static_fields->zeroVector);
+  pUVar1 = (UnityEngine_Transform *)__this->_scaleRect;
+  if (cRam05ceaae5 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+    cRam05ceaae5 = '\x01';
+  }
+  if (pUVar1 == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Transform__set_localScale
+            (pUVar1,UnityEngine_Vector3_TypeInfo->static_fields->oneVector);
+  if (__this->_fadeCanvas == (UnityEngine_CanvasGroup *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_CanvasGroup__set_alpha(__this->_fadeCanvas,1.0);
+  if (__this->_fadeCanvas == (UnityEngine_CanvasGroup *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_CanvasGroup__set_interactable(__this->_fadeCanvas,1);
+  if (__this->_fadeCanvas == (UnityEngine_CanvasGroup *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_CanvasGroup__set_blocksRaycasts(__this->_fadeCanvas,1);
+  if (__this->_rewardGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_rewardGo,1);
+  Code_Views_TutorialBoosterView__Translate(__this);
+  return;
+}
+

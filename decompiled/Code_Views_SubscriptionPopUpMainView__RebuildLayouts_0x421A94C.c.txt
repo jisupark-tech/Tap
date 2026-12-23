@@ -1,0 +1,60 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421a94c
+// Exception landing pads: processed.
+
+/* IL2CPP hidden argument `MethodInfo* method` is never read by this body: dropped from the
+   signature so callers do not show the stale register passed in it
+   (Tools/RecoverMappedFunctions.java). */
+
+void __stdcall_softfp
+Code_Views_SubscriptionPopUpMainView__RebuildLayouts(Code_Views_SubscriptionPopUpMainView *__this)
+
+{
+  UnityEngine_RectTransform *__this_00;
+  float fVar1;
+  UnityEngine_Vector2 value;
+  UnityEngine_Vector2 aUStack_20 [2];
+  
+  Code_Extensions_LayoutExtensions__RebuildForSure
+            (__this->_horizontalPlansLayout,__this->_horizontalPlansTransform,1,(void *)0x0);
+  Code_Extensions_LayoutExtensions__RebuildForSure
+            (__this->_verticalPlansLayout,__this->_verticalPlansTransform,1,(void *)0x0);
+  Code_Extensions_LayoutExtensions__RebuildForSure
+            (__this->_bottomHorizontalLayout,__this->_bottomHorizontalTransform,1,(void *)0x0);
+  if (__this->_bonusLayout == (Code_Views_SubscriptionBonusLayout *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  Code_Views_SubscriptionBonusLayout__Rebuild(__this->_bonusLayout);
+  Code_Extensions_LayoutExtensions__RebuildForSure
+            ((UnityEngine_UI_LayoutGroup *)__this->_verticalLayout,__this->_verticalTransform,1,
+             (void *)0x0);
+  if (__this->_verticalTransform == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__get_sizeDelta(aUStack_20,__this->_verticalTransform);
+  fVar1 = aUStack_20[0].y - __this->_maxVerticalGroupHeight;
+  if (0.0 < fVar1) {
+    __this_00 = __this->_scrollRt;
+    if (__this_00 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_RectTransform__get_sizeDelta(aUStack_20,__this_00);
+    if (__this->_scrollRt == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_RectTransform__get_sizeDelta(aUStack_20,__this->_scrollRt);
+    if (__this_00 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    value.y = aUStack_20[0].y - fVar1;
+    value.x = aUStack_20[0].x;
+    UnityEngine_RectTransform__set_sizeDelta(__this_00,value,(void *)0x0);
+  }
+  return;
+}
+

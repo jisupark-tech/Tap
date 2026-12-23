@@ -1,0 +1,25 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4226644
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TravelLevelView__SetState
+          (Code_Views_TravelLevelView *__this,bool32 isCompleted,void *method)
+
+{
+  if (__this->_showSequence != (DG_Tweening_Sequence *)0x0) {
+    return;
+  }
+  if (__this->_maskGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_maskGo,isCompleted);
+  if (__this->_lockedIconGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_lockedIconGo,isCompleted ^ 1);
+  return;
+}
+

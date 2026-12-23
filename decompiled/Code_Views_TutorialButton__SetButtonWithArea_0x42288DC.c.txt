@@ -1,0 +1,62 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x42288dc
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialButton__SetButtonWithArea
+          (Code_Views_TutorialButton *__this,UnityEngine_UI_Button *button,void *method)
+
+{
+  UnityEngine_Vector2 sizeDelta;
+  UnityEngine_Vector3 position;
+  float fVar1;
+  UnityEngine_RectTransform *__this_00;
+  UnityEngine_Transform *__this_01;
+  void *in_stack_ffffffc8;
+  UnityEngine_Rect UStack_30;
+  
+  if (cRam05cf4f86 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_UnityEngine_Component__GetComponent<RectTransform>);
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Rect_TypeInfo);
+    cRam05cf4f86 = '\x01';
+  }
+  __this->_targetButton = button;
+  Il2CppCodeGenWriteBarrier(&__this->_targetButton);
+  if (button == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_00 = (UnityEngine_RectTransform *)
+              UnityEngine_Component__GetComponent<Object>
+                        ((UnityEngine_Component *)button,
+                         Method_UnityEngine_Component__GetComponent<RectTransform>);
+  if (__this_00 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__get_rect(&UStack_30,__this_00);
+  fVar1 = UStack_30.m_Width;
+  if (button == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_01 = UnityEngine_Component__get_transform((UnityEngine_Component *)button);
+  if (__this_01 == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Transform__get_position((UnityEngine_Vector3 *)&UStack_30,__this_01);
+  position.z = UStack_30.m_Width;
+  position.x = UStack_30.m_XMin;
+  position.y = UStack_30.m_YMin;
+  if (UnityEngine_Rect_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(UnityEngine_Rect_TypeInfo);
+  }
+  sizeDelta.y = UStack_30.m_Height;
+  sizeDelta.x = fVar1;
+  Code_Views_TutorialButton__SetClickableArea(__this,position,sizeDelta,in_stack_ffffffc8);
+  return;
+}
+

@@ -1,0 +1,11 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4220868
+// Exception landing pads: processed.
+
+Il2CppArray * __stdcall_softfp
+Code_Views_TicketViewsContainer__get_Views(Code_Views_TicketViewsContainer *__this,void *method)
+
+{
+  return __this->_views;
+}
+

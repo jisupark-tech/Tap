@@ -1,0 +1,51 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422822c
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialBoosterView___ShowView_b__32_0
+          (Code_Views_TutorialBoosterView *__this,void *method)
+
+{
+  DG_Tweening_Core_TweenerCore_3 *t;
+  System_Object *pSVar1;
+  DG_Tweening_Tween *pDVar2;
+  
+  if (cRam05cf4f7e == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_DG_Tweening_TweenSettingsExtensions__SetEase<TweenerCore_3<Quaternion,_Vector3,_QuaternionOptions>>
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_DG_Tweening_TweenSettingsExtensions__SetLoops<TweenerCore_3<Quaternion,_Vector3,_QuaternionOptions>>
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_DG_Tweening_TweenSettingsExtensions__SetRelative<TweenerCore_3<Quaternion,_Vector3,_QuaternionOptions>>
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_DG_Tweening_TweenSettingsExtensions__SetUpdate<TweenerCore_3<Quaternion,_Vector3,_QuaternionOptions>>
+              );
+    cRam05cf4f7e = '\x01';
+  }
+  t = DG_Tweening_ShortcutExtensions__DOLocalRotate
+                ((UnityEngine_Transform *)__this->_raysTransform,
+                 (UnityEngine_Vector3)(ZEXT412(0xc3b40000) << 0x40),12.0,1);
+  pSVar1 = DG_Tweening_TweenSettingsExtensions__SetRelative<Object>
+                     ((System_Object *)t,1,
+                      Method_DG_Tweening_TweenSettingsExtensions__SetRelative<TweenerCore_3<Quaternion,_Vector3,_QuaternionOptions>>
+                     );
+  pSVar1 = DG_Tweening_TweenSettingsExtensions__SetEase<Object>(pSVar1,1);
+  pSVar1 = DG_Tweening_TweenSettingsExtensions__SetUpdate<Object>(pSVar1,1);
+  pDVar2 = (DG_Tweening_Tween *)
+           DG_Tweening_TweenSettingsExtensions__SetLoops<Object>
+                     (pSVar1,-1,
+                      Method_DG_Tweening_TweenSettingsExtensions__SetLoops<TweenerCore_3<Quaternion,_Vector3,_QuaternionOptions>>
+                     );
+  __this->_raysTween = pDVar2;
+  Il2CppCodeGenWriteBarrier(&__this->_raysTween);
+  return;
+}
+

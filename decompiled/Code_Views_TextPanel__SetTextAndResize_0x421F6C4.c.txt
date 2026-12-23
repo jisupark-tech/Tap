@@ -1,0 +1,53 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421f6c4
+// Exception landing pads: processed.
+
+/* IL2CPP hidden argument `MethodInfo* method` is never read by this body: dropped from the
+   signature so callers do not show the stale register passed in it
+   (Tools/RecoverMappedFunctions.java). */
+
+void __stdcall_softfp
+Code_Views_TextPanel__SetTextAndResize(Code_Views_TextPanel *__this,System_String *text)
+
+{
+  bool bVar1;
+  TMPro_TextMeshProUGUI *pTVar2;
+  
+  if (cRam05cf4f2b == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Object_TypeInfo);
+    cRam05cf4f2b = '\x01';
+  }
+  if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+  }
+  bVar1 = UnityEngine_Object__op_Inequality
+                    ((UnityEngine_Object *)__this->Text,(UnityEngine_Object *)0x0,(void *)0x0);
+  if (bVar1) {
+    pTVar2 = __this->Text;
+    if (pTVar2 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    (*pTVar2->klass->vtable[0x42].methodPtr)(pTVar2,text,pTVar2->klass->vtable[0x42].method);
+    Code_Views_TextPanel__ResizeText(__this);
+    return;
+  }
+  if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+  }
+  bVar1 = UnityEngine_Object__op_Inequality
+                    ((UnityEngine_Object *)__this->FwayText,(UnityEngine_Object *)0x0,(void *)0x0);
+  if (bVar1) {
+    if (__this->FwayText == (Code_Views_FwayTMPUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    Code_Views_FwayTMPUI__set_text(__this->FwayText,text);
+    Code_Views_TextPanel__ResizeFwayText(__this);
+    return;
+  }
+  return;
+}
+

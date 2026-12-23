@@ -1,0 +1,11 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422a440
+// Exception landing pads: processed.
+
+UnityEngine_Sprite * __stdcall_softfp
+Code_Views_TutorialSlideData__get_Sprite(Code_Views_TutorialSlideData *__this,void *method)
+
+{
+  return __this->_sprite;
+}
+

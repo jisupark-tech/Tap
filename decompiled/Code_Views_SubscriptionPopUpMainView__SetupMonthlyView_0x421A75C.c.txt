@@ -1,0 +1,29 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421a75c
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_SubscriptionPopUpMainView__SetupMonthlyView
+          (Code_Views_SubscriptionPopUpMainView *__this,int flag,bool32 isFree,
+          System_String *duration,System_String *period,System_String *price,System_String *id,
+          int index,System_String *perWeekPrice,System_String *periodicallyText,bool32 isWeekly,
+          void *method)
+
+{
+  void *in_stack_ffffffe4;
+  void *in_stack_ffffffe8;
+  
+  if ((flag & 1U) != 0) {
+    __this->_selectedIndex = index;
+  }
+  if (__this->_plansViewType != 0) {
+    Code_Views_SubscriptionPopUpMainView__SetupVerticalMonthlyView
+              (__this,flag & 1,flag,isFree,id,index,price,perWeekPrice,periodicallyText,isWeekly,
+               in_stack_ffffffe8);
+    return;
+  }
+  Code_Views_SubscriptionPopUpMainView__SetupHorizontalMonthlyView
+            (__this,flag & 1,flag,isFree,duration,period,price,id,index,in_stack_ffffffe4);
+  return;
+}
+

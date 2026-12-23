@@ -1,0 +1,13 @@
+{
+ "files": 400,
+ "failed": 0,
+ "badInstruction": 0,
+ "unnamedCalls": 0,
+ "padsUnnamed": 0,
+ "unresolvedLoads": 0,
+ "signatureArtifacts": 3,
+ "offsetFields": 0,
+ "interfaceCallsUnnamed": 0,
+ "indirectCallsMain": 2,
+ "unreachableMain": 0
+}

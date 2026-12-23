@@ -1,0 +1,13 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421bc48
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_SubscriptionPopupAdsBubbleView___ctor
+          (Code_Views_SubscriptionPopupAdsBubbleView *__this,void *method)
+
+{
+  UnityEngine_MonoBehaviour___ctor((UnityEngine_MonoBehaviour *)__this);
+  return;
+}
+

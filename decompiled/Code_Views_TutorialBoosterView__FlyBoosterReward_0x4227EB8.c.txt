@@ -1,0 +1,124 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4227eb8
+// Exception landing pads: processed.
+
+RSG_IPromise * __stdcall_softfp
+Code_Views_TutorialBoosterView__FlyBoosterReward
+          (Code_Views_TutorialBoosterView *__this,UnityEngine_Vector2 position,float scaleAmount,
+          void *method)
+
+{
+  System_Object *__this_00;
+  Il2CppClass *__this_01;
+  UnityEngine_Transform *pUVar1;
+  UnityEngine_Vector3_StaticFields *pUVar2;
+  DG_Tweening_Core_TweenerCore_3 *t;
+  DG_Tweening_TweenCallback *__this_02;
+  float fVar3;
+  undefined8 uVar4;
+  float fVar5;
+  float fVar6;
+  float fVar7;
+  float fVar8;
+  float fVar9;
+  float fVar10;
+  float fVar11;
+  UnityEngine_Vector2 endValue;
+  UnityEngine_Vector3 endValue_00;
+  UnityEngine_Rect aUStack_78 [5];
+  
+  if (cRam05cf4f7d == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&RSG_Promise_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Rect_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_TweenCallback_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_DG_Tweening_TweenSettingsExtensions__OnComplete<TweenerCore_3<Vector2,_Vector2,_VectorOptions>>
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_Code_Views_TutorialBoosterView_<>c__DisplayClass38_0_<FlyBoosterReward>b__0);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Code_Views_TutorialBoosterView___c__DisplayClass38_0_TypeInfo);
+    cRam05cf4f7d = '\x01';
+  }
+  __this_00 = il2cpp_codegen_object_new
+                        (Code_Views_TutorialBoosterView___c__DisplayClass38_0_TypeInfo);
+  System_Object___ctor(__this_00);
+  __this_01 = il2cpp_codegen_object_new(RSG_Promise_TypeInfo);
+  RSG_Promise___ctor((RSG_Promise *)__this_01);
+  if (__this_00 == (System_Object *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_00[1].klass = __this_01;
+  Il2CppCodeGenWriteBarrier(__this_00 + 1);
+  pUVar1 = UnityEngine_Component__get_transform((UnityEngine_Component *)__this);
+  if (pUVar1 == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar1 = UnityEngine_Transform__get_root(pUVar1,(void *)0x0);
+  if (pUVar1 == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Transform__get_localScale((UnityEngine_Vector3 *)aUStack_78,pUVar1);
+  if ((UnityEngine_Transform *)__this->_rewardRect == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  fVar3 = aUStack_78[0].m_XMin;
+  fVar6 = aUStack_78[0].m_YMin;
+  UnityEngine_Transform__SetParent
+            ((UnityEngine_Transform *)__this->_rewardRect,(UnityEngine_Transform *)__this->_flyRect)
+  ;
+  if (__this->_rewardRect == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__get_anchoredPosition
+            ((UnityEngine_Vector2 *)aUStack_78,__this->_rewardRect);
+  if (__this->_rewardRectParent == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  fVar7 = aUStack_78[0].m_XMin;
+  fVar8 = aUStack_78[0].m_YMin;
+  UnityEngine_RectTransform__get_rect(aUStack_78,__this->_rewardRectParent);
+  if (UnityEngine_Rect_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(UnityEngine_Rect_TypeInfo);
+  }
+  if (__this->_rewardRect == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  uVar4 = CONCAT44(scaleAmount,fVar3);
+  fVar10 = aUStack_78[0].m_Width;
+  fVar9 = aUStack_78[0].m_Height;
+  UnityEngine_RectTransform__get_anchorMin((UnityEngine_Vector2 *)aUStack_78,__this->_rewardRect);
+  pUVar1 = (UnityEngine_Transform *)__this->_rewardRect;
+  fVar3 = aUStack_78[0].m_XMin;
+  fVar11 = aUStack_78[0].m_YMin;
+  if (cRam05ceaae5 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+    cRam05ceaae5 = '\x01';
+  }
+  pUVar2 = UnityEngine_Vector3_TypeInfo->static_fields;
+  fVar5 = (float)((ulonglong)uVar4 >> 0x20);
+  endValue_00.y = (pUVar2->oneVector).y * fVar5;
+  endValue_00.x = (pUVar2->oneVector).x * fVar5;
+  endValue_00.z = (pUVar2->oneVector).z * fVar5;
+  DG_Tweening_ShortcutExtensions__DOScale(pUVar1,endValue_00,0.3);
+  endValue.y = fVar8 + (position.y / fVar6 - (fVar8 + fVar9 * fVar11));
+  endValue.x = fVar7 + (position.x / (float)uVar4 - (fVar7 + fVar10 * fVar3));
+  t = DG_Tweening_DOTweenModuleUI__DOAnchorPos(__this->_rewardRect,endValue,1.0,0);
+  __this_02 = il2cpp_codegen_object_new(DG_Tweening_TweenCallback_TypeInfo);
+  DG_Tweening_TweenCallback___ctor
+            (__this_02,__this_00,
+             Method_Code_Views_TutorialBoosterView_<>c__DisplayClass38_0_<FlyBoosterReward>b__0,
+             (void *)0x0);
+  DG_Tweening_TweenSettingsExtensions__OnComplete<Object>((System_Object *)t,__this_02);
+  return (RSG_IPromise *)__this_00[1].klass;
+}
+

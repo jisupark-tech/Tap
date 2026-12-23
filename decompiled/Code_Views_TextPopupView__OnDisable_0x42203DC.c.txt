@@ -1,0 +1,18 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x42203dc
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TextPopupView__OnDisable(Code_Views_TextPopupView *__this,void *method)
+
+{
+  if (__this->_closeTween != (DG_Tweening_Tween *)0x0) {
+    DG_Tweening_TweenExtensions__Kill(__this->_closeTween,0);
+  }
+  if (__this->_showSequence == (DG_Tweening_Sequence *)0x0) {
+    return;
+  }
+  DG_Tweening_TweenExtensions__Kill((DG_Tweening_Tween *)__this->_showSequence,0);
+  return;
+}
+

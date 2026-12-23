@@ -1,0 +1,35 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422460c
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TimerLoseView__OnDestroy(Code_Views_TimerLoseView *__this,void *method)
+
+{
+  UnityEngine_UI_Button_ButtonClickedEvent *pUVar1;
+  
+  if (__this->ExitButton == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar1 = __this->ExitButton->m_OnClick;
+  if (pUVar1 == (UnityEngine_UI_Button_ButtonClickedEvent *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Events_UnityEventBase__RemoveAllListeners
+            ((UnityEngine_Events_UnityEventBase *)pUVar1,(void *)0x0);
+  if (__this->RestartButton == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar1 = __this->RestartButton->m_OnClick;
+  if (pUVar1 == (UnityEngine_UI_Button_ButtonClickedEvent *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Events_UnityEventBase__RemoveAllListeners
+            ((UnityEngine_Events_UnityEventBase *)pUVar1,(void *)0x0);
+  return;
+}
+

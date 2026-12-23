@@ -1,0 +1,49 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421f368
+// Exception landing pads: processed.
+
+void __stdcall_softfp Code_Views_TermsView__Awake(Code_Views_TermsView *__this,void *method)
+
+{
+  UnityEngine_Events_UnityAction *__this_00;
+  System_String *pSVar1;
+  UnityEngine_Events_UnityEvent *__this_01;
+  TMPro_TextMeshProUGUI *pTVar2;
+  
+  if (cRam05cf4f29 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&Method_Code_Views_TermsView_<Awake>b__12_0);
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Events_UnityAction_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&StringLiteral_https___aigames_ae_policy_terms);
+    il2cpp_codegen_initialize_runtime_metadata(&StringLiteral_https___aigames_ae_policy_privacy);
+    cRam05cf4f29 = '\x01';
+  }
+  if (__this->_acceptButton == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_01 = (UnityEngine_Events_UnityEvent *)__this->_acceptButton->m_OnClick;
+  __this_00 = il2cpp_codegen_object_new(UnityEngine_Events_UnityAction_TypeInfo);
+  UnityEngine_Events_UnityAction___ctor
+            (__this_00,(System_Object *)__this,Method_Code_Views_TermsView_<Awake>b__12_0,
+             (void *)0x0);
+  if (__this_01 == (UnityEngine_Events_UnityEvent *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Events_UnityEvent__AddListener(__this_01,__this_00);
+  Code_Ui_UiWindow__Disable((Code_Ui_UiWindow *)__this);
+  pSVar1 = Code_Extensions_LocalizationExtensions__GetTranslation(__this->_termsTerm);
+  pSVar1 = System_String__Format
+                     (pSVar1,StringLiteral_https___aigames_ae_policy_terms,
+                      StringLiteral_https___aigames_ae_policy_privacy);
+  pTVar2 = __this->_termsText;
+  if (pTVar2 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (*pTVar2->klass->vtable[0x42].methodPtr)(pTVar2,pSVar1,pTVar2->klass->vtable[0x42].method);
+  Code_Extensions_LocalizationExtensions__SetTranslation(__this->_welcomeText,__this->_welcomeTerm);
+  Code_Extensions_LocalizationExtensions__SetTranslation(__this->_acceptText,__this->_acceptTerm);
+  return;
+}
+

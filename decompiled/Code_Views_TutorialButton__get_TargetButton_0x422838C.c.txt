@@ -1,0 +1,11 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422838c
+// Exception landing pads: processed.
+
+UnityEngine_UI_Button * __stdcall_softfp
+Code_Views_TutorialButton__get_TargetButton(Code_Views_TutorialButton *__this,void *method)
+
+{
+  return __this->_targetButton;
+}
+

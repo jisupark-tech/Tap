@@ -1,0 +1,67 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422560c
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TournamentClaimRewardPreView__Setup
+          (Code_Views_TournamentClaimRewardPreView *__this,int place,void *method)
+
+{
+  System_String *pSVar1;
+  System_Object *arg0;
+  UnityEngine_Transform *__this_00;
+  TMPro_TextMeshProUGUI *pTVar2;
+  UnityEngine_Sprite *value;
+  int iStack_20;
+  System_Int32 SStack_1c;
+  
+  if (place == 3) {
+    value = __this->_thirdSprite;
+  }
+  else if (place == 2) {
+    value = __this->_secondSprite;
+  }
+  else if (place == 1) {
+    value = __this->_firstSprite;
+  }
+  else {
+    value = __this->_otherSprite;
+  }
+  SStack_1c.m_value = place;
+  if (__this->_icon == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_UI_Image__set_sprite(__this->_icon,value);
+  Code_Extensions_LocalizationExtensions__SetTranslation(__this->_buttonText,__this->_buttonTerm);
+  pTVar2 = __this->_placeText;
+  pSVar1 = System_Int32__ToString(&SStack_1c);
+  if (pTVar2 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  TMPro_TMP_Text__SetText((TMPro_TMP_Text *)pTVar2,pSVar1);
+  pTVar2 = __this->_descriptionText;
+  pSVar1 = Code_Extensions_LocalizationExtensions__GetTranslation(__this->_descriptionTerm);
+  iStack_20 = SStack_1c.m_value;
+  arg0 = Box(pvRam05d033e4,&iStack_20);
+  pSVar1 = System_String__Format(pSVar1,arg0);
+  if (pTVar2 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  TMPro_TMP_Text__SetText((TMPro_TMP_Text *)pTVar2,pSVar1);
+  __this_00 = (UnityEngine_Transform *)__this->_rectTransform;
+  if (cRam05ceaae7 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+    cRam05ceaae7 = '\x01';
+  }
+  if (__this_00 == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Transform__set_localScale
+            (__this_00,UnityEngine_Vector3_TypeInfo->static_fields->zeroVector);
+  return;
+}
+

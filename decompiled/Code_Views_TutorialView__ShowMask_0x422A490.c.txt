@@ -1,0 +1,84 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422a490
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialView__ShowMask
+          (Code_Views_TutorialView *__this,UnityEngine_Vector2 bottomLeftAnchorPos,
+          UnityEngine_Vector2 size,UnityEngine_Sprite *sprite,UnityEngine_Vector2 scale,
+          float dataPixelPerUnitMultiplierForSlice,void *method)
+
+{
+  UnityEngine_Transform *__this_00;
+  UnityEngine_UI_Image *__this_01;
+  int value;
+  UnityEngine_Vector2 value_00;
+  UnityEngine_Vector3 value_01;
+  UnityEngine_Vector4 UStack_38;
+  
+  if (__this->_reverseMaskGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_reverseMaskGo,1);
+  if (__this->_reverseMaskRt == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__set_anchoredPosition
+            (__this->_reverseMaskRt,bottomLeftAnchorPos,(void *)0x0);
+  if (__this->_reverseMaskRt == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  value_00.y = size.y;
+  value_00.x = size.x;
+  UnityEngine_RectTransform__set_sizeDelta(__this->_reverseMaskRt,value_00,(void *)0x0);
+  if (__this->_reverseMaskImage == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_UI_Image__set_sprite(__this->_reverseMaskImage,sprite);
+  __this_01 = __this->_reverseMaskImage;
+  if (sprite == (UnityEngine_Sprite *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Sprite__get_border(&UStack_38,sprite);
+  value = 1;
+  if (((UStack_38.x == 0.0) &&
+      (UnityEngine_Sprite__get_border(&UStack_38,sprite), UStack_38.y == 0.0)) &&
+     (UnityEngine_Sprite__get_border(&UStack_38,sprite), UStack_38.z == 0.0)) {
+    value = 0;
+    UnityEngine_Sprite__get_border(&UStack_38,sprite);
+    if (UStack_38.w != 0.0) {
+      value = 1;
+    }
+  }
+  if (__this_01 == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_UI_Image__set_type(__this_01,value);
+  if (__this->_reverseMaskImage == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_00 = UnityEngine_Component__get_transform
+                        ((UnityEngine_Component *)__this->_reverseMaskImage);
+  if (__this_00 != (UnityEngine_Transform *)0x0) {
+    value_01.z = 1.0;
+    value_01._0_8_ = scale;
+    UnityEngine_Transform__set_localScale(__this_00,value_01);
+    if (__this->_reverseMaskImage != (UnityEngine_UI_Image *)0x0) {
+      UnityEngine_UI_Image__set_pixelsPerUnitMultiplier
+                (__this->_reverseMaskImage,dataPixelPerUnitMultiplierForSlice);
+      return;
+    }
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+                    /* WARNING: Subroutine does not return */
+  il2cpp_codegen_raise_null_reference_exception();
+}
+

@@ -1,0 +1,57 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421fc20
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TextPanel__SetOutlineColor
+          (Code_Views_TextPanel *__this,UnityEngine_Color32 outlineColor,void *method)
+
+{
+  UnityEngine_Color value;
+  bool bVar1;
+  uint in_fpscr;
+  float fVar2;
+  float fVar3;
+  float fVar4;
+  float fVar5;
+  
+  if (cRam05cf4f2e == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Object_TypeInfo);
+    cRam05cf4f2e = '\x01';
+  }
+  if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+  }
+  bVar1 = UnityEngine_Object__op_Inequality
+                    ((UnityEngine_Object *)__this->Text,(UnityEngine_Object *)0x0,(void *)0x0);
+  if (bVar1) {
+    Code_Extensions_TextExtensions__SetOutlineColor(__this->Text,outlineColor);
+    return;
+  }
+  if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+  }
+  bVar1 = UnityEngine_Object__op_Inequality
+                    ((UnityEngine_Object *)__this->FwayText,(UnityEngine_Object *)0x0,(void *)0x0);
+  if (bVar1) {
+    fVar2 = (float)VectorUnsignedToFloat((uint)outlineColor >> 0x18,(byte)(in_fpscr >> 0x16) & 3);
+    fVar3 = (float)VectorUnsignedToFloat
+                             (((uint)outlineColor & 0xffff) >> 8,(byte)(in_fpscr >> 0x16) & 3);
+    fVar4 = (float)VectorUnsignedToFloat
+                             (((uint)outlineColor & 0xffffff) >> 0x10,(byte)(in_fpscr >> 0x16) & 3);
+    fVar5 = (float)VectorUnsignedToFloat((uint)outlineColor & 0xff,(byte)(in_fpscr >> 0x16) & 3);
+    if (__this->FwayText == (Code_Views_FwayTMPUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    value.g = fVar3 / 255.0;
+    value.r = fVar5 / 255.0;
+    value.b = fVar4 / 255.0;
+    value.a = fVar2 / 255.0;
+    Code_Views_FwayTMPUI__set_outlineColor(__this->FwayText,value);
+  }
+  return;
+}
+

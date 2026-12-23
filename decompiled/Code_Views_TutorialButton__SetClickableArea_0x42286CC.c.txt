@@ -1,0 +1,27 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x42286cc
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialButton__SetClickableArea
+          (Code_Views_TutorialButton *__this,UnityEngine_Vector3 position,
+          UnityEngine_Vector2 sizeDelta,void *method)
+
+{
+  UnityEngine_RectTransform *pUVar1;
+  
+  pUVar1 = Code_Views_TutorialButton__get_RectTransform(__this);
+  if (pUVar1 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Transform__set_position((UnityEngine_Transform *)pUVar1,position);
+  pUVar1 = Code_Views_TutorialButton__get_RectTransform(__this);
+  if (pUVar1 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__set_sizeDelta(pUVar1,sizeDelta,(void *)0x0);
+  return;
+}
+

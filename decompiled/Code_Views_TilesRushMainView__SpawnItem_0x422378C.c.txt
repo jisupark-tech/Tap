@@ -1,0 +1,27 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422378c
+// Exception landing pads: processed.
+
+Code_Views_TilesRushMainItem * __stdcall_softfp
+Code_Views_TilesRushMainView__SpawnItem(Code_Views_TilesRushMainView *__this,void *method)
+
+{
+  Code_Views_TilesRushMainItem *pCVar1;
+  
+  if (cRam05cf4f50 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_ThirdParty_npg_ObjectPool_ObjectPoolExtensions__CreatePoolAndSpawn<TilesRushMainItem>
+              );
+    cRam05cf4f50 = '\x01';
+  }
+  pCVar1 = (Code_Views_TilesRushMainItem *)
+           ThirdParty_npg_ObjectPool_ObjectPoolExtensions__CreatePoolAndSpawn<Object>
+                     ((System_Object *)__this->_itemPrefab,(UnityEngine_Transform *)__this->_content
+                      ,(UnityEngine_Vector3)(ZEXT412(0) << 0x40),(UnityEngine_Quaternion)ZEXT816(0),
+                      0,
+                      Method_ThirdParty_npg_ObjectPool_ObjectPoolExtensions__CreatePoolAndSpawn<TilesRushMainItem>
+                     );
+  return pCVar1;
+}
+

@@ -1,0 +1,41 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4221e08
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TileRushCongratView__OnDestroy(Code_Views_TileRushCongratView *__this,void *method)
+
+{
+  I2_Loc_LocalizationManager_OnLocalizeCallback *__this_00;
+  UnityEngine_UI_Button_ButtonClickedEvent *__this_01;
+  
+  if (cRam05cf4f45 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&I2_Loc_LocalizationManager_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&I2_Loc_LocalizationManager_OnLocalizeCallback_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&Method_Code_Views_TileRushCongratView_Translate);
+    cRam05cf4f45 = '\x01';
+  }
+  if (__this->_button == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_01 = __this->_button->m_OnClick;
+  if (__this_01 == (UnityEngine_UI_Button_ButtonClickedEvent *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Events_UnityEventBase__RemoveAllListeners
+            ((UnityEngine_Events_UnityEventBase *)__this_01,(void *)0x0);
+  __this_00 = il2cpp_codegen_object_new(I2_Loc_LocalizationManager_OnLocalizeCallback_TypeInfo);
+  I2_Loc_LocalizationManager_OnLocalizeCallback___ctor
+            (__this_00,(System_Object *)__this,Method_Code_Views_TileRushCongratView_Translate,
+             (void *)0x0);
+  if (I2_Loc_LocalizationManager_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(I2_Loc_LocalizationManager_TypeInfo);
+  }
+  I2_Loc_LocalizationManager__remove_OnLocalizeEvent(__this_00);
+  return;
+}
+

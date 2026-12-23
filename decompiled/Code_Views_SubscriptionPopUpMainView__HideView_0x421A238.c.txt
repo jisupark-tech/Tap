@@ -1,0 +1,15 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421a238
+// Exception landing pads: processed.
+
+RSG_IPromise * __stdcall_softfp
+Code_Views_SubscriptionPopUpMainView__HideView
+          (Code_Views_SubscriptionPopUpMainView *__this,void *method)
+
+{
+  RSG_IPromise *pRVar1;
+  
+  pRVar1 = Code_Ui_UiWindow__Hide((Code_Ui_UiWindow *)__this,__this->_bg,__this->_panel);
+  return pRVar1;
+}
+

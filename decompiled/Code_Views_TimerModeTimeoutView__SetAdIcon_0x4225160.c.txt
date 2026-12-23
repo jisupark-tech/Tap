@@ -1,0 +1,14 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4225160
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TimerModeTimeoutView__SetAdIcon
+          (Code_Views_TimerModeTimeoutView *__this,bool32 isTicket,void *method)
+
+{
+  __this->_isTicket = SUB41(isTicket,0);
+  Code_Views_TimerModeTimeoutView__Translate(__this);
+  return;
+}
+

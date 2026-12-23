@@ -1,0 +1,53 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4227b2c
+// Exception landing pads: processed.
+
+RSG_IPromise * __stdcall_softfp
+Code_Views_TutorialBoosterView__HideView(Code_Views_TutorialBoosterView *__this,void *method)
+
+{
+  byte bVar1;
+  RSG_IPromise *obj;
+  System_Action *__this_00;
+  Il2CppClass *pIVar2;
+  VirtualInvokeData *pVVar3;
+  uint uVar4;
+  int *piVar5;
+  
+  if (cRam05cf4f7b == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&System_Action_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&RSG_IPromise_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&Method_Code_Ui_UiWindow_Disable);
+    cRam05cf4f7b = '\x01';
+  }
+  obj = Code_Ui_UiWindow__Hide((Code_Ui_UiWindow *)__this,__this->_bg,__this->_panelRectTransform);
+  __this_00 = il2cpp_codegen_object_new(System_Action_TypeInfo);
+  System_Action___ctor
+            (__this_00,(System_Object *)__this,Method_Code_Ui_UiWindow_Disable,(void *)0x0);
+  if (obj == (RSG_IPromise *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pIVar2 = obj->klass;
+  uVar4 = (uint)pIVar2->interface_offsets_count;
+  if (uVar4 != 0) {
+    piVar5 = (int *)((int)pIVar2->interfaceOffsets + 4);
+    do {
+      if ((Il2CppClass *)piVar5[-1] == RSG_IPromise_TypeInfo) {
+        pVVar3 = pIVar2->vtable + *piVar5 + 8;
+        goto LAB_04227c24;
+      }
+      uVar4 = uVar4 - 1;
+      piVar5 = piVar5 + 2;
+    } while (uVar4 != 0);
+  }
+  pVVar3 = il2cpp__vm__ClassInlines__GetInterfaceInvokeDataFromVTableSlowPath
+                     (obj,RSG_IPromise_TypeInfo,8);
+LAB_04227c24:
+                    /* WARNING: Could not recover jumptable at 0x04227c38. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+                    /* interface call: RSG.IPromise.Then (slot 8) */
+  bVar1 = (*pVVar3->methodPtr)(obj,__this_00,pVVar3->method);
+  return (RSG_IPromise *)(uint)bVar1;
+}
+

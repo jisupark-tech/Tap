@@ -1,0 +1,204 @@
+{
+ "source": "D:\\TapGallery\\decompiled",
+ "names": [
+  {
+   "rva": "0x016cc140",
+   "name": "il2cpp_codegen_initialize_runtime_metadata",
+   "evidence": "414/498 call sites in decompiled: first argument is the address of a metadata usage slot, result unused"
+  },
+  {
+   "rva": "0x0172541c",
+   "name": "il2cpp_codegen_raise_null_reference_exception",
+   "evidence": "80/80 call sites in decompiled: no-argument call directly inside an `== 0` null check (NullCheck)"
+  },
+  {
+   "rva": "0x01711d9c",
+   "name": "il2cpp_codegen_raise_index_out_of_range_exception",
+   "evidence": "24/32 call sites in decompiled: no-argument call inside a `max_length <=` / `<= index` bounds check"
+  },
+  {
+   "rva": "0x0170b154",
+   "name": "il2cpp_codegen_object_new",
+   "evidence": "126/142 call sites in decompiled: single TypeInfo argument (allocation by class)"
+  },
+  {
+   "rva": "0x0170a248",
+   "name": "SZArrayNew",
+   "evidence": "6/6 call sites in decompiled: (array TypeInfo, length) arguments (RuntimeArray* SZArrayNew(RuntimeClass*, uint32_t))"
+  },
+  {
+   "rva": "0x016cc2a0",
+   "name": "il2cpp_codegen_raise_exception",
+   "evidence": "8/9 call sites in decompiled: (exception, lastManagedFrame) right after an exception is constructed or fetched (IL2CPP_RAISE_MANAGED_EXCEPTION)"
+  },
+  {
+   "rva": "0x01711cd4",
+   "name": "il2cpp_codegen_rethrow_exception",
+   "evidence": "4/6 call sites in decompiled: single saved-exception argument inside `if (x != 0)` after a finally body (IL2CPP_RETHROW_MANAGED_EXCEPTION)"
+  }
+ ],
+ "libraryBodies": [],
+ "rules": [
+  {
+   "name": "il2cpp_codegen_initialize_runtime_metadata",
+   "rule": "first argument is the address of a metadata usage slot, result unused",
+   "threshold": 0.6,
+   "candidates": [
+    {
+     "rva": "0x016cc140",
+     "hits": 414,
+     "calls": 498
+    }
+   ],
+   "status": "named"
+  },
+  {
+   "name": "il2cpp_codegen_initialize_runtime_metadata_inline",
+   "rule": "metadata usage slot address argument and the result is used (void* il2cpp_codegen_initialize_runtime_metadata_inline(uintptr_t*))",
+   "threshold": 0.5,
+   "candidates": [],
+   "status": "none"
+  },
+  {
+   "name": "il2cpp_codegen_raise_null_reference_exception",
+   "rule": "no-argument call directly inside an `== 0` null check (NullCheck)",
+   "threshold": 0.9,
+   "candidates": [
+    {
+     "rva": "0x0172541c",
+     "hits": 80,
+     "calls": 80
+    }
+   ],
+   "status": "named"
+  },
+  {
+   "name": "il2cpp_codegen_runtime_class_init",
+   "rule": "guarded by `*(TypeInfo + 0x74) == 0` (il2cpp_codegen_runtime_class_init_inline: !cctor_finished_or_no_cctor)",
+   "threshold": 0.9,
+   "candidates": [],
+   "status": "none"
+  },
+  {
+   "name": "il2cpp_codegen_raise_index_out_of_range_exception",
+   "rule": "no-argument call inside a `max_length <=` / `<= index` bounds check",
+   "threshold": 0.5,
+   "candidates": [
+    {
+     "rva": "0x01711d9c",
+     "hits": 24,
+     "calls": 32
+    }
+   ],
+   "status": "named"
+  },
+  {
+   "name": "il2cpp_codegen_object_new",
+   "rule": "single TypeInfo argument (allocation by class)",
+   "threshold": 0.7,
+   "candidates": [
+    {
+     "rva": "0x0170b154",
+     "hits": 126,
+     "calls": 142
+    }
+   ],
+   "status": "named"
+  },
+  {
+   "name": "il2cpp_codegen_get_interface_invoke_data",
+   "rule": "(object, interface TypeInfo, slot index) arguments",
+   "threshold": 0.7,
+   "candidates": [],
+   "status": "none"
+  },
+  {
+   "name": "Box",
+   "rule": "(TypeInfo, &local) arguments, result used as object (RuntimeObject* Box(RuntimeClass*, void*))",
+   "threshold": 0.7,
+   "candidates": [],
+   "status": "none"
+  },
+  {
+   "name": "SZArrayNew",
+   "rule": "(array TypeInfo, length) arguments (RuntimeArray* SZArrayNew(RuntimeClass*, uint32_t))",
+   "threshold": 0.7,
+   "candidates": [
+    {
+     "rva": "0x0170a248",
+     "hits": 6,
+     "calls": 6
+    }
+   ],
+   "status": "named"
+  },
+  {
+   "name": "IsInst",
+   "rule": "(value, array->klass->element_class at +0x20) inside ArrayElementTypeCheck",
+   "threshold": 0.7,
+   "candidates": [],
+   "status": "none"
+  },
+  {
+   "name": "il2cpp_codegen_get_array_type_mismatch_exception",
+   "rule": "no-argument call right after a failed IsInst element check (ArrayElementTypeCheck)",
+   "threshold": 0.7,
+   "candidates": [],
+   "status": "none"
+  },
+  {
+   "name": "il2cpp_codegen_raise_exception",
+   "rule": "(exception, lastManagedFrame) right after an exception is constructed or fetched (IL2CPP_RAISE_MANAGED_EXCEPTION)",
+   "threshold": 0.6,
+   "candidates": [
+    {
+     "rva": "0x016cc2a0",
+     "hits": 8,
+     "calls": 9
+    }
+   ],
+   "status": "named"
+  },
+  {
+   "name": "RaiseInvalidCastException",
+   "rule": "after a failed typeHierarchy[depth-1] check (`+ 0xb8) * 4 + -4`) in CastclassClass",
+   "threshold": 0.7,
+   "candidates": [],
+   "status": "none"
+  },
+  {
+   "name": "il2cpp::vm::ClassInlines::InitFromCodegenSlow",
+   "rule": "guarded by `(klass + 0xbd) & 1) == 0` (InitFromCodegen: !initialized_and_no_error)",
+   "threshold": 0.7,
+   "candidates": [],
+   "status": "none"
+  },
+  {
+   "name": "il2cpp::vm::ClassInlines::InitRgctxFromCodegenSlow",
+   "rule": "single MethodInfo argument, guarded by `method + 0x1c == 0` (InitRgcxFromCodegen: rgctx_data == NULL)",
+   "threshold": 0.7,
+   "candidates": [],
+   "status": "none"
+  },
+  {
+   "name": "il2cpp_codegen_rethrow_exception",
+   "rule": "single saved-exception argument inside `if (x != 0)` after a finally body (IL2CPP_RETHROW_MANAGED_EXCEPTION)",
+   "threshold": 0.6,
+   "candidates": [
+    {
+     "rva": "0x01711cd4",
+     "hits": 4,
+     "calls": 6
+    }
+   ],
+   "status": "named"
+  },
+  {
+   "name": "il2cpp::vm::String::NewSize",
+   "rule": "length argument and the result is filled by String.FillStringChecked (inlined String.FastAllocateString)",
+   "threshold": 0.7,
+   "candidates": [],
+   "status": "none"
+  }
+ ]
+}

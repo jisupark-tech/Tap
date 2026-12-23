@@ -1,0 +1,63 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422350c
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TilesRushMainView__OnDestroy(Code_Views_TilesRushMainView *__this,void *method)
+
+{
+  I2_Loc_LocalizationManager_OnLocalizeCallback *__this_00;
+  UnityEngine_UI_Button_ButtonClickedEvent *pUVar1;
+  
+  if (cRam05cf4f4e == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&I2_Loc_LocalizationManager_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&I2_Loc_LocalizationManager_OnLocalizeCallback_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&Method_Code_Views_TilesRushMainView_Translate);
+    cRam05cf4f4e = '\x01';
+  }
+  if (__this->_panelButton == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar1 = __this->_panelButton->m_OnClick;
+  if (pUVar1 == (UnityEngine_UI_Button_ButtonClickedEvent *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Events_UnityEventBase__RemoveAllListeners
+            ((UnityEngine_Events_UnityEventBase *)pUVar1,(void *)0x0);
+  if (__this->_closeButton == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar1 = __this->_closeButton->m_OnClick;
+  if (pUVar1 == (UnityEngine_UI_Button_ButtonClickedEvent *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Events_UnityEventBase__RemoveAllListeners
+            ((UnityEngine_Events_UnityEventBase *)pUVar1,(void *)0x0);
+  if (__this->_infoButton == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar1 = __this->_infoButton->m_OnClick;
+  if (pUVar1 == (UnityEngine_UI_Button_ButtonClickedEvent *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Events_UnityEventBase__RemoveAllListeners
+            ((UnityEngine_Events_UnityEventBase *)pUVar1,(void *)0x0);
+  __this_00 = il2cpp_codegen_object_new(I2_Loc_LocalizationManager_OnLocalizeCallback_TypeInfo);
+  I2_Loc_LocalizationManager_OnLocalizeCallback___ctor
+            (__this_00,(System_Object *)__this,Method_Code_Views_TilesRushMainView_Translate,
+             (void *)0x0);
+  if (I2_Loc_LocalizationManager_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(I2_Loc_LocalizationManager_TypeInfo);
+  }
+  I2_Loc_LocalizationManager__remove_OnLocalizeEvent(__this_00);
+  return;
+}
+

@@ -1,0 +1,25 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421e864
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_SubscriptionStartView__Dispose(Code_Views_SubscriptionStartView *__this,void *method)
+
+{
+  DG_Tweening_Tween *t;
+  
+  t = __this->_tween;
+  if (t != (DG_Tweening_Tween *)0x0) {
+    DG_Tweening_TweenExtensions__Kill(t,0);
+  }
+  __this->_tween = (DG_Tweening_Tween *)0x0;
+  Il2CppCodeGenWriteBarrier(&__this->_tween);
+  if (__this->_bonusLayout == (Code_Views_SubscriptionBonusLayout *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  Code_Views_SubscriptionBonusLayout__ClearViews(__this->_bonusLayout);
+  Code_Ui_UiWindow__Disable((Code_Ui_UiWindow *)__this);
+  return;
+}
+

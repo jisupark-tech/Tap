@@ -1,0 +1,16 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4224244
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TimerEventHintView___Animate_b__23_0(Code_Views_TimerEventHintView *__this,void *method)
+
+{
+  if (__this->_button == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_UI_Selectable__set_interactable((UnityEngine_UI_Selectable *)__this->_button,1);
+  return;
+}
+

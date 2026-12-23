@@ -1,0 +1,54 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422b930
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_UIGradient__SetColors
+          (Code_Views_UIGradient *__this,UnityEngine_Color tl,UnityEngine_Color bl,
+          UnityEngine_Color tr,UnityEngine_Color br,void *method)
+
+{
+  bool bVar1;
+  UnityEngine_UI_Graphic *pUVar2;
+  
+  if (cRam05cf4f9d == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Object_TypeInfo);
+    cRam05cf4f9d = '\x01';
+  }
+  (__this->_topRightColor).g = tr.g;
+  (__this->_topRightColor).b = tr.b;
+  (__this->_topRightColor).r = tr.r;
+  (__this->_topRightColor).a = tr.a;
+  (__this->_botRightColor).r = br.r;
+  (__this->_botRightColor).g = br.g;
+  (__this->_topLeftColor).r = tl.r;
+  (__this->_topLeftColor).g = tl.g;
+  (__this->_topLeftColor).b = tl.b;
+  (__this->_topLeftColor).a = tl.a;
+  (__this->_botRightColor).b = br.b;
+  (__this->_botLeftColor).r = bl.r;
+  (__this->_botLeftColor).g = bl.g;
+  (__this->_botLeftColor).b = bl.b;
+  (__this->_botRightColor).a = br.a;
+  (__this->_botLeftColor).a = bl.a;
+  pUVar2 = UnityEngine_UI_BaseMeshEffect__get_graphic((UnityEngine_UI_BaseMeshEffect *)__this);
+  if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+  }
+  bVar1 = UnityEngine_Object__op_Inequality
+                    ((UnityEngine_Object *)pUVar2,(UnityEngine_Object *)0x0,(void *)0x0);
+  if (!bVar1) {
+    return;
+  }
+  pUVar2 = UnityEngine_UI_BaseMeshEffect__get_graphic((UnityEngine_UI_BaseMeshEffect *)__this);
+  if (pUVar2 == (UnityEngine_UI_Graphic *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+                    /* WARNING: Could not recover jumptable at 0x0422baa4. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*pUVar2->klass->vtable[0x1c].methodPtr)(pUVar2,pUVar2->klass->vtable[0x1c].method);
+  return;
+}
+

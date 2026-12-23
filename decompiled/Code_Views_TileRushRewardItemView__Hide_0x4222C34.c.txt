@@ -1,0 +1,20 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4222c34
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TileRushRewardItemView__Hide(Code_Views_TileRushRewardItemView *__this,void *method)
+
+{
+  UnityEngine_Transform *target;
+  
+  target = (UnityEngine_Transform *)__this->_rectTransform;
+  if (cRam05ceaae7 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+    cRam05ceaae7 = '\x01';
+  }
+  DG_Tweening_ShortcutExtensions__DOScale
+            (target,UnityEngine_Vector3_TypeInfo->static_fields->zeroVector,0.3);
+  return;
+}
+

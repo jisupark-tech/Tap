@@ -1,0 +1,34 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422498c
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TimerModeTimeoutView__SetAddTime
+          (Code_Views_TimerModeTimeoutView *__this,int seconds,void *method)
+
+{
+  System_String *pSVar1;
+  TMPro_TextMeshProUGUI *pTVar2;
+  
+  if (cRam05cf4f5e == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&Code_Extensions_NumberExtensions_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&StringLiteral__);
+    cRam05cf4f5e = '\x01';
+  }
+  pTVar2 = __this->_addTimeText;
+  if (Code_Extensions_NumberExtensions_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(Code_Extensions_NumberExtensions_TypeInfo);
+  }
+  pSVar1 = Code_Extensions_NumberExtensions__ToTimerShortest(seconds);
+  pSVar1 = System_String__Concat(StringLiteral__,pSVar1);
+  if (pTVar2 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+                    /* WARNING: Could not recover jumptable at 0x04224a38. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*pTVar2->klass->vtable[0x42].methodPtr)(pTVar2,pSVar1,pTVar2->klass->vtable[0x42].method);
+  return;
+}
+

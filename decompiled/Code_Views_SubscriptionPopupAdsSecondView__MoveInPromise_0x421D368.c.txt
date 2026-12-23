@@ -1,0 +1,73 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421d368
+// Exception landing pads: processed.
+
+/* IL2CPP hidden argument `MethodInfo* method` is never read by this body: dropped from the
+   signature so callers do not show the stale register passed in it
+   (Tools/RecoverMappedFunctions.java). */
+
+RSG_IPromise * __stdcall_softfp
+Code_Views_SubscriptionPopupAdsSecondView__MoveInPromise
+          (Code_Views_SubscriptionPopupAdsSecondView *__this,float bannerOffset)
+
+{
+  RSG_Promise *__this_00;
+  DG_Tweening_Core_TweenerCore_3 *t;
+  System_Object *pSVar1;
+  DG_Tweening_TweenCallback *__this_01;
+  float fVar2;
+  UnityEngine_Vector2 aUStack_30 [3];
+  
+  if (cRam05cf4f10 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&RSG_Promise_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_TweenCallback_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_DG_Tweening_TweenSettingsExtensions__OnComplete<TweenerCore_3<Vector2,_Vector2,_VectorOptions>>
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_DG_Tweening_TweenSettingsExtensions__SetEase<TweenerCore_3<Vector2,_Vector2,_VectorOptions>>
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_DG_Tweening_TweenSettingsExtensions__SetUpdate<TweenerCore_3<Vector2,_Vector2,_VectorOptions>>
+              );
+    cRam05cf4f10 = '\x01';
+  }
+  if (__this->_panel == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__get_sizeDelta(aUStack_30,__this->_panel);
+  if (__this->_safeAreaRect == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  fVar2 = aUStack_30[0].y;
+  UnityEngine_RectTransform__get_anchorMin(aUStack_30,__this->_safeAreaRect);
+  if (__this->_panel == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__set_anchoredPosition
+            (__this->_panel,
+             (UnityEngine_Vector2)((ulonglong)(uint)(aUStack_30[0].y * -2436.0 - fVar2) << 0x20),
+             (void *)0x0);
+  __this_00 = il2cpp_codegen_object_new(RSG_Promise_TypeInfo);
+  RSG_Promise___ctor(__this_00);
+  t = DG_Tweening_DOTweenModuleUI__DOAnchorPosY(__this->_panel,bannerOffset + 100.0,0.325,0);
+  pSVar1 = DG_Tweening_TweenSettingsExtensions__SetUpdate<Object>((System_Object *)t,1);
+  pSVar1 = DG_Tweening_TweenSettingsExtensions__SetEase<Object>(pSVar1,0x1b);
+  __this_01 = il2cpp_codegen_object_new(DG_Tweening_TweenCallback_TypeInfo);
+  if (__this_00 == (RSG_Promise *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  DG_Tweening_TweenCallback___ctor
+            (__this_01,(System_Object *)__this_00,__this_00->klass->vtable[0x1d].method,(void *)0x0)
+  ;
+  DG_Tweening_TweenSettingsExtensions__OnComplete<Object>(pSVar1,__this_01);
+  return (RSG_IPromise *)__this_00;
+}
+

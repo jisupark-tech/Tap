@@ -1,0 +1,248 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x42221dc
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TileRushRewardItemView__Setup
+          (Code_Views_TileRushRewardItemView *__this,Code_Rewards_CurrencyViewData *viewData,
+          void *method)
+
+{
+  UnityEngine_Transform *pUVar1;
+  System_Object *arg0;
+  UnityEngine_Vector3_StaticFields *pUVar2;
+  int *val;
+  Il2CppMethodPointer *pIVar3;
+  TMPro_TextMeshProUGUI *pTVar4;
+  System_String *pSVar5;
+  float fVar6;
+  float fVar7;
+  float fVar8;
+  UnityEngine_Vector3 value;
+  UnityEngine_Vector3 value_00;
+  undefined4 uVar9;
+  int iStack_38;
+  int aiStack_34 [4];
+  
+  if (cRam05cf4f46 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&Code_Extensions_NumberExtensions_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&StringLiteral_x_0_);
+    cRam05cf4f46 = '\x01';
+  }
+  if (__this->_giftGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_giftGo,0);
+  if (__this->_boosterGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_boosterGo,0);
+  if (__this->_currencyGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_currencyGo,0);
+  if (__this->_currencyGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar1 = UnityEngine_GameObject__get_transform(__this->_currencyGo);
+  if (cRam05ceaae5 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+    cRam05ceaae5 = '\x01';
+  }
+  if (pUVar1 == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Transform__set_localScale
+            (pUVar1,UnityEngine_Vector3_TypeInfo->static_fields->oneVector);
+  pUVar1 = (UnityEngine_Transform *)__this->_amountTransform;
+  if (cRam05ceaae5 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+    cRam05ceaae5 = '\x01';
+  }
+  if (pUVar1 == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  uVar9 = 0;
+  UnityEngine_Transform__set_localScale
+            (pUVar1,UnityEngine_Vector3_TypeInfo->static_fields->oneVector);
+  if (viewData == (Code_Rewards_CurrencyViewData *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  switch(viewData->RewardType) {
+  case 1:
+    if (__this->_boosterImage == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_UI_Image__set_sprite(__this->_boosterImage,viewData->Sprite);
+    if (__this->_boosterGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_GameObject__SetActive(__this->_boosterGo,1);
+    pTVar4 = __this->_amountText;
+    aiStack_34[0] = viewData->Amount;
+    val = aiStack_34;
+    break;
+  case 2:
+    if (__this->_currencyImage == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_UI_Image__set_sprite(__this->_currencyImage,__this->_coinsSprite);
+    if (__this->_currencyGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_GameObject__SetActive(__this->_currencyGo,1);
+    pTVar4 = __this->_amountText;
+    pSVar5 = System_Int32__ToString((System_Int32 *)&viewData->Amount);
+    goto LAB_04222574;
+  case 3:
+    if (__this->_currencyImage == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_UI_Image__set_sprite(__this->_currencyImage,__this->_ticketsSprite);
+    if (__this->_currencyGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_GameObject__SetActive(__this->_currencyGo,1);
+    pTVar4 = __this->_amountText;
+    iStack_38 = viewData->Amount;
+    val = &iStack_38;
+    break;
+  default:
+    if (__this->_currencyImage == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_UI_Image__set_sprite(__this->_currencyImage,viewData->Sprite);
+    if (__this->_currencyGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_GameObject__SetActive(__this->_currencyGo,1);
+    pTVar4 = __this->_amountText;
+    pSVar5 = (System_String *)**(undefined4 **)(iRam05d03408 + 0x5c);
+LAB_04222574:
+    if (pTVar4 != (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x042225a4. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      (*pTVar4->klass->vtable[0x42].methodPtr)(pTVar4,pSVar5,pTVar4->klass->vtable[0x42].method);
+      return;
+    }
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  case 5:
+    if (__this->_currencyImage == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_UI_Image__set_sprite(__this->_currencyImage,viewData->Sprite);
+    if (__this->_currencyGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_GameObject__SetActive(__this->_currencyGo,1);
+    pTVar4 = __this->_amountText;
+    if (Code_Extensions_NumberExtensions_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_runtime_class_init(Code_Extensions_NumberExtensions_TypeInfo);
+    }
+    pSVar5 = Code_Extensions_NumberExtensions__ToTimerShort(viewData->Amount,(void *)0x0);
+    if (pTVar4 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    (*pTVar4->klass->vtable[0x42].methodPtr)(pTVar4,pSVar5,pTVar4->klass->vtable[0x42].method);
+    pUVar1 = (UnityEngine_Transform *)__this->_amountTransform;
+    if (cRam05ceaae5 == '\0') {
+      il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+      cRam05ceaae5 = '\x01';
+    }
+    pUVar2 = UnityEngine_Vector3_TypeInfo->static_fields;
+    fVar6 = (pUVar2->oneVector).y * 0.85;
+    fVar7 = (pUVar2->oneVector).z * 0.85;
+    fVar8 = (pUVar2->oneVector).x * 0.85;
+    goto code_r0x04222818;
+  case 7:
+    if (__this->_currencyImage == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_UI_Image__set_sprite(__this->_currencyImage,viewData->Sprite);
+    if (__this->_currencyGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_GameObject__SetActive(__this->_currencyGo,1);
+    pTVar4 = __this->_amountText;
+    if (Code_Extensions_NumberExtensions_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_runtime_class_init(Code_Extensions_NumberExtensions_TypeInfo);
+    }
+    pSVar5 = Code_Extensions_NumberExtensions__ToTimerShort(viewData->Amount,(void *)0x0);
+    if (pTVar4 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    pIVar3 = pTVar4->klass->vtable[0x42].methodPtr;
+    (*pIVar3)(pTVar4,pSVar5,pTVar4->klass->vtable[0x42].method,pIVar3,uVar9);
+    if (__this->_currencyGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    pUVar1 = UnityEngine_GameObject__get_transform(__this->_currencyGo);
+    if (cRam05ceaae5 == '\0') {
+      il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+      cRam05ceaae5 = '\x01';
+    }
+    fVar8 = 0.85;
+    pUVar2 = UnityEngine_Vector3_TypeInfo->static_fields;
+    if (pUVar1 == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    value.y = (pUVar2->oneVector).y * 0.85;
+    value.x = (pUVar2->oneVector).x * 0.85;
+    value.z = (pUVar2->oneVector).z * 0.85;
+    UnityEngine_Transform__set_localScale(pUVar1,value);
+    pUVar1 = (UnityEngine_Transform *)__this->_amountTransform;
+    if (cRam05ceaae5 == '\0') {
+      il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+      cRam05ceaae5 = '\x01';
+    }
+    pUVar2 = UnityEngine_Vector3_TypeInfo->static_fields;
+    fVar6 = (pUVar2->oneVector).y * fVar8;
+    fVar7 = (pUVar2->oneVector).z * fVar8;
+    fVar8 = (pUVar2->oneVector).x * fVar8;
+code_r0x04222818:
+    if (pUVar1 != (UnityEngine_Transform *)0x0) {
+      value_00.y = fVar6;
+      value_00.x = fVar8;
+      value_00.z = fVar7;
+      UnityEngine_Transform__set_localScale(pUVar1,value_00);
+      return;
+    }
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  arg0 = Box(pvRam05d033e4,val);
+  pSVar5 = System_String__Format(StringLiteral_x_0_,arg0);
+  if (pTVar4 != (TMPro_TextMeshProUGUI *)0x0) {
+    (*pTVar4->klass->vtable[0x42].methodPtr)(pTVar4,pSVar5,pTVar4->klass->vtable[0x42].method);
+    return;
+  }
+                    /* WARNING: Subroutine does not return */
+  il2cpp_codegen_raise_null_reference_exception();
+}
+

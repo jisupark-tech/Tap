@@ -1,0 +1,67 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4224bb0
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TimerModeTimeoutView__Awake(Code_Views_TimerModeTimeoutView *__this,void *method)
+
+{
+  UnityEngine_Events_UnityAction *pUVar1;
+  UnityEngine_Events_UnityEvent *pUVar2;
+  
+  if (cRam05cf4f60 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_Code_Views_TimerModeTimeoutView_<Awake>b__33_0);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_Code_Views_TimerModeTimeoutView_<Awake>b__33_1);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_Code_Views_TimerModeTimeoutView_<Awake>b__33_2);
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Events_UnityAction_TypeInfo);
+    cRam05cf4f60 = '\x01';
+  }
+  if (__this->_exitButton == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar2 = (UnityEngine_Events_UnityEvent *)__this->_exitButton->m_OnClick;
+  pUVar1 = il2cpp_codegen_object_new(UnityEngine_Events_UnityAction_TypeInfo);
+  UnityEngine_Events_UnityAction___ctor
+            (pUVar1,(System_Object *)__this,Method_Code_Views_TimerModeTimeoutView_<Awake>b__33_0,
+             (void *)0x0);
+  if (pUVar2 == (UnityEngine_Events_UnityEvent *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Events_UnityEvent__AddListener(pUVar2,pUVar1);
+  if (__this->_priceButton == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar2 = (UnityEngine_Events_UnityEvent *)__this->_priceButton->m_OnClick;
+  pUVar1 = il2cpp_codegen_object_new(UnityEngine_Events_UnityAction_TypeInfo);
+  UnityEngine_Events_UnityAction___ctor
+            (pUVar1,(System_Object *)__this,Method_Code_Views_TimerModeTimeoutView_<Awake>b__33_1,
+             (void *)0x0);
+  if (pUVar2 == (UnityEngine_Events_UnityEvent *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Events_UnityEvent__AddListener(pUVar2,pUVar1);
+  if (__this->_adButton == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar2 = (UnityEngine_Events_UnityEvent *)__this->_adButton->m_OnClick;
+  pUVar1 = il2cpp_codegen_object_new(UnityEngine_Events_UnityAction_TypeInfo);
+  UnityEngine_Events_UnityAction___ctor
+            (pUVar1,(System_Object *)__this,Method_Code_Views_TimerModeTimeoutView_<Awake>b__33_2,
+             (void *)0x0);
+  if (pUVar2 == (UnityEngine_Events_UnityEvent *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Events_UnityEvent__AddListener(pUVar2,pUVar1);
+  Code_Views_TimerModeTimeoutView__Translate(__this);
+  return;
+}
+

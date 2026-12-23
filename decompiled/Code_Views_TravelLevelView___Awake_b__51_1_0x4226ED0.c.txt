@@ -1,0 +1,20 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4226ed0
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TravelLevelView___Awake_b__51_1(Code_Views_TravelLevelView *__this,void *method)
+
+{
+  System_Action_1 *pSVar1;
+  
+  pSVar1 = __this->OnGiftClick;
+  if (pSVar1 == (System_Action_1 *)0x0) {
+    return;
+  }
+                    /* WARNING: Could not recover jumptable at 0x04226eec. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*pSVar1->invoke_impl)(pSVar1->method_code,__this,pSVar1->method);
+  return;
+}
+

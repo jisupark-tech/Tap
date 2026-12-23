@@ -1,0 +1,11 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422a470
+// Exception landing pads: processed.
+
+UnityEngine_RectTransform * __stdcall_softfp
+Code_Views_TutorialView__get_ButtonsParent(Code_Views_TutorialView *__this,void *method)
+
+{
+  return __this->_buttonsParent;
+}
+

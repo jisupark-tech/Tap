@@ -1,0 +1,95 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4226c64
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TravelLevelView__SetDifficulty
+          (Code_Views_TravelLevelView *__this,Code_Configs_LevelDifficultyData *difficultyData,
+          void *method)
+
+{
+  bool bVar1;
+  UnityEngine_UI_Image *pUVar2;
+  TMPro_TextMeshProUGUI *pTVar3;
+  
+  if (cRam05cf4f74 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Object_TypeInfo);
+    cRam05cf4f74 = '\x01';
+  }
+  if (difficultyData == (Code_Configs_LevelDifficultyData *)0x0) {
+    if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+    }
+    bVar1 = UnityEngine_Object__op_Inequality
+                      ((UnityEngine_Object *)__this->_difficultyPlateGo,(UnityEngine_Object *)0x0,
+                       (void *)0x0);
+    if (bVar1) {
+      if (__this->_difficultyPlateGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_null_reference_exception();
+      }
+      UnityEngine_GameObject__SetActive(__this->_difficultyPlateGo,0);
+      return;
+    }
+  }
+  else {
+    if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+    }
+    bVar1 = UnityEngine_Object__op_Inequality
+                      ((UnityEngine_Object *)__this->_difficultyPlateGo,(UnityEngine_Object *)0x0,
+                       (void *)0x0);
+    if (bVar1) {
+      if (__this->_difficultyPlateGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_null_reference_exception();
+      }
+      UnityEngine_GameObject__SetActive
+                (__this->_difficultyPlateGo,(uint)(difficultyData->Visible != false));
+    }
+    if (difficultyData->Visible != false) {
+      if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+      }
+      bVar1 = UnityEngine_Object__op_Inequality
+                        ((UnityEngine_Object *)__this->_difficultyText,(UnityEngine_Object *)0x0,
+                         (void *)0x0);
+      if (bVar1) {
+        Code_Extensions_LocalizationExtensions__SetTranslation
+                  (__this->_difficultyText,difficultyData->Term);
+        pTVar3 = __this->_difficultyText;
+        if (pTVar3 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        (*pTVar3->klass->vtable[0x17].methodPtr)
+                  (pTVar3,(difficultyData->Color).r,(difficultyData->Color).g,
+                   (difficultyData->Color).b,(difficultyData->Color).a,
+                   pTVar3->klass->vtable[0x17].method);
+      }
+      if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+      }
+      bVar1 = UnityEngine_Object__op_Inequality
+                        ((UnityEngine_Object *)__this->_difficultyPlateImage,
+                         (UnityEngine_Object *)0x0,(void *)0x0);
+      if (bVar1) {
+        pUVar2 = __this->_difficultyPlateImage;
+        if (pUVar2 == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        (*pUVar2->klass->vtable[0x17].methodPtr)
+                  (pUVar2,(difficultyData->Color).r,(difficultyData->Color).g,
+                   (difficultyData->Color).b,(difficultyData->Color).a,
+                   pUVar2->klass->vtable[0x17].method);
+      }
+    }
+  }
+  return;
+}
+

@@ -1,0 +1,62 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421eb70
+// Exception landing pads: processed.
+
+void __stdcall_softfp Code_Views_TabMainButton__Awake(Code_Views_TabMainButton *__this,void *method)
+
+{
+  UnityEngine_GameObject *pUVar1;
+  UnityEngine_Transform *pUVar2;
+  UnityEngine_Events_UnityAction *__this_00;
+  I2_Loc_LocalizationManager_OnLocalizeCallback *__this_01;
+  UnityEngine_Events_UnityEvent *__this_02;
+  TMPro_TextMeshProUGUI *pTVar3;
+  
+  if (cRam05cf4f23 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&I2_Loc_LocalizationManager_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&I2_Loc_LocalizationManager_OnLocalizeCallback_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&Method_Code_Views_TabMainButton_ClickInternal);
+    il2cpp_codegen_initialize_runtime_metadata(&Method_Code_Views_TabMainButton_Translate);
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Events_UnityAction_TypeInfo);
+    cRam05cf4f23 = '\x01';
+  }
+  pUVar1 = UnityEngine_Component__get_gameObject((UnityEngine_Component *)__this);
+  __this->_gameObject = pUVar1;
+  Il2CppCodeGenWriteBarrier(&__this->_gameObject);
+  pUVar2 = UnityEngine_Component__get_transform((UnityEngine_Component *)__this);
+  __this->_transform = pUVar2;
+  Il2CppCodeGenWriteBarrier(&__this->_transform);
+  if (__this->_button == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_02 = (UnityEngine_Events_UnityEvent *)__this->_button->m_OnClick;
+  __this_00 = il2cpp_codegen_object_new(UnityEngine_Events_UnityAction_TypeInfo);
+  UnityEngine_Events_UnityAction___ctor
+            (__this_00,(System_Object *)__this,Method_Code_Views_TabMainButton_ClickInternal,
+             (void *)0x0);
+  if (__this_02 == (UnityEngine_Events_UnityEvent *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Events_UnityEvent__AddListener(__this_02,__this_00);
+  pTVar3 = __this->_text;
+  if (pTVar3 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (*pTVar3->klass->vtable[0x42].methodPtr)(pTVar3,__this->_term,pTVar3->klass->vtable[0x42].method);
+  __this_01 = il2cpp_codegen_object_new(I2_Loc_LocalizationManager_OnLocalizeCallback_TypeInfo);
+  I2_Loc_LocalizationManager_OnLocalizeCallback___ctor
+            (__this_01,(System_Object *)__this,Method_Code_Views_TabMainButton_Translate,(void *)0x0
+            );
+  if (I2_Loc_LocalizationManager_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(I2_Loc_LocalizationManager_TypeInfo);
+  }
+  I2_Loc_LocalizationManager__add_OnLocalizeEvent(__this_01);
+  Code_Extensions_LocalizationExtensions__SetTranslation(__this->_text,__this->_term);
+  return;
+}
+

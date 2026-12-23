@@ -1,0 +1,12 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4223008
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TilesRushMainItem__Reset(Code_Views_TilesRushMainItem *__this,void *method)
+
+{
+  DG_Tweening_ShortcutExtensions__DOKill((UnityEngine_Component *)__this->_rayRect,0,(void *)0x0);
+  return;
+}
+

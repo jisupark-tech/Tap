@@ -1,0 +1,21 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4220870
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TicketViewsContainer___ctor(Code_Views_TicketViewsContainer *__this,void *method)
+
+{
+  Il2CppArray *pIVar1;
+  
+  if (cRam05cf4f36 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&Code_Views_TicketsBarView___TypeInfo);
+    cRam05cf4f36 = '\x01';
+  }
+  pIVar1 = SZArrayNew(Code_Views_TicketsBarView___TypeInfo,0);
+  __this->_views = pIVar1;
+  Il2CppCodeGenWriteBarrier(&__this->_views);
+  UnityEngine_MonoBehaviour___ctor((UnityEngine_MonoBehaviour *)__this);
+  return;
+}
+

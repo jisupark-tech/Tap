@@ -1,0 +1,54 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421bfa4
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_SubscriptionPopupAdsFirstView__OnDestroy
+          (Code_Views_SubscriptionPopupAdsFirstView *__this,void *method)
+
+{
+  I2_Loc_LocalizationManager_OnLocalizeCallback *__this_00;
+  UnityEngine_UI_Button_ButtonClickedEvent *pUVar1;
+  
+  if (cRam05cf4f00 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&I2_Loc_LocalizationManager_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&I2_Loc_LocalizationManager_OnLocalizeCallback_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_Code_Views_SubscriptionPopupAdsFirstView_Translate);
+    cRam05cf4f00 = '\x01';
+  }
+  if (__this->_buttonClose == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar1 = __this->_buttonClose->m_OnClick;
+  if (pUVar1 == (UnityEngine_UI_Button_ButtonClickedEvent *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Events_UnityEventBase__RemoveAllListeners
+            ((UnityEngine_Events_UnityEventBase *)pUVar1,(void *)0x0);
+  if (__this->_buttonNext == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar1 = __this->_buttonNext->m_OnClick;
+  if (pUVar1 == (UnityEngine_UI_Button_ButtonClickedEvent *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Events_UnityEventBase__RemoveAllListeners
+            ((UnityEngine_Events_UnityEventBase *)pUVar1,(void *)0x0);
+  __this_00 = il2cpp_codegen_object_new(I2_Loc_LocalizationManager_OnLocalizeCallback_TypeInfo);
+  I2_Loc_LocalizationManager_OnLocalizeCallback___ctor
+            (__this_00,(System_Object *)__this,
+             Method_Code_Views_SubscriptionPopupAdsFirstView_Translate,(void *)0x0);
+  if (I2_Loc_LocalizationManager_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(I2_Loc_LocalizationManager_TypeInfo);
+  }
+  I2_Loc_LocalizationManager__remove_OnLocalizeEvent(__this_00);
+  return;
+}
+

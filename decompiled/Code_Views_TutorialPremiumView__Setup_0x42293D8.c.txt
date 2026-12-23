@@ -1,0 +1,901 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x42293d8
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialPremiumView__Setup
+          (Code_Views_TutorialPremiumView *__this,Il2CppArray *tutorialSlideTypes,bool32 withPremium
+          ,void *method)
+
+{
+  bool bVar1;
+  Il2CppClass *pIVar2;
+  int length;
+  System_Collections_Generic_List_1 *pSVar3;
+  UnityEngine_CanvasGroup *pUVar4;
+  UnityEngine_RectTransform *pUVar5;
+  Il2CppArray *pIVar6;
+  int *piVar7;
+  uint uVar8;
+  uint uVar9;
+  Il2CppClass *pIVar10;
+  uint uVar11;
+  uint in_fpscr;
+  float fVar12;
+  ulonglong uVar13;
+  ulonglong uVar14;
+  UnityEngine_Vector2 value;
+  UnityEngine_Vector2 UStack_58;
+  undefined4 uStack_50;
+  UnityEngine_Component *pUStack_4c;
+  float fStack_48;
+  float fStack_44;
+  undefined4 uStack_40;
+  UnityEngine_Component *pUStack_3c;
+  
+  if (cRam05cf4f93 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_System_Collections_Generic_List_1_Enumerator<PremiumSlideCircle>__Dispose);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_System_Collections_Generic_List_1_Enumerator<PremiumSlideCircle>__MoveNext);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_System_Collections_Generic_List_1_Enumerator<PremiumSlideCircle>__get_Current
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_System_Collections_Generic_List_1<PremiumSlideCircle>__Add);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_System_Collections_Generic_List_1<PremiumSlideCircle>__Clear);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_System_Collections_Generic_List_1<PremiumSlideCircle>__GetEnumerator);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_ThirdParty_npg_ObjectPool_ObjectPoolExtensions__CreatePoolAndSpawn<PremiumSlideCircle>
+              );
+    cRam05cf4f93 = '\x01';
+  }
+  fStack_44 = *(float *)((undefined1  [16])0x0 + (undefined1  [16])0x4);
+  uStack_40 = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x8);
+  pUStack_3c = *(UnityEngine_Component **)((undefined1  [16])0x0 + (undefined1  [16])0xc);
+  __this->_slideTypes = tutorialSlideTypes;
+  fStack_48 = 0.0;
+  __this->_withPremium = SUB41(withPremium,0);
+  Il2CppCodeGenWriteBarrier(&__this->_slideTypes);
+  __this->_slideTypeIndex = 0;
+  if (__this->_circles == (System_Collections_Generic_List_1 *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  System_Collections_Generic_List_1<Object>__GetEnumerator
+            (&UStack_58,__this->_circles,
+             Method_System_Collections_Generic_List_1<PremiumSlideCircle>__GetEnumerator);
+  fStack_48 = UStack_58.x;
+  fStack_44 = UStack_58.y;
+  uStack_40 = uStack_50;
+  pUStack_3c = pUStack_4c;
+  UStack_58.x = 0.0;
+  UStack_58.y = (float)&fStack_48;
+  while (bVar1 = System_Collections_Generic_List_1_Enumerator<Object>__MoveNext
+                           ((System_Collections_Generic_List_1_Enumerator *)&fStack_48,
+                            Method_System_Collections_Generic_List_1_Enumerator<PremiumSlideCircle>__MoveNext
+                           ), bVar1) {
+    ThirdParty_npg_ObjectPool_ObjectPoolExtensions__Recycle(pUStack_3c,0.0);
+  }
+  System_Collections_Generic_List_1_Enumerator<Object>__Dispose
+            ((System_Collections_Generic_List_1_Enumerator *)&fStack_48);
+  pSVar3 = __this->_circles;
+  if (pSVar3 == (System_Collections_Generic_List_1 *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  length = pSVar3->_size;
+  uVar8 = 0;
+  pSVar3->_size = 0;
+  pSVar3->_version = pSVar3->_version + 1;
+  if (0 < length) {
+    System_Array__Clear((System_Array *)pSVar3->_items,0,length);
+  }
+  pIVar6 = __this->_slideViews;
+  while( true ) {
+    if (pIVar6 == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    if ((int)pIVar6->max_length <= (int)uVar8) break;
+    if (pIVar6->max_length <= uVar8) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_index_out_of_range_exception();
+    }
+    if ((&pIVar6[1].klass)[uVar8] == (Il2CppClass *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    pUVar4 = *(UnityEngine_CanvasGroup **)((int)&(&pIVar6[1].klass)[uVar8]->this_arg + 4);
+    if (pUVar4 == (UnityEngine_CanvasGroup *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_CanvasGroup__set_alpha(pUVar4,0.0);
+    uVar8 = uVar8 + 1;
+  }
+  if (__this->_circlePrefab == (Code_Views_PremiumSlideCircle *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar5 = __this->_circlePrefab->RectTransform;
+  if (pUVar5 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__get_sizeDelta(&UStack_58,pUVar5);
+  uVar14 = (ulonglong)(uint)(UStack_58.x + 20.0);
+  if (tutorialSlideTypes == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  uVar8 = tutorialSlideTypes->max_length;
+  fVar12 = (float)VectorSignedToFloat(uVar8 - (withPremium ^ 1),(byte)(in_fpscr >> 0x16) & 3);
+  fVar12 = (UStack_58.x + 20.0) * -0.5 * fVar12;
+  if (0 < (int)uVar8) {
+    uVar11 = 0;
+    do {
+      uVar13 = (ulonglong)(uint)fVar12;
+      pIVar2 = (Il2CppClass *)
+               ThirdParty_npg_ObjectPool_ObjectPoolExtensions__CreatePoolAndSpawn<Object>
+                         ((System_Object *)__this->_circlePrefab,
+                          (UnityEngine_Transform *)__this->_circleParent,
+                          (UnityEngine_Vector3)(ZEXT412(0) << 0x40),
+                          (UnityEngine_Quaternion)ZEXT816(0),0,
+                          Method_ThirdParty_npg_ObjectPool_ObjectPoolExtensions__CreatePoolAndSpawn<PremiumSlideCircle>
+                         );
+      fVar12 = (float)uVar13;
+      pIVar6 = __this->_slideViews;
+      if (tutorialSlideTypes->max_length <= uVar11) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_index_out_of_range_exception();
+      }
+      if (pIVar6 == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_null_reference_exception();
+      }
+      if ((Il2CppClass *)pIVar6->max_length <= (&tutorialSlideTypes[1].klass)[uVar11]) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_index_out_of_range_exception();
+      }
+      pIVar10 = (&pIVar6[1].klass)[(int)(&tutorialSlideTypes[1].klass)[uVar11]];
+      if (pIVar2 == (Il2CppClass *)0x0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_null_reference_exception();
+      }
+      pUVar5 = *(UnityEngine_RectTransform **)((int)&pIVar2->byval_arg + 4);
+      if (pUVar5 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_null_reference_exception();
+      }
+      UnityEngine_RectTransform__set_anchoredPosition
+                (pUVar5,(UnityEngine_Vector2)(uVar13 & 0xffffffff),(void *)0x0);
+      pSVar3 = __this->_circles;
+      if (pSVar3 == (System_Collections_Generic_List_1 *)0x0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_null_reference_exception();
+      }
+      pIVar6 = pSVar3->_items;
+      uVar9 = pSVar3->_size;
+      pSVar3->_version = pSVar3->_version + 1;
+      if (pIVar6 == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_null_reference_exception();
+      }
+      if (uVar9 < pIVar6->max_length) {
+        pSVar3->_size = uVar9 + 1;
+        (&pIVar6[1].klass)[uVar9] = pIVar2;
+        Il2CppCodeGenWriteBarrier(&pIVar6[1].klass + uVar9);
+      }
+      else {
+        System_Collections_Generic_List_1<Object>__AddWithResize
+                  (pSVar3,(System_Object *)pIVar2,
+                   *(void **)(*(int *)(*(int *)((int)
+                                                Method_System_Collections_Generic_List_1<PremiumSlideCircle>__Add
+                                               + 0x10) + 0x60) + 0x38));
+      }
+      piVar7 = *(int **)&pIVar2->byval_arg;
+      if (uVar11 == 0) {
+        if (piVar7 == (int *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        (**(code **)(*piVar7 + 0x178))
+                  (piVar7,(__this->_circleSelectedColor).r,(__this->_circleSelectedColor).g,
+                   (__this->_circleSelectedColor).b,(__this->_circleSelectedColor).a,
+                   *(undefined4 *)(*piVar7 + 0x17c));
+        if (pIVar10 == (Il2CppClass *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        pUVar4 = *(UnityEngine_CanvasGroup **)((int)&pIVar10->this_arg + 4);
+        if (pUVar4 == (UnityEngine_CanvasGroup *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        UnityEngine_CanvasGroup__set_alpha(pUVar4,1.0);
+        pUVar5 = *(UnityEngine_RectTransform **)&pIVar10->this_arg;
+        if (pUVar5 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        UnityEngine_RectTransform__get_anchoredPosition(&UStack_58,pUVar5);
+        UnityEngine_RectTransform__set_anchoredPosition
+                  (pUVar5,(UnityEngine_Vector2)((ulonglong)(uint)UStack_58.y << 0x20),(void *)0x0);
+        Code_Extensions_LocalizationExtensions__SetTranslation
+                  (__this->_titleText,*(System_String **)&pIVar10->byval_arg);
+        Code_Extensions_LocalizationExtensions__SetTranslation
+                  (__this->_tutorialDescriptionText,
+                   *(System_String **)((int)&pIVar10->byval_arg + 4));
+        Code_Extensions_LocalizationExtensions__SetTranslation
+                  (__this->_proceedButtonText,__this->_proceedButtonNextTerm);
+      }
+      else {
+        if (piVar7 == (int *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        (**(code **)(*piVar7 + 0x178))
+                  (piVar7,(__this->_circleColor).r,(__this->_circleColor).g,(__this->_circleColor).b
+                   ,(__this->_circleColor).a,*(undefined4 *)(*piVar7 + 0x17c));
+        if (pIVar10 == (Il2CppClass *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        pUVar4 = *(UnityEngine_CanvasGroup **)((int)&pIVar10->this_arg + 4);
+        if (pUVar4 == (UnityEngine_CanvasGroup *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        UnityEngine_CanvasGroup__set_alpha(pUVar4,0.0);
+      }
+      fVar12 = (float)uVar14 + fVar12;
+      uVar11 = uVar11 + 1;
+    } while (uVar8 != uVar11);
+  }
+  if (withPremium != 0) {
+    pIVar2 = (Il2CppClass *)
+             ThirdParty_npg_ObjectPool_ObjectPoolExtensions__CreatePoolAndSpawn<Object>
+                       ((System_Object *)__this->_circlePrefab,
+                        (UnityEngine_Transform *)__this->_circleParent,
+                        (UnityEngine_Vector3)(ZEXT412(0) << 0x40),(UnityEngine_Quaternion)ZEXT816(0)
+                        ,0,
+                        Method_ThirdParty_npg_ObjectPool_ObjectPoolExtensions__CreatePoolAndSpawn<PremiumSlideCircle>
+                       );
+    if (pIVar2 == (Il2CppClass *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    pUVar5 = *(UnityEngine_RectTransform **)((int)&pIVar2->byval_arg + 4);
+    if (pUVar5 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    value.y = 0.0;
+    value.x = fVar12;
+    UnityEngine_RectTransform__set_anchoredPosition(pUVar5,value,(void *)0x0);
+    piVar7 = *(int **)&pIVar2->byval_arg;
+    if (piVar7 == (int *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    (**(code **)(*piVar7 + 0x178))
+              (piVar7,(__this->_circleColor).r,(__this->_circleColor).g,(__this->_circleColor).b,
+               (__this->_circleColor).a,*(undefined4 *)(*piVar7 + 0x17c));
+    pSVar3 = __this->_circles;
+    if (pSVar3 == (System_Collections_Generic_List_1 *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    pIVar6 = pSVar3->_items;
+    uVar8 = pSVar3->_size;
+    pSVar3->_version = pSVar3->_version + 1;
+    if (pIVar6 == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    if (uVar8 < pIVar6->max_length) {
+      pSVar3->_size = uVar8 + 1;
+      (&pIVar6[1].klass)[uVar8] = pIVar2;
+      Il2CppCodeGenWriteBarrier(&pIVar6[1].klass + uVar8);
+    }
+    else {
+      System_Collections_Generic_List_1<Object>__AddWithResize
+                (pSVar3,(System_Object *)pIVar2,
+                 *(void **)(*(int *)(*(int *)((int)
+                                              Method_System_Collections_Generic_List_1<PremiumSlideCircle>__Add
+                                             + 0x10) + 0x60) + 0x38));
+    }
+  }
+  return;
+}
+
+
+
+// ---- catch landing pad 04229a50 for calls at 0x42294e0-0x42294e8 (entered by C++ unwinding, not normal flow) ----
+
+void Code_Views_TutorialPremiumView__Setup_catch_pad0(undefined4 param_1,int param_2)
+
+{
+  Il2CppClass *pIVar1;
+  undefined4 *puVar2;
+  int iVar3;
+  int iVar4;
+  UnityEngine_CanvasGroup *__this;
+  UnityEngine_RectTransform *pUVar5;
+  Il2CppArray *pIVar6;
+  int *piVar7;
+  void *ex;
+  uint uVar8;
+  uint uVar9;
+  System_Collections_Generic_List_1 *pSVar10;
+  uint unaff_r8;
+  uint uVar11;
+  uint in_fpscr;
+  float fVar12;
+  ulonglong uVar13;
+  ulonglong uVar14;
+  UnityEngine_Vector2 value;
+  int in_stack_00000028;
+  int in_stack_0000002c;
+  void *in_stack_00000030;
+  System_Collections_Generic_List_1_Enumerator *in_stack_00000034;
+  
+  if (param_2 != 1) {
+    func_0x027a5f1c(&stack0x00000030);
+    __cxa_end_cleanup();
+                    /* WARNING: Subroutine does not return */
+    Code_Views_SubscriptionPopUpMainView__Dispose_catch_pad5_shared();
+  }
+  puVar2 = (undefined4 *)__cxa_begin_catch();
+  ex = (void *)*puVar2;
+  in_stack_00000030 = ex;
+  __cxa_end_catch();
+  System_Collections_Generic_List_1_Enumerator<Object>__Dispose(in_stack_00000034);
+  if (ex != (void *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp__vm__Exception__Rethrow(ex);
+  }
+  iVar4 = *(int *)(in_stack_0000002c + 0x88);
+  if (iVar4 == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  iVar3 = *(int *)(iVar4 + 0xc);
+  uVar8 = 0;
+  *(undefined4 *)(iVar4 + 0xc) = 0;
+  *(int *)(iVar4 + 0x10) = *(int *)(iVar4 + 0x10) + 1;
+  if (0 < iVar3) {
+    System_Array__Clear(*(System_Array **)(iVar4 + 8),0,iVar3);
+  }
+  iVar4 = *(int *)(in_stack_0000002c + 0x74);
+  while( true ) {
+    if (iVar4 == 0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    if ((int)*(uint *)(iVar4 + 0xc) <= (int)uVar8) break;
+    if (*(uint *)(iVar4 + 0xc) <= uVar8) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_index_out_of_range_exception();
+    }
+    iVar3 = *(int *)(iVar4 + 0x10 + uVar8 * 4);
+    if (iVar3 == 0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    __this = *(UnityEngine_CanvasGroup **)(iVar3 + 0x1c);
+    if (__this == (UnityEngine_CanvasGroup *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_CanvasGroup__set_alpha(__this,0.0);
+    uVar8 = uVar8 + 1;
+  }
+  if (*(int *)(in_stack_0000002c + 0x70) == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar5 = *(UnityEngine_RectTransform **)(*(int *)(in_stack_0000002c + 0x70) + 0x14);
+  if (pUVar5 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__get_sizeDelta((UnityEngine_Vector2 *)&stack0x00000030,pUVar5);
+  uVar14 = (ulonglong)(uint)((float)in_stack_00000030 + 20.0);
+  if (in_stack_00000028 == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  uVar8 = *(uint *)(in_stack_00000028 + 0xc);
+  fVar12 = (float)VectorSignedToFloat(uVar8 - (unaff_r8 ^ 1),(byte)(in_fpscr >> 0x16) & 3);
+  fVar12 = ((float)in_stack_00000030 + 20.0) * -0.5 * fVar12;
+  if (0 < (int)uVar8) {
+    uVar11 = 0;
+    do {
+      uVar13 = (ulonglong)(uint)fVar12;
+      pIVar1 = (Il2CppClass *)
+               ThirdParty_npg_ObjectPool_ObjectPoolExtensions__CreatePoolAndSpawn<Object>
+                         (*(System_Object **)(in_stack_0000002c + 0x70),
+                          *(UnityEngine_Transform **)(in_stack_0000002c + 0x38),
+                          (UnityEngine_Vector3)(ZEXT412(0) << 0x40),
+                          (UnityEngine_Quaternion)ZEXT816(0),0,
+                          Method_ThirdParty_npg_ObjectPool_ObjectPoolExtensions__CreatePoolAndSpawn<PremiumSlideCircle>
+                         );
+      fVar12 = (float)uVar13;
+      iVar4 = *(int *)(in_stack_0000002c + 0x74);
+      if (*(uint *)(in_stack_00000028 + 0xc) <= uVar11) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_index_out_of_range_exception();
+      }
+      uVar9 = *(uint *)(in_stack_00000028 + 0x10 + uVar11 * 4);
+      if (iVar4 == 0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_null_reference_exception();
+      }
+      if (*(uint *)(iVar4 + 0xc) <= uVar9) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_index_out_of_range_exception();
+      }
+      iVar4 = *(int *)(iVar4 + uVar9 * 4 + 0x10);
+      if (pIVar1 == (Il2CppClass *)0x0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_null_reference_exception();
+      }
+      pUVar5 = *(UnityEngine_RectTransform **)((int)&pIVar1->byval_arg + 4);
+      if (pUVar5 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_null_reference_exception();
+      }
+      UnityEngine_RectTransform__set_anchoredPosition
+                (pUVar5,(UnityEngine_Vector2)(uVar13 & 0xffffffff),(void *)0x0);
+      pSVar10 = *(System_Collections_Generic_List_1 **)(in_stack_0000002c + 0x88);
+      if (pSVar10 == (System_Collections_Generic_List_1 *)0x0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_null_reference_exception();
+      }
+      pIVar6 = pSVar10->_items;
+      uVar9 = pSVar10->_size;
+      pSVar10->_version = pSVar10->_version + 1;
+      if (pIVar6 == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_null_reference_exception();
+      }
+      if (uVar9 < pIVar6->max_length) {
+        pSVar10->_size = uVar9 + 1;
+        (&pIVar6[1].klass)[uVar9] = pIVar1;
+        Il2CppCodeGenWriteBarrier(&pIVar6[1].klass + uVar9);
+      }
+      else {
+        System_Collections_Generic_List_1<Object>__AddWithResize
+                  (pSVar10,(System_Object *)pIVar1,
+                   *(void **)(*(int *)(*(int *)((int)
+                                                Method_System_Collections_Generic_List_1<PremiumSlideCircle>__Add
+                                               + 0x10) + 0x60) + 0x38));
+      }
+      piVar7 = *(int **)&pIVar1->byval_arg;
+      if (uVar11 == 0) {
+        if (piVar7 == (int *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        (**(code **)(*piVar7 + 0x178))
+                  (piVar7,*(undefined4 *)(in_stack_0000002c + 0x4c),
+                   *(undefined4 *)(in_stack_0000002c + 0x50),
+                   *(undefined4 *)(in_stack_0000002c + 0x54));
+        if (iVar4 == 0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        if (*(UnityEngine_CanvasGroup **)(iVar4 + 0x1c) == (UnityEngine_CanvasGroup *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        UnityEngine_CanvasGroup__set_alpha(*(UnityEngine_CanvasGroup **)(iVar4 + 0x1c),1.0);
+        pUVar5 = *(UnityEngine_RectTransform **)(iVar4 + 0x18);
+        if (pUVar5 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        UnityEngine_RectTransform__get_anchoredPosition
+                  ((UnityEngine_Vector2 *)&stack0x00000030,pUVar5);
+        UnityEngine_RectTransform__set_anchoredPosition
+                  (pUVar5,(UnityEngine_Vector2)(ZEXT48(in_stack_00000034) << 0x20),(void *)0x0);
+        Code_Extensions_LocalizationExtensions__SetTranslation
+                  (*(TMPro_TextMeshProUGUI **)(in_stack_0000002c + 0x60),
+                   *(System_String **)(iVar4 + 0x10));
+        Code_Extensions_LocalizationExtensions__SetTranslation
+                  (*(TMPro_TextMeshProUGUI **)(in_stack_0000002c + 100),
+                   *(System_String **)(iVar4 + 0x14));
+        Code_Extensions_LocalizationExtensions__SetTranslation
+                  (*(TMPro_TextMeshProUGUI **)(in_stack_0000002c + 0x68),
+                   *(System_String **)(in_stack_0000002c + 0x6c));
+      }
+      else {
+        if (piVar7 == (int *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        (**(code **)(*piVar7 + 0x178))
+                  (piVar7,*(undefined4 *)(in_stack_0000002c + 0x3c),
+                   *(undefined4 *)(in_stack_0000002c + 0x40),
+                   *(undefined4 *)(in_stack_0000002c + 0x44));
+        if (iVar4 == 0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        if (*(UnityEngine_CanvasGroup **)(iVar4 + 0x1c) == (UnityEngine_CanvasGroup *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        UnityEngine_CanvasGroup__set_alpha(*(UnityEngine_CanvasGroup **)(iVar4 + 0x1c),0.0);
+      }
+      fVar12 = (float)uVar14 + fVar12;
+      uVar11 = uVar11 + 1;
+    } while (uVar8 != uVar11);
+  }
+  if (unaff_r8 != 0) {
+    pIVar1 = (Il2CppClass *)
+             ThirdParty_npg_ObjectPool_ObjectPoolExtensions__CreatePoolAndSpawn<Object>
+                       (*(System_Object **)(in_stack_0000002c + 0x70),
+                        *(UnityEngine_Transform **)(in_stack_0000002c + 0x38),
+                        (UnityEngine_Vector3)(ZEXT412(0) << 0x40),(UnityEngine_Quaternion)ZEXT816(0)
+                        ,0,
+                        Method_ThirdParty_npg_ObjectPool_ObjectPoolExtensions__CreatePoolAndSpawn<PremiumSlideCircle>
+                       );
+    if (pIVar1 == (Il2CppClass *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    pUVar5 = *(UnityEngine_RectTransform **)((int)&pIVar1->byval_arg + 4);
+    if (pUVar5 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    value.y = 0.0;
+    value.x = fVar12;
+    UnityEngine_RectTransform__set_anchoredPosition(pUVar5,value,(void *)0x0);
+    piVar7 = *(int **)&pIVar1->byval_arg;
+    if (piVar7 == (int *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    (**(code **)(*piVar7 + 0x178))
+              (piVar7,*(undefined4 *)(in_stack_0000002c + 0x3c),
+               *(undefined4 *)(in_stack_0000002c + 0x40),*(undefined4 *)(in_stack_0000002c + 0x44));
+    pSVar10 = *(System_Collections_Generic_List_1 **)(in_stack_0000002c + 0x88);
+    if (pSVar10 == (System_Collections_Generic_List_1 *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    pIVar6 = pSVar10->_items;
+    uVar8 = pSVar10->_size;
+    pSVar10->_version = pSVar10->_version + 1;
+    if (pIVar6 == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    if (uVar8 < pIVar6->max_length) {
+      pSVar10->_size = uVar8 + 1;
+      (&pIVar6[1].klass)[uVar8] = pIVar1;
+      Il2CppCodeGenWriteBarrier(&pIVar6[1].klass + uVar8);
+    }
+    else {
+      System_Collections_Generic_List_1<Object>__AddWithResize
+                (pSVar10,(System_Object *)pIVar1,
+                 *(void **)(*(int *)(*(int *)((int)
+                                              Method_System_Collections_Generic_List_1<PremiumSlideCircle>__Add
+                                             + 0x10) + 0x60) + 0x38));
+    }
+  }
+  return;
+}
+
+
+
+// ---- catch landing pad 04229a4c for calls at 0x42294f4-0x4229500 (entered by C++ unwinding, not normal flow) ----
+
+void Code_Views_TutorialPremiumView__Setup_catch_pad0(undefined4 param_1,int param_2)
+
+{
+  Il2CppClass *pIVar1;
+  undefined4 *puVar2;
+  int iVar3;
+  int iVar4;
+  UnityEngine_CanvasGroup *__this;
+  UnityEngine_RectTransform *pUVar5;
+  Il2CppArray *pIVar6;
+  int *piVar7;
+  void *ex;
+  uint uVar8;
+  uint uVar9;
+  System_Collections_Generic_List_1 *pSVar10;
+  uint unaff_r8;
+  uint uVar11;
+  uint in_fpscr;
+  float fVar12;
+  ulonglong uVar13;
+  ulonglong uVar14;
+  UnityEngine_Vector2 value;
+  int in_stack_00000028;
+  int in_stack_0000002c;
+  void *in_stack_00000030;
+  System_Collections_Generic_List_1_Enumerator *in_stack_00000034;
+  
+  if (param_2 != 1) {
+    func_0x027a5f1c(&stack0x00000030);
+    __cxa_end_cleanup();
+                    /* WARNING: Subroutine does not return */
+    Code_Views_SubscriptionPopUpMainView__Dispose_catch_pad5_shared();
+  }
+  puVar2 = (undefined4 *)__cxa_begin_catch();
+  ex = (void *)*puVar2;
+  in_stack_00000030 = ex;
+  __cxa_end_catch();
+  System_Collections_Generic_List_1_Enumerator<Object>__Dispose(in_stack_00000034);
+  if (ex != (void *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp__vm__Exception__Rethrow(ex);
+  }
+  iVar4 = *(int *)(in_stack_0000002c + 0x88);
+  if (iVar4 == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  iVar3 = *(int *)(iVar4 + 0xc);
+  uVar8 = 0;
+  *(undefined4 *)(iVar4 + 0xc) = 0;
+  *(int *)(iVar4 + 0x10) = *(int *)(iVar4 + 0x10) + 1;
+  if (0 < iVar3) {
+    System_Array__Clear(*(System_Array **)(iVar4 + 8),0,iVar3);
+  }
+  iVar4 = *(int *)(in_stack_0000002c + 0x74);
+  while( true ) {
+    if (iVar4 == 0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    if ((int)*(uint *)(iVar4 + 0xc) <= (int)uVar8) break;
+    if (*(uint *)(iVar4 + 0xc) <= uVar8) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_index_out_of_range_exception();
+    }
+    iVar3 = *(int *)(iVar4 + 0x10 + uVar8 * 4);
+    if (iVar3 == 0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    __this = *(UnityEngine_CanvasGroup **)(iVar3 + 0x1c);
+    if (__this == (UnityEngine_CanvasGroup *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_CanvasGroup__set_alpha(__this,0.0);
+    uVar8 = uVar8 + 1;
+  }
+  if (*(int *)(in_stack_0000002c + 0x70) == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar5 = *(UnityEngine_RectTransform **)(*(int *)(in_stack_0000002c + 0x70) + 0x14);
+  if (pUVar5 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__get_sizeDelta((UnityEngine_Vector2 *)&stack0x00000030,pUVar5);
+  uVar14 = (ulonglong)(uint)((float)in_stack_00000030 + 20.0);
+  if (in_stack_00000028 == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  uVar8 = *(uint *)(in_stack_00000028 + 0xc);
+  fVar12 = (float)VectorSignedToFloat(uVar8 - (unaff_r8 ^ 1),(byte)(in_fpscr >> 0x16) & 3);
+  fVar12 = ((float)in_stack_00000030 + 20.0) * -0.5 * fVar12;
+  if (0 < (int)uVar8) {
+    uVar11 = 0;
+    do {
+      uVar13 = (ulonglong)(uint)fVar12;
+      pIVar1 = (Il2CppClass *)
+               ThirdParty_npg_ObjectPool_ObjectPoolExtensions__CreatePoolAndSpawn<Object>
+                         (*(System_Object **)(in_stack_0000002c + 0x70),
+                          *(UnityEngine_Transform **)(in_stack_0000002c + 0x38),
+                          (UnityEngine_Vector3)(ZEXT412(0) << 0x40),
+                          (UnityEngine_Quaternion)ZEXT816(0),0,
+                          Method_ThirdParty_npg_ObjectPool_ObjectPoolExtensions__CreatePoolAndSpawn<PremiumSlideCircle>
+                         );
+      fVar12 = (float)uVar13;
+      iVar4 = *(int *)(in_stack_0000002c + 0x74);
+      if (*(uint *)(in_stack_00000028 + 0xc) <= uVar11) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_index_out_of_range_exception();
+      }
+      uVar9 = *(uint *)(in_stack_00000028 + 0x10 + uVar11 * 4);
+      if (iVar4 == 0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_null_reference_exception();
+      }
+      if (*(uint *)(iVar4 + 0xc) <= uVar9) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_index_out_of_range_exception();
+      }
+      iVar4 = *(int *)(iVar4 + uVar9 * 4 + 0x10);
+      if (pIVar1 == (Il2CppClass *)0x0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_null_reference_exception();
+      }
+      pUVar5 = *(UnityEngine_RectTransform **)((int)&pIVar1->byval_arg + 4);
+      if (pUVar5 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_null_reference_exception();
+      }
+      UnityEngine_RectTransform__set_anchoredPosition
+                (pUVar5,(UnityEngine_Vector2)(uVar13 & 0xffffffff),(void *)0x0);
+      pSVar10 = *(System_Collections_Generic_List_1 **)(in_stack_0000002c + 0x88);
+      if (pSVar10 == (System_Collections_Generic_List_1 *)0x0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_null_reference_exception();
+      }
+      pIVar6 = pSVar10->_items;
+      uVar9 = pSVar10->_size;
+      pSVar10->_version = pSVar10->_version + 1;
+      if (pIVar6 == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_null_reference_exception();
+      }
+      if (uVar9 < pIVar6->max_length) {
+        pSVar10->_size = uVar9 + 1;
+        (&pIVar6[1].klass)[uVar9] = pIVar1;
+        Il2CppCodeGenWriteBarrier(&pIVar6[1].klass + uVar9);
+      }
+      else {
+        System_Collections_Generic_List_1<Object>__AddWithResize
+                  (pSVar10,(System_Object *)pIVar1,
+                   *(void **)(*(int *)(*(int *)((int)
+                                                Method_System_Collections_Generic_List_1<PremiumSlideCircle>__Add
+                                               + 0x10) + 0x60) + 0x38));
+      }
+      piVar7 = *(int **)&pIVar1->byval_arg;
+      if (uVar11 == 0) {
+        if (piVar7 == (int *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        (**(code **)(*piVar7 + 0x178))
+                  (piVar7,*(undefined4 *)(in_stack_0000002c + 0x4c),
+                   *(undefined4 *)(in_stack_0000002c + 0x50),
+                   *(undefined4 *)(in_stack_0000002c + 0x54));
+        if (iVar4 == 0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        if (*(UnityEngine_CanvasGroup **)(iVar4 + 0x1c) == (UnityEngine_CanvasGroup *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        UnityEngine_CanvasGroup__set_alpha(*(UnityEngine_CanvasGroup **)(iVar4 + 0x1c),1.0);
+        pUVar5 = *(UnityEngine_RectTransform **)(iVar4 + 0x18);
+        if (pUVar5 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        UnityEngine_RectTransform__get_anchoredPosition
+                  ((UnityEngine_Vector2 *)&stack0x00000030,pUVar5);
+        UnityEngine_RectTransform__set_anchoredPosition
+                  (pUVar5,(UnityEngine_Vector2)(ZEXT48(in_stack_00000034) << 0x20),(void *)0x0);
+        Code_Extensions_LocalizationExtensions__SetTranslation
+                  (*(TMPro_TextMeshProUGUI **)(in_stack_0000002c + 0x60),
+                   *(System_String **)(iVar4 + 0x10));
+        Code_Extensions_LocalizationExtensions__SetTranslation
+                  (*(TMPro_TextMeshProUGUI **)(in_stack_0000002c + 100),
+                   *(System_String **)(iVar4 + 0x14));
+        Code_Extensions_LocalizationExtensions__SetTranslation
+                  (*(TMPro_TextMeshProUGUI **)(in_stack_0000002c + 0x68),
+                   *(System_String **)(in_stack_0000002c + 0x6c));
+      }
+      else {
+        if (piVar7 == (int *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        (**(code **)(*piVar7 + 0x178))
+                  (piVar7,*(undefined4 *)(in_stack_0000002c + 0x3c),
+                   *(undefined4 *)(in_stack_0000002c + 0x40),
+                   *(undefined4 *)(in_stack_0000002c + 0x44));
+        if (iVar4 == 0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        if (*(UnityEngine_CanvasGroup **)(iVar4 + 0x1c) == (UnityEngine_CanvasGroup *)0x0) {
+                    /* WARNING: Subroutine does not return */
+          il2cpp_codegen_raise_null_reference_exception();
+        }
+        UnityEngine_CanvasGroup__set_alpha(*(UnityEngine_CanvasGroup **)(iVar4 + 0x1c),0.0);
+      }
+      fVar12 = (float)uVar14 + fVar12;
+      uVar11 = uVar11 + 1;
+    } while (uVar8 != uVar11);
+  }
+  if (unaff_r8 != 0) {
+    pIVar1 = (Il2CppClass *)
+             ThirdParty_npg_ObjectPool_ObjectPoolExtensions__CreatePoolAndSpawn<Object>
+                       (*(System_Object **)(in_stack_0000002c + 0x70),
+                        *(UnityEngine_Transform **)(in_stack_0000002c + 0x38),
+                        (UnityEngine_Vector3)(ZEXT412(0) << 0x40),(UnityEngine_Quaternion)ZEXT816(0)
+                        ,0,
+                        Method_ThirdParty_npg_ObjectPool_ObjectPoolExtensions__CreatePoolAndSpawn<PremiumSlideCircle>
+                       );
+    if (pIVar1 == (Il2CppClass *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    pUVar5 = *(UnityEngine_RectTransform **)((int)&pIVar1->byval_arg + 4);
+    if (pUVar5 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    value.y = 0.0;
+    value.x = fVar12;
+    UnityEngine_RectTransform__set_anchoredPosition(pUVar5,value,(void *)0x0);
+    piVar7 = *(int **)&pIVar1->byval_arg;
+    if (piVar7 == (int *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    (**(code **)(*piVar7 + 0x178))
+              (piVar7,*(undefined4 *)(in_stack_0000002c + 0x3c),
+               *(undefined4 *)(in_stack_0000002c + 0x40),*(undefined4 *)(in_stack_0000002c + 0x44));
+    pSVar10 = *(System_Collections_Generic_List_1 **)(in_stack_0000002c + 0x88);
+    if (pSVar10 == (System_Collections_Generic_List_1 *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    pIVar6 = pSVar10->_items;
+    uVar8 = pSVar10->_size;
+    pSVar10->_version = pSVar10->_version + 1;
+    if (pIVar6 == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    if (uVar8 < pIVar6->max_length) {
+      pSVar10->_size = uVar8 + 1;
+      (&pIVar6[1].klass)[uVar8] = pIVar1;
+      Il2CppCodeGenWriteBarrier(&pIVar6[1].klass + uVar8);
+    }
+    else {
+      System_Collections_Generic_List_1<Object>__AddWithResize
+                (pSVar10,(System_Object *)pIVar1,
+                 *(void **)(*(int *)(*(int *)((int)
+                                              Method_System_Collections_Generic_List_1<PremiumSlideCircle>__Add
+                                             + 0x10) + 0x60) + 0x38));
+    }
+  }
+  return;
+}
+
+
+
+// ---- cleanup landing pad 04229a98 for calls at 0x4229a64-0x4229a68 (entered by C++ unwinding, not normal flow) ----
+
+void Code_Views_TutorialPremiumView__Setup_cleanup_pad2(void)
+
+{
+  func_0x027a5f1c(&stack0x00000030);
+  __cxa_end_cleanup();
+                    /* WARNING: Subroutine does not return */
+  Code_Views_SubscriptionPopUpMainView__Dispose_catch_pad5_shared();
+}
+
+
+
+// ---- catch landing pad 04229aa4 for calls at 0x4229a98-0x4229aa0 (entered by C++ unwinding, not normal flow) ----
+
+void __stdcall_softfp Code_Views_SubscriptionPopUpMainView__Dispose_catch_pad5_shared(void)
+
+{
+                    /* WARNING: Subroutine does not return */
+  Code_Views_SubscriptionPopUpMainView__Dispose_catch_pad5_shared();
+}
+

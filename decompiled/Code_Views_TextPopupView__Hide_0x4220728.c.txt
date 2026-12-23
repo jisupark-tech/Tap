@@ -1,0 +1,45 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4220728
+// Exception landing pads: processed.
+
+RSG_IPromise * __stdcall_softfp
+Code_Views_TextPopupView__Hide(Code_Views_TextPopupView *__this,void *method)
+
+{
+  RSG_Promise *__this_00;
+  DG_Tweening_Core_TweenerCore_3 *t;
+  DG_Tweening_TweenCallback *__this_01;
+  DG_Tweening_Tween *pDVar1;
+  DG_Tweening_Tween **p;
+  
+  if (cRam05cf4f35 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&RSG_Promise_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_TweenCallback_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_DG_Tweening_TweenSettingsExtensions__OnComplete<TweenerCore_3<Single,_Single,_FloatOptions>>
+              );
+    cRam05cf4f35 = '\x01';
+  }
+  __this_00 = il2cpp_codegen_object_new(RSG_Promise_TypeInfo);
+  RSG_Promise___ctor(__this_00);
+  p = &__this->_closeTween;
+  if (*p != (DG_Tweening_Tween *)0x0) {
+    DG_Tweening_TweenExtensions__Kill(*p,0);
+  }
+  t = DG_Tweening_DOTweenModuleUI__DOFade(__this->_popupGroup,0.0,__this->_fadeDuration);
+  __this_01 = il2cpp_codegen_object_new(DG_Tweening_TweenCallback_TypeInfo);
+  if (__this_00 == (RSG_Promise *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  DG_Tweening_TweenCallback___ctor
+            (__this_01,(System_Object *)__this_00,__this_00->klass->vtable[0x1d].method,(void *)0x0)
+  ;
+  pDVar1 = (DG_Tweening_Tween *)
+           DG_Tweening_TweenSettingsExtensions__OnComplete<Object>((System_Object *)t,__this_01);
+  *p = pDVar1;
+  Il2CppCodeGenWriteBarrier(p);
+  return (RSG_IPromise *)__this_00;
+}
+

@@ -1,0 +1,23 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4223b04
+// Exception landing pads: processed.
+
+/* IL2CPP hidden argument `MethodInfo* method` is never read by this body: dropped from the
+   signature so callers do not show the stale register passed in it
+   (Tools/RecoverMappedFunctions.java). */
+
+void __stdcall_softfp
+Code_Views_TimerEventHintView__Translate(Code_Views_TimerEventHintView *__this)
+
+{
+  Code_Extensions_LocalizationExtensions__SetTranslation(__this->_titleText,__this->_titleTerm);
+  Code_Extensions_LocalizationExtensions__SetTranslation
+            (__this->_comboBonusText,__this->_comboBonusTerm);
+  Code_Extensions_LocalizationExtensions__SetTranslation(__this->_hint1Text,__this->_hint1Term);
+  Code_Extensions_LocalizationExtensions__SetTranslation(__this->_hint2Text,__this->_hint2Term);
+  Code_Extensions_LocalizationExtensions__SetTranslation(__this->_hint3Text,__this->_hint3Term);
+  Code_Extensions_LocalizationExtensions__SetTranslation
+            (__this->_tapToContinueText,__this->_tapToContinueTerm);
+  return;
+}
+

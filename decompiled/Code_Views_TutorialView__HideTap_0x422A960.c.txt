@@ -1,0 +1,58 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422a960
+// Exception landing pads: processed.
+
+RSG_IPromise * __stdcall_softfp
+Code_Views_TutorialView__HideTap(Code_Views_TutorialView *__this,void *method)
+
+{
+  System_Object *__this_00;
+  RSG_Promise *__this_01;
+  DG_Tweening_Tween *pDVar1;
+  DG_Tweening_TweenCallback *__this_02;
+  DG_Tweening_Tween **p;
+  
+  if (cRam05cf4f98 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&RSG_Promise_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_TweenCallback_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_DG_Tweening_TweenSettingsExtensions__OnComplete<Tween>);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_Code_Views_TutorialView_<>c__DisplayClass34_0_<HideTap>b__0);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Code_Views_TutorialView___c__DisplayClass34_0_TypeInfo);
+    cRam05cf4f98 = '\x01';
+  }
+  __this_00 = il2cpp_codegen_object_new(Code_Views_TutorialView___c__DisplayClass34_0_TypeInfo);
+  System_Object___ctor(__this_00);
+  if (__this_00 == (System_Object *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_00[1].klass = (Il2CppClass *)__this;
+  Il2CppCodeGenWriteBarrier(__this_00 + 1);
+  __this_01 = il2cpp_codegen_object_new(RSG_Promise_TypeInfo);
+  RSG_Promise___ctor(__this_01);
+  __this_00[1].monitor = __this_01;
+  Il2CppCodeGenWriteBarrier(&__this_00[1].monitor);
+  p = &__this->_tapTween;
+  if (*p != (DG_Tweening_Tween *)0x0) {
+    DG_Tweening_TweenExtensions__Kill(*p,0);
+  }
+  if (__this->_tapText == (Code_Views_FwayTMPUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pDVar1 = Code_Views_FwayTMPUI__DOFade(__this->_tapText,0.0,__this->_duration);
+  __this_02 = il2cpp_codegen_object_new(DG_Tweening_TweenCallback_TypeInfo);
+  DG_Tweening_TweenCallback___ctor
+            (__this_02,__this_00,Method_Code_Views_TutorialView_<>c__DisplayClass34_0_<HideTap>b__0,
+             (void *)0x0);
+  pDVar1 = (DG_Tweening_Tween *)
+           DG_Tweening_TweenSettingsExtensions__OnComplete<Object>
+                     ((System_Object *)pDVar1,__this_02);
+  *p = pDVar1;
+  Il2CppCodeGenWriteBarrier(p);
+  return __this_00[1].monitor;
+}
+

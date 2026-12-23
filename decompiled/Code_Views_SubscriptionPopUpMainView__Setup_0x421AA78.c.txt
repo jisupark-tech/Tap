@@ -1,0 +1,105 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421aa78
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_SubscriptionPopUpMainView__Setup
+          (Code_Views_SubscriptionPopUpMainView *__this,int plansViewType,float exitSeconds,
+          void *method)
+
+{
+  int iVar1;
+  DG_Tweening_Tween *pDVar2;
+  DG_Tweening_TweenCallback *__this_00;
+  int iVar3;
+  float value;
+  UnityEngine_Vector2 value_00;
+  UnityEngine_Vector2 value_01;
+  UnityEngine_Vector2 value_02;
+  
+  if (cRam05cf4ef2 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_Code_Views_SubscriptionPopUpMainView_<Setup>b__87_0);
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_TweenCallback_TypeInfo);
+    cRam05cf4ef2 = '\x01';
+  }
+  __this->_plansViewType = plansViewType;
+  if (__this->_horizontalPlansGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_horizontalPlansGo,(uint)(plansViewType == 0));
+  if (__this->_heartsGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_heartsGo,(uint)(plansViewType == 0));
+  if (__this->_verticalPlansGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_verticalPlansGo,(uint)(plansViewType != 0));
+  iVar1 = 0xb0;
+  iVar3 = 0xac;
+  if (plansViewType == 0) {
+    iVar1 = 0xa8;
+    iVar3 = 0xa4;
+  }
+  if (__this->_panel == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  value_00.y = *(float *)((int)&__this->klass + iVar1);
+  value_00.x = *(float *)((int)&__this->klass + iVar3);
+  UnityEngine_RectTransform__set_sizeDelta(__this->_panel,value_00,(void *)0x0);
+  value = 48.0;
+  if (plansViewType == 0) {
+    value = 13.0;
+  }
+  if ((UnityEngine_UI_HorizontalOrVerticalLayoutGroup *)__this->_verticalLayout !=
+      (UnityEngine_UI_HorizontalOrVerticalLayoutGroup *)0x0) {
+    UnityEngine_UI_HorizontalOrVerticalLayoutGroup__set_spacing
+              ((UnityEngine_UI_HorizontalOrVerticalLayoutGroup *)__this->_verticalLayout,value);
+    iVar1 = 0xc0;
+    iVar3 = 0xbc;
+    if (plansViewType == 0) {
+      iVar1 = 0xb8;
+      iVar3 = 0xb4;
+    }
+    if (__this->_scrollRt == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    value_01.y = *(float *)((int)&__this->klass + iVar1);
+    value_01.x = *(float *)((int)&__this->klass + iVar3);
+    UnityEngine_RectTransform__set_sizeDelta(__this->_scrollRt,value_01,(void *)0x0);
+    iVar1 = 0xa0;
+    iVar3 = 0x9c;
+    if (plansViewType == 0) {
+      iVar1 = 0x98;
+      iVar3 = 0x94;
+    }
+    if (__this->_titleTextsRt != (UnityEngine_RectTransform *)0x0) {
+      value_02.y = *(float *)((int)&__this->klass + iVar1);
+      value_02.x = *(float *)((int)&__this->klass + iVar3);
+      UnityEngine_RectTransform__set_anchoredPosition(__this->_titleTextsRt,value_02,(void *)0x0);
+      pDVar2 = __this->_tween;
+      if (pDVar2 != (DG_Tweening_Tween *)0x0) {
+        DG_Tweening_TweenExtensions__Kill(pDVar2,0);
+      }
+      __this_00 = il2cpp_codegen_object_new(DG_Tweening_TweenCallback_TypeInfo);
+      DG_Tweening_TweenCallback___ctor
+                (__this_00,(System_Object *)__this,
+                 Method_Code_Views_SubscriptionPopUpMainView_<Setup>b__87_0,(void *)0x0);
+      pDVar2 = DG_Tweening_DOVirtual__DelayedCall(exitSeconds,__this_00,1);
+      __this->_tween = pDVar2;
+      Il2CppCodeGenWriteBarrier(&__this->_tween);
+      return;
+    }
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+                    /* WARNING: Subroutine does not return */
+  il2cpp_codegen_raise_null_reference_exception();
+}
+

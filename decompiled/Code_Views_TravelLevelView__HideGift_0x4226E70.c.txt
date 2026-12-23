@@ -1,0 +1,16 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4226e70
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TravelLevelView__HideGift(Code_Views_TravelLevelView *__this,void *method)
+
+{
+  if (__this->_giftGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_giftGo,0);
+  return;
+}
+

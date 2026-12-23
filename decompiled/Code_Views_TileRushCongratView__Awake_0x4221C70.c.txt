@@ -1,0 +1,50 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4221c70
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TileRushCongratView__Awake(Code_Views_TileRushCongratView *__this,void *method)
+
+{
+  UnityEngine_Events_UnityAction *__this_00;
+  I2_Loc_LocalizationManager_OnLocalizeCallback *__this_01;
+  UnityEngine_Events_UnityEvent *__this_02;
+  
+  if (cRam05cf4f44 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&I2_Loc_LocalizationManager_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&I2_Loc_LocalizationManager_OnLocalizeCallback_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&Method_Code_Views_TileRushCongratView_Translate);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_Code_Views_TileRushCongratView_<Awake>b__12_0);
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Events_UnityAction_TypeInfo);
+    cRam05cf4f44 = '\x01';
+  }
+  if (__this->_button == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_02 = (UnityEngine_Events_UnityEvent *)__this->_button->m_OnClick;
+  __this_00 = il2cpp_codegen_object_new(UnityEngine_Events_UnityAction_TypeInfo);
+  UnityEngine_Events_UnityAction___ctor
+            (__this_00,(System_Object *)__this,Method_Code_Views_TileRushCongratView_<Awake>b__12_0,
+             (void *)0x0);
+  if (__this_02 == (UnityEngine_Events_UnityEvent *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Events_UnityEvent__AddListener(__this_02,__this_00);
+  __this_01 = il2cpp_codegen_object_new(I2_Loc_LocalizationManager_OnLocalizeCallback_TypeInfo);
+  I2_Loc_LocalizationManager_OnLocalizeCallback___ctor
+            (__this_01,(System_Object *)__this,Method_Code_Views_TileRushCongratView_Translate,
+             (void *)0x0);
+  if (I2_Loc_LocalizationManager_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(I2_Loc_LocalizationManager_TypeInfo);
+  }
+  I2_Loc_LocalizationManager__add_OnLocalizeEvent(__this_01);
+  Code_Views_TileRushCongratView__Translate(__this);
+  Code_Ui_UiWindow__Disable((Code_Ui_UiWindow *)__this);
+  return;
+}
+

@@ -1,0 +1,95 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421ef54
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TabMainButton__SetState(Code_Views_TabMainButton *__this,int state,void *method)
+
+{
+  DG_Tweening_Sequence *s;
+  DG_Tweening_Core_TweenerCore_3 *pDVar1;
+  void *pvVar2;
+  System_Object *actualValue;
+  System_ArgumentOutOfRangeException *__this_00;
+  System_String *paramName;
+  bool32 value;
+  UnityEngine_UI_Button *__this_01;
+  DG_Tweening_Tween **p;
+  int iStack_1c;
+  
+  if (cRam05cf4f26 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_DOTween_TypeInfo);
+    cRam05cf4f26 = '\x01';
+  }
+  p = &__this->_tween;
+  if (*p != (DG_Tweening_Tween *)0x0) {
+    DG_Tweening_TweenExtensions__Kill(*p,0);
+  }
+  if (DG_Tweening_DOTween_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(DG_Tweening_DOTween_TypeInfo);
+  }
+  s = DG_Tweening_DOTween__Sequence();
+  *p = (DG_Tweening_Tween *)s;
+  Il2CppCodeGenWriteBarrier(p);
+  if (state == 2) {
+    pDVar1 = DG_Tweening_DOTweenModuleUI__DOColor(__this->_image,__this->_disabledColor,0.4);
+    DG_Tweening_TweenSettingsExtensions__Join(s,(DG_Tweening_Tween *)pDVar1);
+    pDVar1 = DG_Tweening_DOTweenModuleUI__DOColor
+                       ((UnityEngine_UI_Graphic *)__this->_text,__this->_disabledColor,0.4);
+    DG_Tweening_TweenSettingsExtensions__Join(s,(DG_Tweening_Tween *)pDVar1);
+    if (__this->_button == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_UI_Selectable__set_interactable((UnityEngine_UI_Selectable *)__this->_button,0);
+    Code_Views_TabMainButton__ToggleInformer(__this,0);
+    return;
+  }
+  if (state == 1) {
+    pDVar1 = DG_Tweening_DOTweenModuleUI__DOColor(__this->_image,__this->_defaultColor,0.4);
+    DG_Tweening_TweenSettingsExtensions__Join(s,(DG_Tweening_Tween *)pDVar1);
+    pDVar1 = DG_Tweening_DOTweenModuleUI__DOColor
+                       ((UnityEngine_UI_Graphic *)__this->_text,__this->_defaultColor,0.4);
+    DG_Tweening_TweenSettingsExtensions__Join(s,(DG_Tweening_Tween *)pDVar1);
+    __this_01 = __this->_button;
+    if (__this_01 == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    value = 1;
+  }
+  else {
+    if (state != 0) {
+      iStack_1c = state;
+      pvVar2 = il2cpp_codegen_initialize_runtime_metadata_inline
+                         (&Code_Views_TabButtonState_TypeInfo);
+      actualValue = Box(pvVar2,&iStack_1c);
+      pvVar2 = il2cpp_codegen_initialize_runtime_metadata_inline
+                         (&System_ArgumentOutOfRangeException_TypeInfo);
+      __this_00 = il2cpp_codegen_object_new(pvVar2);
+      paramName = il2cpp_codegen_initialize_runtime_metadata_inline(&StringLiteral_state);
+      System_ArgumentOutOfRangeException___ctor
+                (__this_00,paramName,actualValue,(System_String *)0x0);
+      pvVar2 = il2cpp_codegen_initialize_runtime_metadata_inline
+                         (&Method_Code_Views_TabMainButton_SetState);
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_exception(__this_00,pvVar2);
+    }
+    pDVar1 = DG_Tweening_DOTweenModuleUI__DOColor(__this->_image,__this->_pressedColor,0.4);
+    DG_Tweening_TweenSettingsExtensions__Join(s,(DG_Tweening_Tween *)pDVar1);
+    pDVar1 = DG_Tweening_DOTweenModuleUI__DOColor
+                       ((UnityEngine_UI_Graphic *)__this->_text,__this->_pressedColor,0.4);
+    DG_Tweening_TweenSettingsExtensions__Join(s,(DG_Tweening_Tween *)pDVar1);
+    Code_Views_TabMainButton__ToggleInformer(__this,0);
+    __this_01 = __this->_button;
+    if (__this_01 == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    value = 0;
+  }
+  UnityEngine_UI_Selectable__set_interactable((UnityEngine_UI_Selectable *)__this_01,value);
+  return;
+}
+

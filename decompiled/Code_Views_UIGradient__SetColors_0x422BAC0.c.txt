@@ -1,0 +1,72 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422bac0
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_UIGradient__SetColors
+          (Code_Views_UIGradient *__this,Code_Utils_GradientColors *colors,void *method)
+
+{
+  float fVar1;
+  float fVar2;
+  float fVar3;
+  bool bVar4;
+  UnityEngine_UI_Graphic *pUVar5;
+  
+  if (cRam05cf4f9e == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Object_TypeInfo);
+    cRam05cf4f9e = '\x01';
+  }
+  if (colors == (Code_Utils_GradientColors *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  fVar1 = (colors->TopLeftColor).g;
+  fVar2 = (colors->TopLeftColor).b;
+  fVar3 = (colors->TopLeftColor).a;
+  (__this->_topLeftColor).r = (colors->TopLeftColor).r;
+  (__this->_topLeftColor).g = fVar1;
+  (__this->_topLeftColor).b = fVar2;
+  (__this->_topLeftColor).a = fVar3;
+  fVar1 = (colors->BotLeftColor).g;
+  fVar2 = (colors->BotLeftColor).b;
+  fVar3 = (colors->BotLeftColor).a;
+  (__this->_botLeftColor).r = (colors->BotLeftColor).r;
+  (__this->_botLeftColor).g = fVar1;
+  (__this->_botLeftColor).b = fVar2;
+  (__this->_botLeftColor).a = fVar3;
+  fVar1 = (colors->TopRightColor).g;
+  fVar2 = (colors->TopRightColor).b;
+  fVar3 = (colors->TopRightColor).a;
+  (__this->_topRightColor).r = (colors->TopRightColor).r;
+  (__this->_topRightColor).g = fVar1;
+  (__this->_topRightColor).b = fVar2;
+  (__this->_topRightColor).a = fVar3;
+  fVar1 = (colors->BotRightColor).g;
+  fVar2 = (colors->BotRightColor).b;
+  fVar3 = (colors->BotRightColor).a;
+  (__this->_botRightColor).r = (colors->BotRightColor).r;
+  (__this->_botRightColor).g = fVar1;
+  (__this->_botRightColor).b = fVar2;
+  (__this->_botRightColor).a = fVar3;
+  pUVar5 = UnityEngine_UI_BaseMeshEffect__get_graphic((UnityEngine_UI_BaseMeshEffect *)__this);
+  if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+  }
+  bVar4 = UnityEngine_Object__op_Inequality
+                    ((UnityEngine_Object *)pUVar5,(UnityEngine_Object *)0x0,(void *)0x0);
+  if (!bVar4) {
+    return;
+  }
+  pUVar5 = UnityEngine_UI_BaseMeshEffect__get_graphic((UnityEngine_UI_BaseMeshEffect *)__this);
+  if (pUVar5 == (UnityEngine_UI_Graphic *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+                    /* WARNING: Could not recover jumptable at 0x0422bb9c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*pUVar5->klass->vtable[0x1c].methodPtr)(pUVar5,pUVar5->klass->vtable[0x1c].method);
+  return;
+}
+

@@ -1,0 +1,111 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4222d68
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TilesRushMainItem__Setup
+          (Code_Views_TilesRushMainItem *__this,bool32 isCompleted,bool32 isLast,bool32 isCurrent,
+          int index,void *method)
+
+{
+  int iVar1;
+  uint uVar2;
+  System_String *pSVar3;
+  DG_Tweening_Core_TweenerCore_3 *t;
+  System_Object *t_00;
+  TMPro_TextMeshProUGUI *pTVar4;
+  uint in_fpscr;
+  float fVar5;
+  float fVar6;
+  float fVar7;
+  float fVar8;
+  System_Int32 SStack_28;
+  
+  if (cRam05cf4f48 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_DG_Tweening_TweenSettingsExtensions__SetEase<TweenerCore_3<Quaternion,_Vector3,_QuaternionOptions>>
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_DG_Tweening_TweenSettingsExtensions__SetLoops<TweenerCore_3<Quaternion,_Vector3,_QuaternionOptions>>
+              );
+    cRam05cf4f48 = '\x01';
+  }
+  iVar1 = 0x24;
+  if (isCompleted != 0) {
+    iVar1 = 0x20;
+  }
+  uVar2 = *(uint *)((int)&__this->klass + iVar1);
+  pTVar4 = __this->_numberText;
+  fVar5 = (float)VectorUnsignedToFloat(uVar2 >> 0x18,(byte)(in_fpscr >> 0x16) & 3);
+  SStack_28.m_value = 0;
+  fVar6 = (float)VectorUnsignedToFloat((uVar2 & 0xffff) >> 8,(byte)(in_fpscr >> 0x16) & 3);
+  fVar7 = (float)VectorUnsignedToFloat((uVar2 & 0xffffff) >> 0x10,(byte)(in_fpscr >> 0x16) & 3);
+  fVar8 = (float)VectorUnsignedToFloat(uVar2 & 0xff,(byte)(in_fpscr >> 0x16) & 3);
+  if (pTVar4 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (*pTVar4->klass->vtable[0x17].methodPtr)
+            (pTVar4,fVar8 / 255.0,fVar6 / 255.0,fVar7 / 255.0,fVar5 / 255.0,
+             pTVar4->klass->vtable[0x17].method);
+  if (__this->_lineGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_lineGo,isLast ^ 1);
+  if (__this->_rayGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_rayGo,isCurrent);
+  if (__this->_rewardViewGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_rewardViewGo,isCompleted ^ 1);
+  if (__this->_checkGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_checkGo,isCompleted);
+  SStack_28.m_value = index + 1;
+  pTVar4 = __this->_numberText;
+  pSVar3 = System_Int32__ToString(&SStack_28);
+  if (pTVar4 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (*pTVar4->klass->vtable[0x42].methodPtr)(pTVar4,pSVar3,pTVar4->klass->vtable[0x42].method);
+  if (__this->_grayCircleGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_grayCircleGo,(isCompleted ^ 1) & (isCurrent ^ 1));
+  iVar1 = 0x44;
+  if (isCurrent != 0) {
+    iVar1 = 0x40;
+  }
+  if (isCompleted != 0) {
+    iVar1 = 0x40;
+  }
+  if (__this->_bubbleImage == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_UI_Image__set_sprite
+            (__this->_bubbleImage,*(UnityEngine_Sprite **)((int)&__this->klass + iVar1));
+  if (isCurrent != 0) {
+    t = DG_Tweening_ShortcutExtensions__DORotate
+                  ((UnityEngine_Transform *)__this->_rayRect,
+                   (UnityEngine_Vector3)(ZEXT412(0xc3b40000) << 0x40),10.0,1);
+    t_00 = DG_Tweening_TweenSettingsExtensions__SetEase<Object>((System_Object *)t,1);
+    DG_Tweening_TweenSettingsExtensions__SetLoops<Object>
+              (t_00,-1,
+               Method_DG_Tweening_TweenSettingsExtensions__SetLoops<TweenerCore_3<Quaternion,_Vector3,_QuaternionOptions>>
+              );
+  }
+  return;
+}
+

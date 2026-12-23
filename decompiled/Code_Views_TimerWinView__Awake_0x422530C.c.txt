@@ -1,0 +1,32 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422530c
+// Exception landing pads: processed.
+
+void __stdcall_softfp Code_Views_TimerWinView__Awake(Code_Views_TimerWinView *__this,void *method)
+
+{
+  UnityEngine_Events_UnityAction *__this_00;
+  UnityEngine_Events_UnityEvent *__this_01;
+  
+  if (cRam05cf4f64 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&Method_Code_Views_TimerWinView_<Awake>b__5_0);
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Events_UnityAction_TypeInfo);
+    cRam05cf4f64 = '\x01';
+  }
+  if (__this->ExitButton == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_01 = (UnityEngine_Events_UnityEvent *)__this->ExitButton->m_OnClick;
+  __this_00 = il2cpp_codegen_object_new(UnityEngine_Events_UnityAction_TypeInfo);
+  UnityEngine_Events_UnityAction___ctor
+            (__this_00,(System_Object *)__this,Method_Code_Views_TimerWinView_<Awake>b__5_0,
+             (void *)0x0);
+  if (__this_01 == (UnityEngine_Events_UnityEvent *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Events_UnityEvent__AddListener(__this_01,__this_00);
+  return;
+}
+

@@ -1,0 +1,516 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421acb4
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_SubscriptionPopUpMainView__Dispose
+          (Code_Views_SubscriptionPopUpMainView *__this,void *method)
+
+{
+  Code_Views_SubscriptionDescriptionVerticalItemView *pCVar1;
+  bool bVar2;
+  DG_Tweening_Tween *t;
+  System_Action_2 *pSVar3;
+  int iVar4;
+  System_Collections_Generic_List_1 *pSVar5;
+  undefined4 uStack_58;
+  System_Collections_Generic_List_1_Enumerator *pSStack_54;
+  undefined4 uStack_50;
+  Code_Views_SubscriptionDescriptionItemView *pCStack_4c;
+  undefined4 uStack_48;
+  undefined4 uStack_44;
+  undefined4 uStack_40;
+  Code_Views_SubscriptionDescriptionVerticalItemView *pCStack_3c;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  Code_Views_SubscriptionDescriptionVerticalItemView *pCStack_2c;
+  
+  if (cRam05cf4ef3 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata
+              (&System_Action_2_System_String__System_Int32__TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_System_Collections_Generic_List_1_Enumerator<SubscriptionDescriptionItemView>__Dispose
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_System_Collections_Generic_List_1_Enumerator<SubscriptionDescriptionVerticalItemView>__Dispose
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_System_Collections_Generic_List_1_Enumerator<SubscriptionDescriptionVerticalItemView>__MoveNext
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_System_Collections_Generic_List_1_Enumerator<SubscriptionDescriptionItemView>__MoveNext
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_System_Collections_Generic_List_1_Enumerator<SubscriptionDescriptionItemView>__get_Current
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_System_Collections_Generic_List_1_Enumerator<SubscriptionDescriptionVerticalItemView>__get_Current
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_System_Collections_Generic_List_1<SubscriptionDescriptionVerticalItemView>__Clear
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_System_Collections_Generic_List_1<SubscriptionDescriptionItemView>__Clear);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_System_Collections_Generic_List_1<SubscriptionDescriptionItemView>__GetEnumerator
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_System_Collections_Generic_List_1<SubscriptionDescriptionVerticalItemView>__GetEnumerator
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_Code_Views_SubscriptionPopUpMainView_SubscriptionItemClicked);
+    cRam05cf4ef3 = '\x01';
+  }
+  uStack_44 = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x4);
+  uStack_40 = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x8);
+  pCStack_3c = *(Code_Views_SubscriptionDescriptionVerticalItemView **)
+                ((undefined1  [16])0x0 + (undefined1  [16])0xc);
+  t = __this->_tween;
+  uStack_38 = 0;
+  uStack_48 = 0;
+  uStack_34 = uStack_44;
+  uStack_30 = uStack_40;
+  pCStack_2c = pCStack_3c;
+  if (t != (DG_Tweening_Tween *)0x0) {
+    DG_Tweening_TweenExtensions__Kill(t,0);
+  }
+  __this->_tween = (DG_Tweening_Tween *)0x0;
+  Il2CppCodeGenWriteBarrier(&__this->_tween);
+  if (__this->_descriptionViews == (System_Collections_Generic_List_1 *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  System_Collections_Generic_List_1<Object>__GetEnumerator
+            (&uStack_58,__this->_descriptionViews,
+             Method_System_Collections_Generic_List_1<SubscriptionDescriptionItemView>__GetEnumerator
+            );
+  uStack_38 = uStack_58;
+  uStack_34 = pSStack_54;
+  uStack_30 = uStack_50;
+  pCStack_2c = (Code_Views_SubscriptionDescriptionVerticalItemView *)pCStack_4c;
+  uStack_58 = 0;
+  pSStack_54 = (System_Collections_Generic_List_1_Enumerator *)&uStack_38;
+  while (bVar2 = System_Collections_Generic_List_1_Enumerator<Object>__MoveNext
+                           ((System_Collections_Generic_List_1_Enumerator *)&uStack_38,
+                            Method_System_Collections_Generic_List_1_Enumerator<SubscriptionDescriptionItemView>__MoveNext
+                           ), pCVar1 = pCStack_2c, bVar2) {
+    pSVar3 = il2cpp_codegen_object_new(System_Action_2_System_String__System_Int32__TypeInfo);
+    System_Action_2<Object,Int32>___ctor
+              (pSVar3,(System_Object *)__this,
+               Method_Code_Views_SubscriptionPopUpMainView_SubscriptionItemClicked,(void *)0x0);
+    if (pCVar1 == (Code_Views_SubscriptionDescriptionVerticalItemView *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    Code_Views_SubscriptionDescriptionItemView__remove_OnItemClick
+              ((Code_Views_SubscriptionDescriptionItemView *)pCVar1,pSVar3);
+    ThirdParty_npg_ObjectPool_ObjectPoolExtensions__Recycle((UnityEngine_Component *)pCVar1,0.0);
+  }
+  System_Collections_Generic_List_1_Enumerator<Object>__Dispose
+            ((System_Collections_Generic_List_1_Enumerator *)&uStack_38);
+  if (__this->_descriptionVerticalViews == (System_Collections_Generic_List_1 *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  System_Collections_Generic_List_1<Object>__GetEnumerator
+            ((System_Collections_Generic_List_1_Enumerator *)&uStack_48,
+             __this->_descriptionVerticalViews,
+             Method_System_Collections_Generic_List_1<SubscriptionDescriptionVerticalItemView>__GetEnumerator
+            );
+  uStack_58 = 0;
+  pSStack_54 = (System_Collections_Generic_List_1_Enumerator *)&uStack_48;
+  while (bVar2 = System_Collections_Generic_List_1_Enumerator<Object>__MoveNext
+                           ((System_Collections_Generic_List_1_Enumerator *)&uStack_48,
+                            Method_System_Collections_Generic_List_1_Enumerator<SubscriptionDescriptionVerticalItemView>__MoveNext
+                           ), pCVar1 = pCStack_3c, bVar2) {
+    pSVar3 = il2cpp_codegen_object_new(System_Action_2_System_String__System_Int32__TypeInfo);
+    System_Action_2<Object,Int32>___ctor
+              (pSVar3,(System_Object *)__this,
+               Method_Code_Views_SubscriptionPopUpMainView_SubscriptionItemClicked,(void *)0x0);
+    if (pCVar1 == (Code_Views_SubscriptionDescriptionVerticalItemView *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    Code_Views_SubscriptionDescriptionVerticalItemView__remove_OnItemClick(pCVar1,pSVar3);
+    ThirdParty_npg_ObjectPool_ObjectPoolExtensions__Recycle((UnityEngine_Component *)pCVar1,0.0);
+  }
+  System_Collections_Generic_List_1_Enumerator<Object>__Dispose
+            ((System_Collections_Generic_List_1_Enumerator *)&uStack_48);
+  if (__this->_bonusLayout == (Code_Views_SubscriptionBonusLayout *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  Code_Views_SubscriptionBonusLayout__ClearViews(__this->_bonusLayout);
+  pSVar5 = __this->_descriptionViews;
+  if (pSVar5 == (System_Collections_Generic_List_1 *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  iVar4 = pSVar5->_size;
+  pSVar5->_size = 0;
+  pSVar5->_version = pSVar5->_version + 1;
+  if (0 < iVar4) {
+    System_Array__Clear((System_Array *)pSVar5->_items,0,iVar4);
+  }
+  pSVar5 = __this->_descriptionVerticalViews;
+  if (pSVar5 == (System_Collections_Generic_List_1 *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  iVar4 = pSVar5->_size;
+  pSVar5->_size = 0;
+  pSVar5->_version = pSVar5->_version + 1;
+  if (0 < iVar4) {
+    System_Array__Clear((System_Array *)pSVar5->_items,0,iVar4);
+  }
+  Code_Ui_UiWindow__Disable((Code_Ui_UiWindow *)__this);
+  return;
+}
+
+
+
+// ---- catch landing pad 0421afd0 for calls at 0x421ae04-0x421ae0c (entered by C++ unwinding, not normal flow) ----
+
+void Code_Views_SubscriptionPopUpMainView__Dispose_catch_pad0_shared(undefined4 param_1,int param_2)
+
+{
+  Code_Views_SubscriptionDescriptionVerticalItemView *__this;
+  bool bVar1;
+  System_Action_2 *__this_00;
+  undefined4 *puVar2;
+  int iVar3;
+  Code_Ui_UiWindow *unaff_r4;
+  Code_Views_SubscriptionBonusLayout *__this_01;
+  int iVar4;
+  void *ex;
+  System_Collections_Generic_List_1_Enumerator *unaff_r8;
+  undefined4 *unaff_r9;
+  undefined4 *unaff_r10;
+  System_Collections_Generic_List_1_Enumerator *in_stack_00000004;
+  Code_Views_SubscriptionDescriptionVerticalItemView *in_stack_0000001c;
+  
+  if (param_2 != 1) {
+    func_0x027a5eac();
+    __cxa_end_cleanup();
+                    /* WARNING: Subroutine does not return */
+    __clang_call_terminate();
+  }
+  puVar2 = (undefined4 *)__cxa_begin_catch();
+  ex = (void *)*puVar2;
+  __cxa_end_catch();
+  System_Collections_Generic_List_1_Enumerator<Object>__Dispose(in_stack_00000004);
+  if (ex != (void *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp__vm__Exception__Rethrow(ex);
+  }
+  if (*(int *)&unaff_r4[6].field_0x26 == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  System_Collections_Generic_List_1<Object>__GetEnumerator();
+  while (bVar1 = System_Collections_Generic_List_1_Enumerator<Object>__MoveNext
+                           (unaff_r8,
+                            Method_System_Collections_Generic_List_1_Enumerator<SubscriptionDescriptionVerticalItemView>__MoveNext
+                           ), __this = in_stack_0000001c, bVar1) {
+    __this_00 = il2cpp_codegen_object_new((void *)*unaff_r9);
+    System_Action_2<Object,Int32>___ctor
+              (__this_00,(System_Object *)unaff_r4,(void *)*unaff_r10,(void *)0x0);
+    if (__this == (Code_Views_SubscriptionDescriptionVerticalItemView *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    Code_Views_SubscriptionDescriptionVerticalItemView__remove_OnItemClick(__this,__this_00);
+    ThirdParty_npg_ObjectPool_ObjectPoolExtensions__Recycle((UnityEngine_Component *)__this,0.0);
+  }
+  System_Collections_Generic_List_1_Enumerator<Object>__Dispose
+            ((System_Collections_Generic_List_1_Enumerator *)&stack0x00000010);
+  __this_01 = *(Code_Views_SubscriptionBonusLayout **)((int)&unaff_r4[2]._graphicRaycaster + 2);
+  if (__this_01 == (Code_Views_SubscriptionBonusLayout *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  Code_Views_SubscriptionBonusLayout__ClearViews(__this_01);
+  iVar4 = *(int *)((int)&unaff_r4[6]._graphicRaycaster + 2);
+  if (iVar4 == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  iVar3 = *(int *)(iVar4 + 0xc);
+  *(undefined4 *)(iVar4 + 0xc) = 0;
+  *(int *)(iVar4 + 0x10) = *(int *)(iVar4 + 0x10) + 1;
+  if (0 < iVar3) {
+    System_Array__Clear(*(System_Array **)(iVar4 + 8),0,iVar3);
+  }
+  iVar4 = *(int *)&unaff_r4[6].field_0x26;
+  if (iVar4 == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  iVar3 = *(int *)(iVar4 + 0xc);
+  *(undefined4 *)(iVar4 + 0xc) = 0;
+  *(int *)(iVar4 + 0x10) = *(int *)(iVar4 + 0x10) + 1;
+  if (0 < iVar3) {
+    System_Array__Clear(*(System_Array **)(iVar4 + 8),0,iVar3);
+  }
+  Code_Ui_UiWindow__Disable(unaff_r4);
+  return;
+}
+
+
+
+// ---- catch landing pad 0421b020 for calls at 0x421ae1c-0x421ae60 (entered by C++ unwinding, not normal flow) ----
+
+void Code_Views_SubscriptionPopUpMainView__Dispose_catch_pad0_shared(undefined4 param_1,int param_2)
+
+{
+  Code_Views_SubscriptionDescriptionVerticalItemView *__this;
+  bool bVar1;
+  System_Action_2 *__this_00;
+  undefined4 *puVar2;
+  int iVar3;
+  Code_Ui_UiWindow *unaff_r4;
+  Code_Views_SubscriptionBonusLayout *__this_01;
+  int iVar4;
+  void *ex;
+  System_Collections_Generic_List_1_Enumerator *unaff_r8;
+  undefined4 *unaff_r9;
+  undefined4 *unaff_r10;
+  System_Collections_Generic_List_1_Enumerator *in_stack_00000004;
+  Code_Views_SubscriptionDescriptionVerticalItemView *in_stack_0000001c;
+  
+  if (param_2 != 1) {
+    func_0x027a5eac();
+    __cxa_end_cleanup();
+                    /* WARNING: Subroutine does not return */
+    __clang_call_terminate();
+  }
+  puVar2 = (undefined4 *)__cxa_begin_catch();
+  ex = (void *)*puVar2;
+  __cxa_end_catch();
+  System_Collections_Generic_List_1_Enumerator<Object>__Dispose(in_stack_00000004);
+  if (ex != (void *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp__vm__Exception__Rethrow(ex);
+  }
+  if (*(int *)&unaff_r4[6].field_0x26 == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  System_Collections_Generic_List_1<Object>__GetEnumerator();
+  while (bVar1 = System_Collections_Generic_List_1_Enumerator<Object>__MoveNext
+                           (unaff_r8,
+                            Method_System_Collections_Generic_List_1_Enumerator<SubscriptionDescriptionVerticalItemView>__MoveNext
+                           ), __this = in_stack_0000001c, bVar1) {
+    __this_00 = il2cpp_codegen_object_new((void *)*unaff_r9);
+    System_Action_2<Object,Int32>___ctor
+              (__this_00,(System_Object *)unaff_r4,(void *)*unaff_r10,(void *)0x0);
+    if (__this == (Code_Views_SubscriptionDescriptionVerticalItemView *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    Code_Views_SubscriptionDescriptionVerticalItemView__remove_OnItemClick(__this,__this_00);
+    ThirdParty_npg_ObjectPool_ObjectPoolExtensions__Recycle((UnityEngine_Component *)__this,0.0);
+  }
+  System_Collections_Generic_List_1_Enumerator<Object>__Dispose
+            ((System_Collections_Generic_List_1_Enumerator *)&stack0x00000010);
+  __this_01 = *(Code_Views_SubscriptionBonusLayout **)((int)&unaff_r4[2]._graphicRaycaster + 2);
+  if (__this_01 == (Code_Views_SubscriptionBonusLayout *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  Code_Views_SubscriptionBonusLayout__ClearViews(__this_01);
+  iVar4 = *(int *)((int)&unaff_r4[6]._graphicRaycaster + 2);
+  if (iVar4 == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  iVar3 = *(int *)(iVar4 + 0xc);
+  *(undefined4 *)(iVar4 + 0xc) = 0;
+  *(int *)(iVar4 + 0x10) = *(int *)(iVar4 + 0x10) + 1;
+  if (0 < iVar3) {
+    System_Array__Clear(*(System_Array **)(iVar4 + 8),0,iVar3);
+  }
+  iVar4 = *(int *)&unaff_r4[6].field_0x26;
+  if (iVar4 == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  iVar3 = *(int *)(iVar4 + 0xc);
+  *(undefined4 *)(iVar4 + 0xc) = 0;
+  *(int *)(iVar4 + 0x10) = *(int *)(iVar4 + 0x10) + 1;
+  if (0 < iVar3) {
+    System_Array__Clear(*(System_Array **)(iVar4 + 8),0,iVar3);
+  }
+  Code_Ui_UiWindow__Disable(unaff_r4);
+  return;
+}
+
+
+
+// ---- catch landing pad 0421afcc for calls at 0x421aeb8-0x421aec0 (entered by C++ unwinding, not normal flow) ----
+
+void Code_Views_SubscriptionPopUpMainView__Dispose_catch_pad2_shared(undefined4 param_1,int param_2)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  Code_Ui_UiWindow *unaff_r4;
+  Code_Views_SubscriptionBonusLayout *__this;
+  int iVar3;
+  void *ex;
+  System_Collections_Generic_List_1_Enumerator *in_stack_00000004;
+  
+  if (param_2 != 1) {
+    func_0x027a5ea8();
+    __cxa_end_cleanup();
+                    /* WARNING: Subroutine does not return */
+    __clang_call_terminate();
+  }
+  puVar1 = (undefined4 *)__cxa_begin_catch();
+  ex = (void *)*puVar1;
+  __cxa_end_catch();
+  System_Collections_Generic_List_1_Enumerator<Object>__Dispose(in_stack_00000004);
+  if (ex != (void *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp__vm__Exception__Rethrow(ex);
+  }
+  __this = *(Code_Views_SubscriptionBonusLayout **)((int)&unaff_r4[2]._graphicRaycaster + 2);
+  if (__this == (Code_Views_SubscriptionBonusLayout *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  Code_Views_SubscriptionBonusLayout__ClearViews(__this);
+  iVar3 = *(int *)((int)&unaff_r4[6]._graphicRaycaster + 2);
+  if (iVar3 == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  iVar2 = *(int *)(iVar3 + 0xc);
+  *(undefined4 *)(iVar3 + 0xc) = 0;
+  *(int *)(iVar3 + 0x10) = *(int *)(iVar3 + 0x10) + 1;
+  if (0 < iVar2) {
+    System_Array__Clear(*(System_Array **)(iVar3 + 8),0,iVar2);
+  }
+  iVar3 = *(int *)&unaff_r4[6].field_0x26;
+  if (iVar3 == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  iVar2 = *(int *)(iVar3 + 0xc);
+  *(undefined4 *)(iVar3 + 0xc) = 0;
+  *(int *)(iVar3 + 0x10) = *(int *)(iVar3 + 0x10) + 1;
+  if (0 < iVar2) {
+    System_Array__Clear(*(System_Array **)(iVar3 + 8),0,iVar2);
+  }
+  Code_Ui_UiWindow__Disable(unaff_r4);
+  return;
+}
+
+
+
+// ---- catch landing pad 0421afd4 for calls at 0x421aed0-0x421af14 (entered by C++ unwinding, not normal flow) ----
+
+void Code_Views_SubscriptionPopUpMainView__Dispose_catch_pad2_shared(undefined4 param_1,int param_2)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  Code_Ui_UiWindow *unaff_r4;
+  Code_Views_SubscriptionBonusLayout *__this;
+  int iVar3;
+  void *ex;
+  System_Collections_Generic_List_1_Enumerator *in_stack_00000004;
+  
+  if (param_2 != 1) {
+    func_0x027a5ea8();
+    __cxa_end_cleanup();
+                    /* WARNING: Subroutine does not return */
+    __clang_call_terminate();
+  }
+  puVar1 = (undefined4 *)__cxa_begin_catch();
+  ex = (void *)*puVar1;
+  __cxa_end_catch();
+  System_Collections_Generic_List_1_Enumerator<Object>__Dispose(in_stack_00000004);
+  if (ex != (void *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp__vm__Exception__Rethrow(ex);
+  }
+  __this = *(Code_Views_SubscriptionBonusLayout **)((int)&unaff_r4[2]._graphicRaycaster + 2);
+  if (__this == (Code_Views_SubscriptionBonusLayout *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  Code_Views_SubscriptionBonusLayout__ClearViews(__this);
+  iVar3 = *(int *)((int)&unaff_r4[6]._graphicRaycaster + 2);
+  if (iVar3 == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  iVar2 = *(int *)(iVar3 + 0xc);
+  *(undefined4 *)(iVar3 + 0xc) = 0;
+  *(int *)(iVar3 + 0x10) = *(int *)(iVar3 + 0x10) + 1;
+  if (0 < iVar2) {
+    System_Array__Clear(*(System_Array **)(iVar3 + 8),0,iVar2);
+  }
+  iVar3 = *(int *)&unaff_r4[6].field_0x26;
+  if (iVar3 == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  iVar2 = *(int *)(iVar3 + 0xc);
+  *(undefined4 *)(iVar3 + 0xc) = 0;
+  *(int *)(iVar3 + 0x10) = *(int *)(iVar3 + 0x10) + 1;
+  if (0 < iVar2) {
+    System_Array__Clear(*(System_Array **)(iVar3 + 8),0,iVar2);
+  }
+  Code_Ui_UiWindow__Disable(unaff_r4);
+  return;
+}
+
+
+
+// ---- cleanup landing pad 0421b014 for calls at 0x421afe8-0x421afec (entered by C++ unwinding, not normal flow) ----
+
+void Code_Views_SubscriptionPopUpMainView__Dispose_cleanup_pad4(void)
+
+{
+  func_0x027a5ea8();
+  __cxa_end_cleanup();
+                    /* WARNING: Subroutine does not return */
+  __clang_call_terminate();
+}
+
+
+
+// ---- catch landing pad 0421b06c for calls at 0x421b014-0x421b01c, 0x421b060-0x421b068 (entered by C++ unwinding, not normal flow) ----
+
+void __stdcall_softfp Code_Views_SubscriptionPopUpMainView__Dispose_catch_pad5_shared(void)
+
+{
+                    /* WARNING: Subroutine does not return */
+  Code_Views_SubscriptionPopUpMainView__Dispose_catch_pad5_shared();
+}
+
+
+
+// ---- cleanup landing pad 0421b060 for calls at 0x421b034-0x421b038 (entered by C++ unwinding, not normal flow) ----
+
+void Code_Views_SubscriptionPopUpMainView__Dispose_cleanup_pad6(void)
+
+{
+  func_0x027a5eac();
+  __cxa_end_cleanup();
+                    /* WARNING: Subroutine does not return */
+  Code_Views_SubscriptionPopUpMainView__Dispose_catch_pad5_shared();
+}
+

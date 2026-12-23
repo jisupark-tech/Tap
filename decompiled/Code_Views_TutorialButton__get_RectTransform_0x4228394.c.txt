@@ -1,0 +1,40 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4228394
+// Exception landing pads: processed.
+
+/* IL2CPP hidden argument `MethodInfo* method` is never read by this body: dropped from the
+   signature so callers do not show the stale register passed in it
+   (Tools/RecoverMappedFunctions.java). */
+
+UnityEngine_RectTransform * __stdcall_softfp
+Code_Views_TutorialButton__get_RectTransform(Code_Views_TutorialButton *__this)
+
+{
+  bool bVar1;
+  UnityEngine_RectTransform *pUVar2;
+  UnityEngine_RectTransform **p;
+  
+  if (cRam05cf4f7f == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_UnityEngine_Component__GetComponent<RectTransform>);
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Object_TypeInfo);
+    cRam05cf4f7f = '\x01';
+  }
+  p = &__this->_rectTransform;
+  if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+  }
+  bVar1 = UnityEngine_Object__op_Equality
+                    ((UnityEngine_Object *)*p,(UnityEngine_Object *)0x0,(void *)0x0);
+  if (bVar1) {
+    pUVar2 = (UnityEngine_RectTransform *)
+             UnityEngine_Component__GetComponent<Object>
+                       ((UnityEngine_Component *)__this,
+                        Method_UnityEngine_Component__GetComponent<RectTransform>);
+    __this->_rectTransform = pUVar2;
+    Il2CppCodeGenWriteBarrier(p);
+  }
+  return *p;
+}
+

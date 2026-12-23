@@ -1,0 +1,48 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421e6f4
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_SubscriptionStartView__Setup
+          (Code_Views_SubscriptionStartView *__this,int ticketsCount,int freeTrialDays,
+          float exitSeconds,void *method)
+
+{
+  DG_Tweening_Tween *pDVar1;
+  UnityEngine_GameObject *__this_00;
+  DG_Tweening_TweenCallback *__this_01;
+  
+  if (cRam05cf4f1f == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_Code_Views_SubscriptionStartView_<Setup>b__55_0);
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_TweenCallback_TypeInfo);
+    cRam05cf4f1f = '\x01';
+  }
+  __this->_ticketsCount = ticketsCount;
+  __this->_freeTrialDays = freeTrialDays;
+  Code_Views_SubscriptionStartView__RebuildLayouts(__this);
+  Code_Views_SubscriptionStartView__Translate(__this);
+  pDVar1 = __this->_tween;
+  if (pDVar1 != (DG_Tweening_Tween *)0x0) {
+    DG_Tweening_TweenExtensions__Kill(pDVar1,0);
+  }
+  if (__this->_exitButton == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_00 = UnityEngine_Component__get_gameObject((UnityEngine_Component *)__this->_exitButton);
+  if (__this_00 == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this_00,0);
+  __this_01 = il2cpp_codegen_object_new(DG_Tweening_TweenCallback_TypeInfo);
+  DG_Tweening_TweenCallback___ctor
+            (__this_01,(System_Object *)__this,
+             Method_Code_Views_SubscriptionStartView_<Setup>b__55_0,(void *)0x0);
+  pDVar1 = DG_Tweening_DOVirtual__DelayedCall(exitSeconds,__this_01,1);
+  __this->_tween = pDVar1;
+  Il2CppCodeGenWriteBarrier(&__this->_tween);
+  return;
+}
+

@@ -1,0 +1,20 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x42239fc
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TilesRushMainView___Awake_b__24_0(Code_Views_TilesRushMainView *__this,void *method)
+
+{
+  System_Action *pSVar1;
+  
+  pSVar1 = __this->OnClose;
+  if (pSVar1 == (System_Action *)0x0) {
+    return;
+  }
+                    /* WARNING: Could not recover jumptable at 0x04223a14. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*pSVar1->invoke_impl)(pSVar1->method_code,pSVar1->method);
+  return;
+}
+

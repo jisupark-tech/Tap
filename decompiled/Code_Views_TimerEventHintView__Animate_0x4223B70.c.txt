@@ -1,0 +1,158 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4223b70
+// Exception landing pads: processed.
+
+RSG_IPromise * __stdcall_softfp
+Code_Views_TimerEventHintView__Animate(Code_Views_TimerEventHintView *__this,void *method)
+
+{
+  RSG_Promise *__this_00;
+  DG_Tweening_Sequence *s;
+  DG_Tweening_Core_TweenerCore_3 *pDVar1;
+  DG_Tweening_TweenCallback *__this_01;
+  UnityEngine_UI_Image *pUVar2;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  
+  if (cRam05cf4f53 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_DOTween_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&RSG_Promise_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_Code_Views_TimerEventHintView_<Animate>b__23_0);
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_TweenCallback_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_DG_Tweening_TweenSettingsExtensions__OnComplete<Sequence>);
+    cRam05cf4f53 = '\x01';
+  }
+  if (__this->_mainCanvasGroup == (UnityEngine_CanvasGroup *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_CanvasGroup__set_alpha(__this->_mainCanvasGroup,1.0);
+  Code_Views_TimerEventHintView__Translate(__this);
+  __this_00 = il2cpp_codegen_object_new(RSG_Promise_TypeInfo);
+  RSG_Promise___ctor(__this_00);
+  __this->_promise = __this_00;
+  Il2CppCodeGenWriteBarrier(&__this->_promise);
+  if (__this->_button == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_UI_Selectable__set_interactable((UnityEngine_UI_Selectable *)__this->_button,0);
+  pUVar2 = __this->_bg;
+  if (pUVar2 == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (*pUVar2->klass->vtable[0x16].methodPtr)(&uStack_30,pUVar2,pUVar2->klass->vtable[0x16].method);
+  (*pUVar2->klass->vtable[0x17].methodPtr)
+            (pUVar2,uStack_30,uStack_2c,uStack_28,0,pUVar2->klass->vtable[0x17].method);
+  pUVar2 = __this->_hint1Image;
+  if (pUVar2 == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (*pUVar2->klass->vtable[0x16].methodPtr)(&uStack_30,pUVar2,pUVar2->klass->vtable[0x16].method);
+  (*pUVar2->klass->vtable[0x17].methodPtr)
+            (pUVar2,uStack_30,uStack_2c,uStack_28,0,pUVar2->klass->vtable[0x17].method);
+  if (__this->_comboBonusText == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  TMPro_TMP_Text__set_alpha((TMPro_TMP_Text *)__this->_comboBonusText,0.0);
+  if (__this->_hint1Text == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  TMPro_TMP_Text__set_alpha((TMPro_TMP_Text *)__this->_hint1Text,0.0);
+  pUVar2 = __this->_arrow1;
+  if (pUVar2 == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (*pUVar2->klass->vtable[0x16].methodPtr)(&uStack_30,pUVar2,pUVar2->klass->vtable[0x16].method);
+  (*pUVar2->klass->vtable[0x17].methodPtr)
+            (pUVar2,uStack_30,uStack_2c,uStack_28,0,pUVar2->klass->vtable[0x17].method);
+  pUVar2 = __this->_hint2Image;
+  if (pUVar2 == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (*pUVar2->klass->vtable[0x16].methodPtr)(&uStack_30,pUVar2,pUVar2->klass->vtable[0x16].method);
+  (*pUVar2->klass->vtable[0x17].methodPtr)
+            (pUVar2,uStack_30,uStack_2c,uStack_28,0,pUVar2->klass->vtable[0x17].method);
+  if (__this->_hint2Text == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  TMPro_TMP_Text__set_alpha((TMPro_TMP_Text *)__this->_hint2Text,0.0);
+  pUVar2 = __this->_arrow2;
+  if (pUVar2 == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (*pUVar2->klass->vtable[0x16].methodPtr)(&uStack_30,pUVar2,pUVar2->klass->vtable[0x16].method);
+  (*pUVar2->klass->vtable[0x17].methodPtr)
+            (pUVar2,uStack_30,uStack_2c,uStack_28,0,pUVar2->klass->vtable[0x17].method);
+  pUVar2 = __this->_hint3Image;
+  if (pUVar2 == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (*pUVar2->klass->vtable[0x16].methodPtr)(&uStack_30,pUVar2,pUVar2->klass->vtable[0x16].method);
+  (*pUVar2->klass->vtable[0x17].methodPtr)
+            (pUVar2,uStack_30,uStack_2c,uStack_28,0,pUVar2->klass->vtable[0x17].method);
+  if (__this->_hint3Text == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  TMPro_TMP_Text__set_alpha((TMPro_TMP_Text *)__this->_hint3Text,0.0);
+  if (__this->_tapToContinueText == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  TMPro_TMP_Text__set_alpha((TMPro_TMP_Text *)__this->_tapToContinueText,0.0);
+  if (DG_Tweening_DOTween_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(DG_Tweening_DOTween_TypeInfo);
+  }
+  s = DG_Tweening_DOTween__Sequence();
+  pDVar1 = DG_Tweening_DOTweenModuleUI__DOFade(__this->_bg,0.9,0.3);
+  DG_Tweening_TweenSettingsExtensions__Append(s,(DG_Tweening_Tween *)pDVar1);
+  pDVar1 = DG_Tweening_DOTweenModuleUI__DOFade(__this->_hint1Image,1.0,0.4);
+  DG_Tweening_TweenSettingsExtensions__Append(s,(DG_Tweening_Tween *)pDVar1);
+  pDVar1 = DG_Tweening_DOTweenModuleUI__DOFade
+                     ((UnityEngine_UI_Graphic *)__this->_comboBonusText,1.0,0.4);
+  DG_Tweening_TweenSettingsExtensions__Join(s,(DG_Tweening_Tween *)pDVar1);
+  pDVar1 = DG_Tweening_DOTweenModuleUI__DOFade((UnityEngine_UI_Graphic *)__this->_hint1Text,1.0,0.4)
+  ;
+  DG_Tweening_TweenSettingsExtensions__Join(s,(DG_Tweening_Tween *)pDVar1);
+  pDVar1 = DG_Tweening_DOTweenModuleUI__DOFade(__this->_arrow1,1.0,0.4);
+  DG_Tweening_TweenSettingsExtensions__Join(s,(DG_Tweening_Tween *)pDVar1);
+  DG_Tweening_TweenSettingsExtensions__AppendInterval(s,0.1);
+  pDVar1 = DG_Tweening_DOTweenModuleUI__DOFade(__this->_hint2Image,1.0,0.4);
+  DG_Tweening_TweenSettingsExtensions__Append(s,(DG_Tweening_Tween *)pDVar1);
+  pDVar1 = DG_Tweening_DOTweenModuleUI__DOFade((UnityEngine_UI_Graphic *)__this->_hint2Text,1.0,0.4)
+  ;
+  DG_Tweening_TweenSettingsExtensions__Join(s,(DG_Tweening_Tween *)pDVar1);
+  pDVar1 = DG_Tweening_DOTweenModuleUI__DOFade(__this->_arrow2,1.0,0.4);
+  DG_Tweening_TweenSettingsExtensions__Join(s,(DG_Tweening_Tween *)pDVar1);
+  DG_Tweening_TweenSettingsExtensions__AppendInterval(s,0.1);
+  pDVar1 = DG_Tweening_DOTweenModuleUI__DOFade(__this->_hint3Image,1.0,0.4);
+  DG_Tweening_TweenSettingsExtensions__Append(s,(DG_Tweening_Tween *)pDVar1);
+  pDVar1 = DG_Tweening_DOTweenModuleUI__DOFade((UnityEngine_UI_Graphic *)__this->_hint3Text,1.0,0.4)
+  ;
+  DG_Tweening_TweenSettingsExtensions__Join(s,(DG_Tweening_Tween *)pDVar1);
+  DG_Tweening_TweenSettingsExtensions__AppendInterval(s,0.1);
+  pDVar1 = DG_Tweening_DOTweenModuleUI__DOFade
+                     ((UnityEngine_UI_Graphic *)__this->_tapToContinueText,1.0,0.4);
+  DG_Tweening_TweenSettingsExtensions__Append(s,(DG_Tweening_Tween *)pDVar1);
+  __this_01 = il2cpp_codegen_object_new(DG_Tweening_TweenCallback_TypeInfo);
+  DG_Tweening_TweenCallback___ctor
+            (__this_01,(System_Object *)__this,Method_Code_Views_TimerEventHintView_<Animate>b__23_0
+             ,(void *)0x0);
+  DG_Tweening_TweenSettingsExtensions__OnComplete<Object>((System_Object *)s,__this_01);
+  return (RSG_IPromise *)__this_00;
+}
+

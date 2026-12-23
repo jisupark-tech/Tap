@@ -1,0 +1,12 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422b770
+// Exception landing pads: processed.
+
+void __stdcall_softfp Code_Views_TutorialView___ctor(Code_Views_TutorialView *__this,void *method)
+
+{
+  __this->_duration = 0.3;
+  Code_Ui_UiWindow___ctor((Code_Ui_UiWindow *)__this);
+  return;
+}
+

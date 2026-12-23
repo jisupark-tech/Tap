@@ -1,0 +1,11 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421f6b8
+// Exception landing pads: processed.
+
+void __stdcall_softfp Code_Views_TextPanel__Awake(Code_Views_TextPanel *__this,void *method)
+
+{
+  __this->_startEmptySize = __this->EmptyTextSize;
+  return;
+}
+

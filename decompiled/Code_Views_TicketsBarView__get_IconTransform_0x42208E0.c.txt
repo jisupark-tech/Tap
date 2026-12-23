@@ -1,0 +1,11 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x42208e0
+// Exception landing pads: processed.
+
+UnityEngine_RectTransform * __stdcall_softfp
+Code_Views_TicketsBarView__get_IconTransform(Code_Views_TicketsBarView *__this,void *method)
+
+{
+  return __this->_iconTransform;
+}
+

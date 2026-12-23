@@ -1,0 +1,47 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4226ef0
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TravelLevelView___c__DisplayClass55_0___ShowCompletion_b__0
+          (Code_Views_TravelLevelView___c__DisplayClass55_0 *__this,void *method)
+
+{
+  UnityEngine_GameObject *pUVar1;
+  DG_Tweening_Sequence **p;
+  
+  if (__this->__4__this == (Code_Views_TravelLevelView *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar1 = __this->__4__this->_rayGo;
+  if (pUVar1 == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(pUVar1,0);
+  if (__this->__4__this == (Code_Views_TravelLevelView *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar1 = __this->__4__this->_lockedIconGo;
+  if (pUVar1 == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(pUVar1,0);
+  if (__this->__4__this == (Code_Views_TravelLevelView *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  p = &__this->__4__this->_showSequence;
+  *p = (DG_Tweening_Sequence *)0x0;
+  Il2CppCodeGenWriteBarrier(p);
+  if (__this->promise == (RSG_Promise *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  RSG_Promise__Resolve(__this->promise);
+  return;
+}
+

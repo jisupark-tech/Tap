@@ -1,0 +1,67 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x42266a0
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TravelLevelView__ToggleLoading
+          (Code_Views_TravelLevelView *__this,bool32 isActive,void *method)
+
+{
+  bool bVar1;
+  uint value;
+  
+  if (cRam05cf4f71 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Object_TypeInfo);
+    cRam05cf4f71 = '\x01';
+  }
+  if (__this->_button == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  value = isActive ^ 1;
+  UnityEngine_UI_Selectable__set_interactable((UnityEngine_UI_Selectable *)__this->_button,value);
+  if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+  }
+  bVar1 = UnityEngine_Object__op_Inequality
+                    ((UnityEngine_Object *)__this->_loadingGo,(UnityEngine_Object *)0x0,(void *)0x0)
+  ;
+  if (bVar1) {
+    if (__this->_loadingGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_GameObject__SetActive(__this->_loadingGo,isActive);
+  }
+  if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+  }
+  bVar1 = UnityEngine_Object__op_Inequality
+                    ((UnityEngine_Object *)__this->_maskGo,(UnityEngine_Object *)0x0,(void *)0x0);
+  if (bVar1) {
+    if (__this->_maskGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_GameObject__SetActive(__this->_maskGo,value);
+  }
+  if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+  }
+  bVar1 = UnityEngine_Object__op_Inequality
+                    ((UnityEngine_Object *)__this->_lockedIconGo,(UnityEngine_Object *)0x0,
+                     (void *)0x0);
+  if (!bVar1) {
+    return;
+  }
+  if (__this->_lockedIconGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_lockedIconGo,value);
+  return;
+}
+

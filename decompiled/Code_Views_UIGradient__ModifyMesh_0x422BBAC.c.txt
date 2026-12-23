@@ -1,0 +1,38 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422bbac
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_UIGradient__ModifyMesh
+          (Code_Views_UIGradient *__this,UnityEngine_UI_VertexHelper *vertexHelper,void *method)
+
+{
+  char cVar1;
+  System_Collections_Generic_List_1 *__this_00;
+  
+  if (cRam05cf4f9f == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_System_Collections_Generic_List_1<UIVertex>___ctor);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&System_Collections_Generic_List_1_UnityEngine_UIVertex__TypeInfo);
+    cRam05cf4f9f = '\x01';
+  }
+  cVar1 = (*__this->klass->vtable[9].methodPtr)(__this,__this->klass->vtable[9].method);
+  if (cVar1 == '\0') {
+    return;
+  }
+  __this_00 = il2cpp_codegen_object_new
+                        (System_Collections_Generic_List_1_UnityEngine_UIVertex__TypeInfo);
+  System_Collections_Generic_List_1<UIVertex>___ctor
+            (__this_00,Method_System_Collections_Generic_List_1<UIVertex>___ctor);
+  if (vertexHelper != (UnityEngine_UI_VertexHelper *)0x0) {
+    UnityEngine_UI_VertexHelper__GetUIVertexStream(vertexHelper,__this_00);
+    Code_Views_UIGradient__ModifyVertices(__this,__this_00);
+    UnityEngine_UI_VertexHelper__Clear(vertexHelper);
+    UnityEngine_UI_VertexHelper__AddUIVertexTriangleStream(vertexHelper,__this_00);
+    return;
+  }
+                    /* WARNING: Subroutine does not return */
+  il2cpp_codegen_raise_null_reference_exception();
+}
+

@@ -1,0 +1,55 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421f928
+// Exception landing pads: processed.
+
+/* IL2CPP hidden argument `MethodInfo* method` is never read by this body: dropped from the
+   signature so callers do not show the stale register passed in it
+   (Tools/RecoverMappedFunctions.java). */
+
+void __stdcall_softfp Code_Views_TextPanel__ResizeFwayText(Code_Views_TextPanel *__this)
+
+{
+  float fVar1;
+  UnityEngine_RectTransform *pUVar2;
+  float fVar3;
+  UnityEngine_Vector2 value;
+  UnityEngine_Vector2 value_00;
+  UnityEngine_Vector2 aUStack_28 [3];
+  
+  if (__this->FwayText == (Code_Views_FwayTMPUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  Code_Views_FwayTMPUI__ForceMeshUpdate(__this->FwayText);
+  if (__this->FwayText == (Code_Views_FwayTMPUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  fVar1 = Code_Views_FwayTMPUI__get_preferredWidth(__this->FwayText);
+  if (__this->UseMaxWidth != false) {
+    if (__this->MaxTextWidth < fVar1) {
+      fVar1 = __this->MaxTextWidth;
+    }
+  }
+  pUVar2 = __this->TextRect;
+  if (pUVar2 != (UnityEngine_RectTransform *)0x0) {
+    UnityEngine_RectTransform__get_sizeDelta(aUStack_28,pUVar2);
+    value.y = aUStack_28[0].y;
+    value.x = fVar1;
+    UnityEngine_RectTransform__set_sizeDelta(pUVar2,value,(void *)0x0);
+    fVar3 = __this->EmptyTextSize;
+    pUVar2 = __this->RectTransform;
+    if (pUVar2 != (UnityEngine_RectTransform *)0x0) {
+      UnityEngine_RectTransform__get_sizeDelta(aUStack_28,pUVar2);
+      value_00.y = aUStack_28[0].y;
+      value_00.x = fVar1 + fVar3;
+      UnityEngine_RectTransform__set_sizeDelta(pUVar2,value_00,(void *)0x0);
+      return;
+    }
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+                    /* WARNING: Subroutine does not return */
+  il2cpp_codegen_raise_null_reference_exception();
+}
+

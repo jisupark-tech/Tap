@@ -1,0 +1,11 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4220f64
+// Exception landing pads: processed.
+
+UnityEngine_SpriteRenderer * __stdcall_softfp
+Code_Views_TileHighlightView__get_SpriteRenderer(Code_Views_TileHighlightView *__this,void *method)
+
+{
+  return __this->_spriteRenderer;
+}
+

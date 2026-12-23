@@ -1,0 +1,30 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x42218ac
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TileRushCardView__SetCompleted(Code_Views_TileRushCardView *__this,void *method)
+
+{
+  UnityEngine_Transform *__this_00;
+  
+  if (__this->RewardView == (Code_Views_TileRushRewardItemView *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_00 = (UnityEngine_Transform *)__this->RewardView->_rectTransform;
+  if (cRam05ceaae7 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+    cRam05ceaae7 = '\x01';
+  }
+  if (__this_00 == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Transform__set_localScale
+            (__this_00,UnityEngine_Vector3_TypeInfo->static_fields->zeroVector);
+  __this->_progress = __this->_max;
+  Code_Views_TileRushCardView__Translate(__this);
+  return;
+}
+

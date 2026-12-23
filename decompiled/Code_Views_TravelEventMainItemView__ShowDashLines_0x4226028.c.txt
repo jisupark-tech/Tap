@@ -1,0 +1,36 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4226028
+// Exception landing pads: processed.
+
+DG_Tweening_Tween * __stdcall_softfp
+Code_Views_TravelEventMainItemView__ShowDashLines
+          (Code_Views_TravelEventMainItemView *__this,float showDuration,void *method)
+
+{
+  DG_Tweening_TweenCallback_1 *__this_00;
+  DG_Tweening_Tweener *pDVar1;
+  Il2CppArray *pIVar2;
+  uint in_fpscr;
+  float to;
+  
+  if (cRam05cf4f6a == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_Code_Views_TravelEventMainItemView_<ShowDashLines>b__15_0);
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_TweenCallback_1_System_Single__TypeInfo)
+    ;
+    cRam05cf4f6a = '\x01';
+  }
+  pIVar2 = __this->_dashLines;
+  if (pIVar2 == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_00 = il2cpp_codegen_object_new(DG_Tweening_TweenCallback_1_System_Single__TypeInfo);
+  DG_Tweening_TweenCallback_1<Single>___ctor
+            (__this_00,(System_Object *)__this,
+             Method_Code_Views_TravelEventMainItemView_<ShowDashLines>b__15_0,(void *)0x0);
+  to = (float)VectorSignedToFloat(pIVar2->max_length,(byte)(in_fpscr >> 0x16) & 3);
+  pDVar1 = DG_Tweening_DOVirtual__Float(0.0,to,showDuration,__this_00,(void *)0x0);
+  return (DG_Tweening_Tween *)pDVar1;
+}
+

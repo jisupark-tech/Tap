@@ -1,0 +1,33 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4224138
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TimerEventHintView___Awake_b__21_0(Code_Views_TimerEventHintView *__this,void *method)
+
+{
+  DG_Tweening_Core_TweenerCore_3 *t;
+  DG_Tweening_TweenCallback *__this_00;
+  
+  if (cRam05cf4f54 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&Method_Code_Views_TimerEventHintView_<Awake>b__21_1)
+    ;
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_TweenCallback_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_DG_Tweening_TweenSettingsExtensions__OnComplete<TweenerCore_3<Single,_Single,_FloatOptions>>
+              );
+    cRam05cf4f54 = '\x01';
+  }
+  if (__this->_promise != (RSG_Promise *)0x0) {
+    t = DG_Tweening_DOTweenModuleUI__DOFade(__this->_mainCanvasGroup,0.0,0.3);
+    __this_00 = il2cpp_codegen_object_new(DG_Tweening_TweenCallback_TypeInfo);
+    DG_Tweening_TweenCallback___ctor
+              (__this_00,(System_Object *)__this,Method_Code_Views_TimerEventHintView_<Awake>b__21_1
+               ,(void *)0x0);
+    DG_Tweening_TweenSettingsExtensions__OnComplete<Object>((System_Object *)t,__this_00);
+    return;
+  }
+  return;
+}
+

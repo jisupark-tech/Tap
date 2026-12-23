@@ -1,0 +1,51 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4221774
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TileRushCardView__Setup
+          (Code_Views_TileRushCardView *__this,int allRewards,int claimedRewards,int tiles,
+          int progress,void *method)
+
+{
+  UnityEngine_Transform *__this_00;
+  UnityEngine_RectTransform *__this_01;
+  uint in_fpscr;
+  float fVar1;
+  float fVar2;
+  UnityEngine_Vector2 value;
+  UnityEngine_Vector2 UStack_2c;
+  
+  __this->_isShowed = false;
+  if (__this->RewardView == (Code_Views_TileRushRewardItemView *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_00 = (UnityEngine_Transform *)__this->RewardView->_rectTransform;
+  if (cRam05ceaae5 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+    cRam05ceaae5 = '\x01';
+  }
+  if (__this_00 == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Transform__set_localScale
+            (__this_00,UnityEngine_Vector3_TypeInfo->static_fields->oneVector);
+  __this_01 = __this->_fillRect;
+  __this->_progress = claimedRewards;
+  __this->_max = allRewards;
+  if (__this_01 != (UnityEngine_RectTransform *)0x0) {
+    UnityEngine_RectTransform__get_sizeDelta(&UStack_2c,__this_01);
+    fVar1 = (float)VectorSignedToFloat(tiles,(byte)(in_fpscr >> 0x16) & 3);
+    fVar2 = (float)VectorSignedToFloat(progress,(byte)(in_fpscr >> 0x16) & 3);
+    value.y = UStack_2c.y;
+    value.x = (fVar2 / fVar1) * 584.0;
+    UnityEngine_RectTransform__set_sizeDelta(__this_01,value,(void *)0x0);
+    Code_Views_TileRushCardView__Translate(__this);
+    return;
+  }
+                    /* WARNING: Subroutine does not return */
+  il2cpp_codegen_raise_null_reference_exception();
+}
+

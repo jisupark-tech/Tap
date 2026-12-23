@@ -1,0 +1,41 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x42247f8
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TimerModeTimeoutView__add_OnRestore
+          (Code_Views_TimerModeTimeoutView *__this,System_Action_1 *value,void *method)
+
+{
+  Il2CppClass *targetType;
+  System_Action_1 *a;
+  System_Delegate *obj;
+  System_Action_1 *pSVar1;
+  void *value_00;
+  bool bVar2;
+  
+  if (cRam05cf4f5c == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata
+              (&System_Action_1_Code_States_Merge_States_RestoreHeartType__TypeInfo);
+    cRam05cf4f5c = '\x01';
+  }
+  a = __this->OnRestore;
+  do {
+    value_00 = (void *)0x0;
+    obj = System_Delegate__Combine((System_Delegate *)a,(System_Delegate *)value);
+    targetType = System_Action_1_Code_States_Merge_States_RestoreHeartType__TypeInfo;
+    if (obj != (System_Delegate *)0x0) {
+      value_00 = IsInst(obj,System_Action_1_Code_States_Merge_States_RestoreHeartType__TypeInfo);
+      if (value_00 == (void *)0x0) {
+                    /* WARNING: Subroutine does not return */
+        RaiseInvalidCastException(obj,targetType);
+      }
+    }
+    pSVar1 = il2cpp__icalls__mscorlib__System__Threading__Interlocked__CompareExchange_T
+                       (&__this->OnRestore,value_00,a);
+    bVar2 = pSVar1 != a;
+    a = pSVar1;
+  } while (bVar2);
+  return;
+}
+

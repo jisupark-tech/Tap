@@ -1,0 +1,63 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4225060
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TimerModeTimeoutView__SetAdsButtonActive
+          (Code_Views_TimerModeTimeoutView *__this,bool32 active,void *method)
+
+{
+  Il2CppArray *pIVar1;
+  Il2CppArray *pIVar2;
+  uint uVar3;
+  Il2CppClass *pIVar4;
+  
+  if (__this->_adButton == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  uVar3 = 0;
+  UnityEngine_UI_Selectable__set_interactable((UnityEngine_UI_Selectable *)__this->_adButton,active)
+  ;
+  while( true ) {
+    if (__this->_adButtonSprites == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    if ((int)__this->_adButtonSprites->max_length <= (int)uVar3) {
+      return;
+    }
+    pIVar1 = __this->_adButtonSprites;
+    if (pIVar1 == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    if (pIVar1->max_length <= uVar3) break;
+    if (active == 0) {
+      pIVar2 = __this->_adButtonInactiveColors;
+    }
+    else {
+      pIVar2 = __this->_adButtonActiveColors;
+    }
+    pIVar4 = (&pIVar1[1].klass)[uVar3];
+    if (pIVar2 == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    if (pIVar2->max_length <= uVar3) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_index_out_of_range_exception();
+    }
+    if (pIVar4 == (Il2CppClass *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    (**(code **)((int)pIVar4->image + 0x178))
+              (pIVar4,pIVar2[uVar3 + 1].klass,pIVar2[uVar3 + 1].monitor,pIVar2[uVar3 + 1].bounds,
+               pIVar2[uVar3 + 1].max_length,*(undefined4 *)((int)pIVar4->image + 0x17c));
+    uVar3 = uVar3 + 1;
+  }
+                    /* WARNING: Subroutine does not return */
+  il2cpp_codegen_raise_index_out_of_range_exception();
+}
+

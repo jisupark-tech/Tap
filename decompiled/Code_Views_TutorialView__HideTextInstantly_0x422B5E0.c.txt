@@ -1,0 +1,62 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422b5e0
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialView__HideTextInstantly(Code_Views_TutorialView *__this,void *method)
+
+{
+  UnityEngine_GameObject *pUVar1;
+  UnityEngine_Transform *pUVar2;
+  
+  if (__this->_textTween != (DG_Tweening_Tween *)0x0) {
+    DG_Tweening_TweenExtensions__Kill(__this->_textTween,0);
+  }
+  pUVar2 = (UnityEngine_Transform *)__this->_textRt;
+  if (cRam05ceaae7 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+    cRam05ceaae7 = '\x01';
+  }
+  if (pUVar2 == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Transform__set_localScale
+            (pUVar2,UnityEngine_Vector3_TypeInfo->static_fields->zeroVector);
+  if ((UnityEngine_Component *)__this->_textRt == (UnityEngine_Component *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar1 = UnityEngine_Component__get_gameObject((UnityEngine_Component *)__this->_textRt);
+  if (pUVar1 == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(pUVar1,0);
+  if (__this->_dialogueTextTween != (DG_Tweening_Tween *)0x0) {
+    DG_Tweening_TweenExtensions__Kill(__this->_dialogueTextTween,0);
+  }
+  pUVar2 = (UnityEngine_Transform *)__this->_dialogueTextRt;
+  if (cRam05ceaae7 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+    cRam05ceaae7 = '\x01';
+  }
+  if (pUVar2 == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Transform__set_localScale
+            (pUVar2,UnityEngine_Vector3_TypeInfo->static_fields->zeroVector);
+  if ((UnityEngine_Component *)__this->_dialogueTextRt == (UnityEngine_Component *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar1 = UnityEngine_Component__get_gameObject((UnityEngine_Component *)__this->_dialogueTextRt);
+  if (pUVar1 == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(pUVar1,0);
+  return;
+}
+

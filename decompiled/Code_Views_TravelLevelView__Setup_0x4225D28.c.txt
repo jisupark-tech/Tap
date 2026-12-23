@@ -1,0 +1,123 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4225d28
+// Exception landing pads: processed.
+
+/* IL2CPP hidden argument `MethodInfo* method` is never read by this body: dropped from the
+   signature so callers do not show the stale register passed in it
+   (Tools/RecoverMappedFunctions.java). */
+
+void __stdcall_softfp
+Code_Views_TravelLevelView__Setup
+          (Code_Views_TravelLevelView *__this,bool32 isCompleted,bool32 lastLevel,bool32 isCurrent,
+          int index,System_String *levelId)
+
+{
+  UnityEngine_Vector3_StaticFields *pUVar1;
+  int iVar2;
+  uint uVar3;
+  System_String *pSVar4;
+  UnityEngine_UI_Image *pUVar5;
+  TMPro_TextMeshProUGUI *pTVar6;
+  UnityEngine_Transform *__this_00;
+  uint in_fpscr;
+  float fVar7;
+  float fVar8;
+  float fVar9;
+  float fVar10;
+  UnityEngine_Vector3 value;
+  System_Int32 SStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  
+  __this->_levelId = levelId;
+  SStack_38.m_value = 0;
+  __this->_isCurrent = SUB41(isCurrent,0);
+  __this->_isCompleted = SUB41(isCompleted,0);
+  Il2CppCodeGenWriteBarrier(&__this->_levelId);
+  if (__this->_rayGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_rayGo,0);
+  if (__this->_maskRect == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__set_sizeDelta(__this->_maskRect,__this->_iconSize,(void *)0x0);
+  pUVar5 = __this->_levelIcon;
+  if (pUVar5 == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (*pUVar5->klass->vtable[0x16].methodPtr)(&uStack_34,pUVar5,pUVar5->klass->vtable[0x16].method);
+  (*pUVar5->klass->vtable[0x17].methodPtr)
+            (pUVar5,uStack_34,uStack_30,uStack_2c,0x3f800000,pUVar5->klass->vtable[0x17].method);
+  __this->_isLastStageLevel = SUB41(lastLevel,0);
+  if (__this->_giftGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_giftGo,lastLevel & ~isCompleted);
+  if (__this->_lockGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_lockGo,(isCompleted | isCurrent) ^ 1);
+  __this_00 = (UnityEngine_Transform *)__this->_rectTransform;
+  if (isCurrent == 0) {
+    if (cRam05ceaae5 == '\0') {
+      il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+      cRam05ceaae5 = '\x01';
+    }
+    pUVar1 = UnityEngine_Vector3_TypeInfo->static_fields;
+    fVar7 = (pUVar1->oneVector).x;
+    fVar8 = (pUVar1->oneVector).y;
+    fVar9 = (pUVar1->oneVector).z;
+  }
+  else {
+    if (cRam05ceaae5 == '\0') {
+      il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+      cRam05ceaae5 = '\x01';
+    }
+    pUVar1 = UnityEngine_Vector3_TypeInfo->static_fields;
+    fVar8 = (pUVar1->oneVector).y * 1.15;
+    fVar9 = (pUVar1->oneVector).z * 1.15;
+    fVar7 = (pUVar1->oneVector).x * 1.15;
+  }
+  if (__this_00 == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  value.y = fVar8;
+  value.x = fVar7;
+  value.z = fVar9;
+  UnityEngine_Transform__set_localScale(__this_00,value);
+  iVar2 = 0x20;
+  if (isCompleted != 0) {
+    iVar2 = 0x24;
+  }
+  uVar3 = *(uint *)((int)&__this->klass + iVar2);
+  pTVar6 = __this->_number;
+  fVar8 = (float)VectorUnsignedToFloat(uVar3 >> 0x18,(byte)(in_fpscr >> 0x16) & 3);
+  fVar9 = (float)VectorUnsignedToFloat((uVar3 & 0xffff) >> 8,(byte)(in_fpscr >> 0x16) & 3);
+  fVar7 = (float)VectorUnsignedToFloat((uVar3 & 0xffffff) >> 0x10,(byte)(in_fpscr >> 0x16) & 3);
+  fVar10 = (float)VectorUnsignedToFloat(uVar3 & 0xff,(byte)(in_fpscr >> 0x16) & 3);
+  if (pTVar6 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (*pTVar6->klass->vtable[0x17].methodPtr)
+            (pTVar6,fVar10 / 255.0,fVar9 / 255.0,fVar7 / 255.0,fVar8 / 255.0,
+             pTVar6->klass->vtable[0x17].method);
+  SStack_38.m_value = index + 1;
+  pTVar6 = __this->_number;
+  pSVar4 = System_Int32__ToString(&SStack_38);
+  if (pTVar6 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (*pTVar6->klass->vtable[0x42].methodPtr)(pTVar6,pSVar4,pTVar6->klass->vtable[0x42].method);
+  return;
+}
+

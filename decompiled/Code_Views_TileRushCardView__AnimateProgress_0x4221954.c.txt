@@ -1,0 +1,58 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4221954
+// Exception landing pads: processed.
+
+RSG_IPromise * __stdcall_softfp
+Code_Views_TileRushCardView__AnimateProgress
+          (Code_Views_TileRushCardView *__this,int tiles,int progress,void *method)
+
+{
+  RSG_Promise *__this_00;
+  DG_Tweening_Sequence *s;
+  DG_Tweening_Core_TweenerCore_3 *t;
+  DG_Tweening_TweenCallback *__this_01;
+  uint in_fpscr;
+  float fVar1;
+  float fVar2;
+  UnityEngine_Vector2 endValue;
+  UnityEngine_Vector2 aUStack_30 [2];
+  
+  if (cRam05cf4f41 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_DOTween_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&RSG_Promise_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_TweenCallback_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_DG_Tweening_TweenSettingsExtensions__OnComplete<Sequence>);
+    cRam05cf4f41 = '\x01';
+  }
+  __this_00 = il2cpp_codegen_object_new(RSG_Promise_TypeInfo);
+  RSG_Promise___ctor(__this_00);
+  if (__this->_fillRect == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__get_sizeDelta(aUStack_30,__this->_fillRect);
+  fVar1 = (float)VectorSignedToFloat(tiles,(byte)(in_fpscr >> 0x16) & 3);
+  fVar2 = (float)VectorSignedToFloat(progress,(byte)(in_fpscr >> 0x16) & 3);
+  fVar1 = (fVar2 / fVar1) * 584.0;
+  if (DG_Tweening_DOTween_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(DG_Tweening_DOTween_TypeInfo);
+  }
+  s = DG_Tweening_DOTween__Sequence();
+  endValue.y = aUStack_30[0].y;
+  endValue.x = fVar1;
+  t = DG_Tweening_DOTweenModuleUI__DOSizeDelta(__this->_fillRect,endValue,0.5,0);
+  DG_Tweening_TweenSettingsExtensions__Append(s,(DG_Tweening_Tween *)t);
+  __this_01 = il2cpp_codegen_object_new(DG_Tweening_TweenCallback_TypeInfo);
+  if (__this_00 == (RSG_Promise *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  DG_Tweening_TweenCallback___ctor
+            (__this_01,(System_Object *)__this_00,__this_00->klass->vtable[0x1d].method,(void *)0x0)
+  ;
+  DG_Tweening_TweenSettingsExtensions__OnComplete<Object>((System_Object *)s,__this_01);
+  return (RSG_IPromise *)__this_00;
+}
+

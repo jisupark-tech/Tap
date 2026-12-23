@@ -1,0 +1,11 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422a468
+// Exception landing pads: processed.
+
+Code_Views_TutorialButton * __stdcall_softfp
+Code_Views_TutorialView__get_Prefab(Code_Views_TutorialView *__this,void *method)
+
+{
+  return __this->_prefab;
+}
+

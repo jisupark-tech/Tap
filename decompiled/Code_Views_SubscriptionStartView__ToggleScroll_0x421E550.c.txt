@@ -1,0 +1,17 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421e550
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_SubscriptionStartView__ToggleScroll
+          (Code_Views_SubscriptionStartView *__this,bool32 isActive,void *method)
+
+{
+  if (__this->_scrollRect == (UnityEngine_UI_ScrollRect *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Behaviour__set_enabled((UnityEngine_Behaviour *)__this->_scrollRect,isActive);
+  return;
+}
+

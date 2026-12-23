@@ -1,0 +1,66 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4224a50
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TimerModeTimeoutView__SetTimers
+          (Code_Views_TimerModeTimeoutView *__this,int timers,void *method)
+
+{
+  System_Object *arg0;
+  System_String *pSVar1;
+  UnityEngine_RectTransform *__this_00;
+  UnityEngine_RectTransform *__this_01;
+  TMPro_TextMeshProUGUI *pTVar2;
+  float fVar3;
+  UnityEngine_Vector2 value;
+  UnityEngine_Vector2 UStack_24;
+  int iStack_1c;
+  
+  if (cRam05cf4f5f == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&StringLiteral_x_0_);
+    cRam05cf4f5f = '\x01';
+  }
+  if (__this->_giveTimersGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_giveTimersGo,(uint)(0 < timers));
+  pTVar2 = __this->_giveTimersText;
+  iStack_1c = timers;
+  arg0 = Box(pvRam05d033e4,&iStack_1c);
+  pSVar1 = System_String__Format(StringLiteral_x_0_,arg0);
+  if (pTVar2 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (*pTVar2->klass->vtable[0x42].methodPtr)(pTVar2,pSVar1,pTVar2->klass->vtable[0x42].method);
+  if (__this->_addTimeText == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  fVar3 = 0.0;
+  __this_00 = TMPro_TMP_Text__get_rectTransform((TMPro_TMP_Text *)__this->_addTimeText);
+  if (0 < timers) {
+    fVar3 = __this->_attTimeTextOffset;
+  }
+  if (__this->_addTimeText == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_01 = TMPro_TMP_Text__get_rectTransform((TMPro_TMP_Text *)__this->_addTimeText);
+  if (__this_01 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__get_anchoredPosition(&UStack_24,__this_01);
+  if (__this_00 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  value.y = UStack_24.y;
+  value.x = fVar3;
+  UnityEngine_RectTransform__set_anchoredPosition(__this_00,value,(void *)0x0);
+  return;
+}
+

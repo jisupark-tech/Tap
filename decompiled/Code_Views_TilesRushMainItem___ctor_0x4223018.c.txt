@@ -1,0 +1,12 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4223018
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TilesRushMainItem___ctor(Code_Views_TilesRushMainItem *__this,void *method)
+
+{
+  UnityEngine_MonoBehaviour___ctor((UnityEngine_MonoBehaviour *)__this);
+  return;
+}
+

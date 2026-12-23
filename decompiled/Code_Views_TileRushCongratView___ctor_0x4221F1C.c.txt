@@ -1,0 +1,12 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4221f1c
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TileRushCongratView___ctor(Code_Views_TileRushCongratView *__this,void *method)
+
+{
+  Code_Ui_UiWindow___ctor((Code_Ui_UiWindow *)__this);
+  return;
+}
+

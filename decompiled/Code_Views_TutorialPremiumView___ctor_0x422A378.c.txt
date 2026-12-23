@@ -1,0 +1,27 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422a378
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialPremiumView___ctor(Code_Views_TutorialPremiumView *__this,void *method)
+
+{
+  System_Collections_Generic_List_1 *__this_00;
+  
+  if (cRam05cf4f96 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_System_Collections_Generic_List_1<PremiumSlideCircle>___ctor);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&System_Collections_Generic_List_1_Code_Views_PremiumSlideCircle__TypeInfo);
+    cRam05cf4f96 = '\x01';
+  }
+  __this_00 = il2cpp_codegen_object_new
+                        (System_Collections_Generic_List_1_Code_Views_PremiumSlideCircle__TypeInfo);
+  System_Collections_Generic_List_1<Object>___ctor
+            (__this_00,Method_System_Collections_Generic_List_1<PremiumSlideCircle>___ctor);
+  __this->_circles = __this_00;
+  Il2CppCodeGenWriteBarrier(&__this->_circles);
+  Code_Ui_UiWindow___ctor((Code_Ui_UiWindow *)__this);
+  return;
+}
+

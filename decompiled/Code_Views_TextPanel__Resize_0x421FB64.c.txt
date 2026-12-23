@@ -1,0 +1,36 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421fb64
+// Exception landing pads: processed.
+
+void __stdcall_softfp Code_Views_TextPanel__Resize(Code_Views_TextPanel *__this,void *method)
+
+{
+  bool bVar1;
+  
+  if (cRam05cf4f2d == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Object_TypeInfo);
+    cRam05cf4f2d = '\x01';
+  }
+  if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+  }
+  bVar1 = UnityEngine_Object__op_Inequality
+                    ((UnityEngine_Object *)__this->Text,(UnityEngine_Object *)0x0,(void *)0x0);
+  if (bVar1) {
+    Code_Views_TextPanel__ResizeText(__this);
+    return;
+  }
+  if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+  }
+  bVar1 = UnityEngine_Object__op_Inequality
+                    ((UnityEngine_Object *)__this->FwayText,(UnityEngine_Object *)0x0,(void *)0x0);
+  if (!bVar1) {
+    return;
+  }
+  Code_Views_TextPanel__ResizeFwayText(__this);
+  return;
+}
+

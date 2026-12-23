@@ -1,0 +1,213 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4229ae8
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialPremiumView__NextSlide(Code_Views_TutorialPremiumView *__this,void *method)
+
+{
+  System_Object *pSVar1;
+  System_Action *pSVar2;
+  DG_Tweening_Sequence *pDVar3;
+  DG_Tweening_Core_TweenerCore_3 *pDVar4;
+  DG_Tweening_TweenCallback *__this_00;
+  int iVar5;
+  Il2CppClass *pIVar6;
+  UnityEngine_CanvasGroup *pUVar7;
+  UnityEngine_RectTransform *pUVar8;
+  Il2CppClass *pIVar9;
+  DG_Tweening_Sequence **p;
+  Il2CppArray *pIVar10;
+  Il2CppArray *pIVar11;
+  Il2CppClass *pIVar12;
+  UnityEngine_Vector2 value;
+  UnityEngine_Vector2 UStack_2c;
+  
+  if (cRam05cf4f94 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_DOTween_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_System_Collections_Generic_List_1<PremiumSlideCircle>__get_Item);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_Code_Views_TutorialPremiumView_<NextSlide>b__28_0);
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_TweenCallback_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_DG_Tweening_TweenSettingsExtensions__OnComplete<Sequence>);
+    cRam05cf4f94 = '\x01';
+  }
+  iVar5 = __this->_slideTypeIndex + 1;
+  __this->_slideTypeIndex = iVar5;
+  if (__this->_slideTypes == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  if (iVar5 < (int)__this->_slideTypes->max_length) {
+    if (__this->_proceedButton == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_Behaviour__set_enabled((UnityEngine_Behaviour *)__this->_proceedButton,0);
+    pIVar11 = __this->_slideTypes;
+    pIVar10 = __this->_slideViews;
+    if (pIVar11 == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    if (pIVar11->max_length <= (uint)__this->_slideTypeIndex) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_index_out_of_range_exception();
+    }
+    if (pIVar10 == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    if ((Il2CppClass *)pIVar10->max_length <= (&pIVar11[1].klass)[__this->_slideTypeIndex]) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_index_out_of_range_exception();
+    }
+    pIVar12 = (&pIVar10[1].klass)[(int)(&pIVar11[1].klass)[__this->_slideTypeIndex]];
+    if (pIVar12 == (Il2CppClass *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    Code_Extensions_LocalizationExtensions__SetTranslation
+              (__this->_titleText,*(System_String **)&pIVar12->byval_arg);
+    Code_Extensions_LocalizationExtensions__SetTranslation
+              (__this->_tutorialDescriptionText,*(System_String **)((int)&pIVar12->byval_arg + 4));
+    Code_Extensions_LocalizationExtensions__SetTranslation
+              (__this->_proceedButtonText,__this->_proceedButtonNextTerm);
+    if (__this->_circles == (System_Collections_Generic_List_1 *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    pSVar1 = System_Collections_Generic_List_1<Object>__get_Item
+                       (__this->_circles,__this->_slideTypeIndex);
+    if (pSVar1 == (System_Object *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    pIVar6 = pSVar1[2].klass;
+    if (pIVar6 == (Il2CppClass *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    (**(code **)((int)pIVar6->image + 0x178))
+              (pIVar6,(__this->_circleSelectedColor).r,(__this->_circleSelectedColor).g,
+               (__this->_circleSelectedColor).b,(__this->_circleSelectedColor).a,
+               *(undefined4 *)((int)pIVar6->image + 0x17c));
+    pUVar7 = *(UnityEngine_CanvasGroup **)((int)&pIVar12->this_arg + 4);
+    if (pUVar7 == (UnityEngine_CanvasGroup *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_CanvasGroup__set_alpha(pUVar7,0.0);
+    pUVar8 = *(UnityEngine_RectTransform **)&pIVar12->this_arg;
+    if (pUVar8 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_RectTransform__get_anchoredPosition(&UStack_2c,pUVar8);
+    value.y = UStack_2c.y;
+    value.x = 1400.0;
+    UnityEngine_RectTransform__set_anchoredPosition(pUVar8,value,(void *)0x0);
+    pIVar10 = __this->_slideTypes;
+    pIVar11 = __this->_slideViews;
+    if (pIVar10 == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    if (pIVar10->max_length <= __this->_slideTypeIndex - 1U) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_index_out_of_range_exception();
+    }
+    if (pIVar11 == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    if (pIVar11->max_length <= (&pIVar10->max_length)[__this->_slideTypeIndex]) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_index_out_of_range_exception();
+    }
+    pIVar6 = (&pIVar11[1].klass)[(&pIVar10->max_length)[__this->_slideTypeIndex]];
+    if (__this->_circles == (System_Collections_Generic_List_1 *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    pSVar1 = System_Collections_Generic_List_1<Object>__get_Item
+                       (__this->_circles,__this->_slideTypeIndex + -1);
+    if (pSVar1 == (System_Object *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    pIVar9 = pSVar1[2].klass;
+    if (pIVar9 == (Il2CppClass *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    (**(code **)((int)pIVar9->image + 0x178))
+              (pIVar9,(__this->_circleColor).r,(__this->_circleColor).g,(__this->_circleColor).b,
+               (__this->_circleColor).a,*(undefined4 *)((int)pIVar9->image + 0x17c));
+    if (pIVar6 == (Il2CppClass *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    pUVar7 = *(UnityEngine_CanvasGroup **)((int)&pIVar6->this_arg + 4);
+    if (pUVar7 == (UnityEngine_CanvasGroup *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_CanvasGroup__set_alpha(pUVar7,1.0);
+    pUVar8 = *(UnityEngine_RectTransform **)&pIVar6->this_arg;
+    if (pUVar8 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    UnityEngine_RectTransform__get_anchoredPosition(&UStack_2c,pUVar8);
+    UnityEngine_RectTransform__set_anchoredPosition
+              (pUVar8,(UnityEngine_Vector2)((ulonglong)(uint)UStack_2c.y << 0x20),(void *)0x0);
+    if (DG_Tweening_DOTween_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_runtime_class_init(DG_Tweening_DOTween_TypeInfo);
+    }
+    pDVar3 = DG_Tweening_DOTween__Sequence();
+    p = &__this->_sequence;
+    *p = pDVar3;
+    Il2CppCodeGenWriteBarrier(p);
+    pDVar3 = *p;
+    pDVar4 = DG_Tweening_DOTweenModuleUI__DOAnchorPosX
+                       (*(UnityEngine_RectTransform **)&pIVar12->this_arg,0.0,0.7,0);
+    DG_Tweening_TweenSettingsExtensions__Join(pDVar3,(DG_Tweening_Tween *)pDVar4);
+    pDVar3 = *p;
+    pDVar4 = DG_Tweening_DOTweenModuleUI__DOFade
+                       (*(UnityEngine_CanvasGroup **)((int)&pIVar12->this_arg + 4),1.0,0.1);
+    DG_Tweening_TweenSettingsExtensions__Join(pDVar3,(DG_Tweening_Tween *)pDVar4);
+    pDVar3 = *p;
+    pDVar4 = DG_Tweening_DOTweenModuleUI__DOAnchorPosX
+                       (*(UnityEngine_RectTransform **)&pIVar6->this_arg,-2000.0,0.7,0);
+    DG_Tweening_TweenSettingsExtensions__Join(pDVar3,(DG_Tweening_Tween *)pDVar4);
+    pDVar3 = *p;
+    pDVar4 = DG_Tweening_DOTweenModuleUI__DOFade
+                       (*(UnityEngine_CanvasGroup **)((int)&pIVar6->this_arg + 4),0.0,0.1);
+    DG_Tweening_TweenSettingsExtensions__Insert
+              (pDVar3,0.59999996,(DG_Tweening_Tween *)pDVar4,(void *)0x0);
+    pDVar3 = *p;
+    __this_00 = il2cpp_codegen_object_new(DG_Tweening_TweenCallback_TypeInfo);
+    DG_Tweening_TweenCallback___ctor
+              (__this_00,(System_Object *)__this,
+               Method_Code_Views_TutorialPremiumView_<NextSlide>b__28_0,(void *)0x0);
+    DG_Tweening_TweenSettingsExtensions__OnComplete<Object>((System_Object *)pDVar3,__this_00);
+  }
+  else {
+    if (__this->_withPremium != false) {
+      Code_Views_TutorialPremiumView__MoveLastSlide(__this);
+    }
+    pSVar2 = __this->OnProceedClick;
+    if (pSVar2 != (System_Action *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x04229d1c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      (*pSVar2->invoke_impl)(pSVar2->method_code,pSVar2->method);
+      return;
+    }
+  }
+  return;
+}
+

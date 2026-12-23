@@ -1,0 +1,39 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4226b34
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TravelLevelView__Clear(Code_Views_TravelLevelView *__this,void *method)
+
+{
+  bool bVar1;
+  DG_Tweening_Sequence **p;
+  
+  if (cRam05cf4f73 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Object_TypeInfo);
+    cRam05cf4f73 = '\x01';
+  }
+  if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+  }
+  bVar1 = UnityEngine_Object__op_Inequality
+                    ((UnityEngine_Object *)__this->_rectTransform,(UnityEngine_Object *)0x0,
+                     (void *)0x0);
+  if (bVar1) {
+    DG_Tweening_ShortcutExtensions__DOKill
+              ((UnityEngine_Component *)__this->_rectTransform,0,(void *)0x0);
+  }
+  __this->OnClick = (System_Action_1 *)0x0;
+  Il2CppCodeGenWriteBarrier(&__this->OnClick);
+  __this->OnGiftClick = (System_Action_1 *)0x0;
+  Il2CppCodeGenWriteBarrier(&__this->OnGiftClick);
+  p = &__this->_showSequence;
+  if (*p != (DG_Tweening_Sequence *)0x0) {
+    DG_Tweening_TweenExtensions__Kill((DG_Tweening_Tween *)*p,0);
+  }
+  *p = (DG_Tweening_Sequence *)0x0;
+  Il2CppCodeGenWriteBarrier(p);
+  return;
+}
+

@@ -1,0 +1,50 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422615c
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TravelEventMainItemView___ShowDashLines_b__15_0
+          (Code_Views_TravelEventMainItemView *__this,float value,void *method)
+
+{
+  Il2CppArray *pIVar1;
+  Il2CppClass *pIVar2;
+  uint uVar3;
+  uint in_fpscr;
+  float fVar4;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  
+  uVar3 = 0;
+  while( true ) {
+    if (__this->_dashLines == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    if ((int)__this->_dashLines->max_length <= (int)uVar3) {
+      return;
+    }
+    pIVar1 = __this->_dashLines;
+    if (pIVar1 == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    if (pIVar1->max_length <= uVar3) break;
+    pIVar2 = (&pIVar1[1].klass)[uVar3];
+    if (pIVar2 == (Il2CppClass *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    fVar4 = (float)VectorSignedToFloat(uVar3,(byte)(in_fpscr >> 0x16) & 3);
+    (**(code **)((int)pIVar2->image + 0x170))
+              (&uStack_38,pIVar2,*(undefined4 *)((int)pIVar2->image + 0x174));
+    (**(code **)((int)pIVar2->image + 0x178))
+              (pIVar2,uStack_38,uStack_34,uStack_30,value - fVar4,
+               *(undefined4 *)((int)pIVar2->image + 0x17c));
+    uVar3 = uVar3 + 1;
+  }
+                    /* WARNING: Subroutine does not return */
+  il2cpp_codegen_raise_index_out_of_range_exception();
+}
+

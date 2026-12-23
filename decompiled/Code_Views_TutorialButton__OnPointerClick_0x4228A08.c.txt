@@ -1,0 +1,62 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4228a08
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialButton__OnPointerClick
+          (Code_Views_TutorialButton *__this,UnityEngine_EventSystems_PointerEventData *eventData,
+          void *method)
+
+{
+  bool bVar1;
+  System_Action *pSVar2;
+  UnityEngine_UI_Button *pUVar3;
+  
+  if (cRam05cf4f87 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Object_TypeInfo);
+    cRam05cf4f87 = '\x01';
+  }
+  pSVar2 = __this->OnAdditionalClick;
+  if (pSVar2 != (System_Action *)0x0) {
+    (*pSVar2->invoke_impl)(pSVar2->method_code,pSVar2->method);
+  }
+  UnityEngine_UI_Button__OnPointerClick((UnityEngine_UI_Button *)__this,eventData);
+  if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+  }
+  bVar1 = UnityEngine_Object__op_Equality
+                    ((UnityEngine_Object *)__this->_targetButton,(UnityEngine_Object *)0x0,
+                     (void *)0x0);
+  if (bVar1) {
+    pSVar2 = __this->OnClick;
+    if (pSVar2 != (System_Action *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x04228abc. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      (*pSVar2->invoke_impl)(pSVar2->method_code,pSVar2->method);
+      return;
+    }
+  }
+  else {
+    if (UnityEngine_Object_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_runtime_class_init(UnityEngine_Object_TypeInfo);
+    }
+    bVar1 = UnityEngine_Object__op_Inequality
+                      ((UnityEngine_Object *)__this->_targetButton,(UnityEngine_Object *)0x0,
+                       (void *)0x0);
+    if (bVar1) {
+      pUVar3 = __this->_targetButton;
+      if (pUVar3 == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+        il2cpp_codegen_raise_null_reference_exception();
+      }
+                    /* WARNING: Could not recover jumptable at 0x04228b18. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      (*pUVar3->klass->vtable[0x29].methodPtr)(pUVar3,eventData,pUVar3->klass->vtable[0x29].method);
+      return;
+    }
+  }
+  return;
+}
+

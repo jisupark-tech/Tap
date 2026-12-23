@@ -1,0 +1,28 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4227e60
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialBoosterView__OverrideCanvas
+          (Code_Views_TutorialBoosterView *__this,bool32 overrideSorting,void *method)
+
+{
+  int value;
+  
+  if (__this->_viewCanvas == (UnityEngine_Canvas *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Canvas__set_overrideSorting(__this->_viewCanvas,overrideSorting);
+  if (__this->_viewCanvas == (UnityEngine_Canvas *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  value = 0;
+  if (overrideSorting != 0) {
+    value = 1000;
+  }
+  UnityEngine_Canvas__set_sortingOrder(__this->_viewCanvas,value);
+  return;
+}
+

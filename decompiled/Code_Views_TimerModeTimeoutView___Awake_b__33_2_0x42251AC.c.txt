@@ -1,0 +1,21 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x42251ac
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TimerModeTimeoutView___Awake_b__33_2
+          (Code_Views_TimerModeTimeoutView *__this,void *method)
+
+{
+  System_Action_1 *pSVar1;
+  
+  pSVar1 = __this->OnRestore;
+  if (pSVar1 == (System_Action_1 *)0x0) {
+    return;
+  }
+                    /* WARNING: Could not recover jumptable at 0x042251c8. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*pSVar1->invoke_impl)(pSVar1->method_code,1,pSVar1->method);
+  return;
+}
+

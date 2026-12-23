@@ -1,0 +1,17 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4228340
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialBoosterView___ShowView_b__32_1
+          (Code_Views_TutorialBoosterView *__this,void *method)
+
+{
+  if (__this->_claimButton == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_UI_Selectable__set_interactable((UnityEngine_UI_Selectable *)__this->_claimButton,1);
+  return;
+}
+

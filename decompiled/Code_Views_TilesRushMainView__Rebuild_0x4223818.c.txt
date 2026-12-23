@@ -1,0 +1,44 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4223818
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TilesRushMainView__Rebuild(Code_Views_TilesRushMainView *__this,void *method)
+
+{
+  UnityEngine_UI_ScrollRect *pUVar1;
+  float fVar2;
+  
+  Code_Extensions_LayoutExtensions__RebuildForSure
+            ((UnityEngine_UI_LayoutGroup *)__this->_layoutGroup,__this->_content,1,(void *)0x0);
+  if (__this->_scrollRect == (UnityEngine_UI_ScrollRect *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Behaviour__set_enabled((UnityEngine_Behaviour *)__this->_scrollRect,0);
+  pUVar1 = __this->_scrollRect;
+  if (cRam05ceaae3 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector2_TypeInfo);
+    cRam05ceaae3 = '\x01';
+  }
+  fVar2 = (UnityEngine_Vector2_TypeInfo->static_fields->zeroVector).y;
+  if (pUVar1 == (UnityEngine_UI_ScrollRect *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (pUVar1->m_Velocity).x = (UnityEngine_Vector2_TypeInfo->static_fields->zeroVector).x;
+  (pUVar1->m_Velocity).y = fVar2;
+  if (__this->_content == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__set_anchoredPosition
+            (__this->_content,UnityEngine_Vector2_TypeInfo->static_fields->zeroVector,(void *)0x0);
+  if (__this->_scrollRect == (UnityEngine_UI_ScrollRect *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Behaviour__set_enabled((UnityEngine_Behaviour *)__this->_scrollRect,1);
+  return;
+}
+

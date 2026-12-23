@@ -1,0 +1,17 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4226c0c
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TravelLevelView__SetLevelSprite
+          (Code_Views_TravelLevelView *__this,UnityEngine_Sprite *sprite,void *method)
+
+{
+  if (__this->_levelIcon == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_UI_Image__set_sprite(__this->_levelIcon,sprite);
+  return;
+}
+

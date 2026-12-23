@@ -1,0 +1,11 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422a448
+// Exception landing pads: processed.
+
+float __stdcall_softfp
+Code_Views_TutorialSlideData__get_Scale(Code_Views_TutorialSlideData *__this,void *method)
+
+{
+  return __this->_scale;
+}
+

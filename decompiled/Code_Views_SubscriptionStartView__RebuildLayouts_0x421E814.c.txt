@@ -1,0 +1,24 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421e814
+// Exception landing pads: processed.
+
+/* IL2CPP hidden argument `MethodInfo* method` is never read by this body: dropped from the
+   signature so callers do not show the stale register passed in it
+   (Tools/RecoverMappedFunctions.java). */
+
+void __stdcall_softfp
+Code_Views_SubscriptionStartView__RebuildLayouts(Code_Views_SubscriptionStartView *__this)
+
+{
+  Code_Extensions_LayoutExtensions__RebuildForSure
+            (__this->_bottomHorizontalLayout,__this->_bottomHorizontalTransform,1,(void *)0x0);
+  if (__this->_bonusLayout == (Code_Views_SubscriptionBonusLayout *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  Code_Views_SubscriptionBonusLayout__Rebuild(__this->_bonusLayout);
+  Code_Extensions_LayoutExtensions__RebuildForSure
+            (__this->_verticalLayout,__this->_verticalTransform,1,(void *)0x0);
+  return;
+}
+

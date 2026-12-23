@@ -1,0 +1,97 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421b864
+// Exception landing pads: processed.
+
+RSG_IPromise * __stdcall_softfp
+Code_Views_SubscriptionPopupAdsBubbleView__Show
+          (Code_Views_SubscriptionPopupAdsBubbleView *__this,UnityEngine_Vector2 position,
+          bool32 isCenterPimp,void *method)
+
+{
+  int iVar1;
+  RSG_Promise *__this_00;
+  DG_Tweening_Core_TweenerCore_3 *t;
+  DG_Tweening_TweenCallback *__this_01;
+  int iVar2;
+  float fVar3;
+  UnityEngine_RectTransform *__this_02;
+  UnityEngine_Transform *pUVar4;
+  UnityEngine_Vector2 value;
+  UnityEngine_Vector2 value_00;
+  UnityEngine_Vector3 value_01;
+  UnityEngine_Vector2 UStack_28;
+  
+  if (cRam05cf4efb == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&RSG_Promise_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_TweenCallback_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_DG_Tweening_TweenSettingsExtensions__OnComplete<TweenerCore_3<Vector3,_Vector3,_VectorOptions>>
+              );
+    cRam05cf4efb = '\x01';
+  }
+  iVar1 = 0x20;
+  iVar2 = 0x1c;
+  if (isCenterPimp != 0) {
+    iVar1 = 0x18;
+    iVar2 = 0x14;
+  }
+  if (__this->_rectTransform == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  value.y = *(float *)((int)&__this->klass + iVar1);
+  value.x = *(float *)((int)&__this->klass + iVar2);
+  UnityEngine_RectTransform__set_pivot(__this->_rectTransform,value,(void *)0x0);
+  __this_02 = __this->_pimpRect;
+  if (__this_02 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__get_anchoredPosition(&UStack_28,__this_02);
+  fVar3 = 231.0;
+  if (isCenterPimp != 0) {
+    fVar3 = 0.0;
+  }
+  value_00.y = UStack_28.y;
+  value_00.x = fVar3;
+  UnityEngine_RectTransform__set_anchoredPosition(__this_02,value_00,(void *)0x0);
+  if ((UnityEngine_Transform *)__this->_rectTransform != (UnityEngine_Transform *)0x0) {
+    value_01.z = 0.0;
+    value_01._0_8_ = position;
+    UnityEngine_Transform__set_position((UnityEngine_Transform *)__this->_rectTransform,value_01);
+    pUVar4 = (UnityEngine_Transform *)__this->_rectTransform;
+    if (cRam05ceaae7 == '\0') {
+      il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+      cRam05ceaae7 = '\x01';
+    }
+    if (pUVar4 != (UnityEngine_Transform *)0x0) {
+      UnityEngine_Transform__set_localScale
+                (pUVar4,UnityEngine_Vector3_TypeInfo->static_fields->zeroVector);
+      __this_00 = il2cpp_codegen_object_new(RSG_Promise_TypeInfo);
+      RSG_Promise___ctor(__this_00);
+      pUVar4 = (UnityEngine_Transform *)__this->_rectTransform;
+      if (cRam05ceaae5 == '\0') {
+        il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector3_TypeInfo);
+        cRam05ceaae5 = '\x01';
+      }
+      t = DG_Tweening_ShortcutExtensions__DOScale
+                    (pUVar4,UnityEngine_Vector3_TypeInfo->static_fields->oneVector,0.3);
+      __this_01 = il2cpp_codegen_object_new(DG_Tweening_TweenCallback_TypeInfo);
+      if (__this_00 != (RSG_Promise *)0x0) {
+        DG_Tweening_TweenCallback___ctor
+                  (__this_01,(System_Object *)__this_00,__this_00->klass->vtable[0x1d].method,
+                   (void *)0x0);
+        DG_Tweening_TweenSettingsExtensions__OnComplete<Object>((System_Object *)t,__this_01);
+        return (RSG_IPromise *)__this_00;
+      }
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+                    /* WARNING: Subroutine does not return */
+  il2cpp_codegen_raise_null_reference_exception();
+}
+

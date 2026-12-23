@@ -1,0 +1,52 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421b268
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_SubscriptionPopUpMainView___ctor
+          (Code_Views_SubscriptionPopUpMainView *__this,void *method)
+
+{
+  System_Collections_Generic_List_1 *pSVar1;
+  
+  if (cRam05cf4ef5 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               Method_System_Collections_Generic_List_1<SubscriptionDescriptionVerticalItemView>___ctor
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_System_Collections_Generic_List_1<SubscriptionDescriptionItemView>___ctor);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               System_Collections_Generic_List_1_Code_Views_SubscriptionDescriptionVerticalItem_TypeInfo
+              );
+    il2cpp_codegen_initialize_runtime_metadata
+              (&
+               System_Collections_Generic_List_1_Code_Views_SubscriptionDescriptionItemView__TypeInfo
+              );
+    cRam05cf4ef5 = '\x01';
+  }
+  __this->_maxVerticalGroupHeight = 1320.0;
+  pSVar1 = il2cpp_codegen_object_new
+                     (
+                     System_Collections_Generic_List_1_Code_Views_SubscriptionDescriptionItemView__TypeInfo
+                     );
+  System_Collections_Generic_List_1<Object>___ctor
+            (pSVar1,Method_System_Collections_Generic_List_1<SubscriptionDescriptionItemView>___ctor
+            );
+  __this->_descriptionViews = pSVar1;
+  Il2CppCodeGenWriteBarrier(&__this->_descriptionViews);
+  pSVar1 = il2cpp_codegen_object_new
+                     (
+                     System_Collections_Generic_List_1_Code_Views_SubscriptionDescriptionVerticalItem_TypeInfo
+                     );
+  System_Collections_Generic_List_1<Object>___ctor
+            (pSVar1,
+             Method_System_Collections_Generic_List_1<SubscriptionDescriptionVerticalItemView>___ctor
+            );
+  __this->_descriptionVerticalViews = pSVar1;
+  Il2CppCodeGenWriteBarrier(&__this->_descriptionVerticalViews);
+  Code_Ui_UiWindow___ctor((Code_Ui_UiWindow *)__this);
+  return;
+}
+

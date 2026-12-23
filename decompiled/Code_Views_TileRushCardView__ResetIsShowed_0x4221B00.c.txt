@@ -1,0 +1,12 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4221b00
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TileRushCardView__ResetIsShowed(Code_Views_TileRushCardView *__this,void *method)
+
+{
+  __this->_isShowed = false;
+  return;
+}
+

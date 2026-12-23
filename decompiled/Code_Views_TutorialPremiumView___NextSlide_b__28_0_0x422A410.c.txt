@@ -1,0 +1,17 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422a410
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialPremiumView___NextSlide_b__28_0
+          (Code_Views_TutorialPremiumView *__this,void *method)
+
+{
+  if (__this->_proceedButton == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Behaviour__set_enabled((UnityEngine_Behaviour *)__this->_proceedButton,1);
+  return;
+}
+

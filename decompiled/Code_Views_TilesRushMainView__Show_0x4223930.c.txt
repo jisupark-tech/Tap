@@ -1,0 +1,14 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4223930
+// Exception landing pads: processed.
+
+RSG_IPromise * __stdcall_softfp
+Code_Views_TilesRushMainView__Show(Code_Views_TilesRushMainView *__this,void *method)
+
+{
+  RSG_IPromise *pRVar1;
+  
+  pRVar1 = Code_Ui_UiWindow__Show((Code_Ui_UiWindow *)__this,__this->_back,__this->_panel);
+  return pRVar1;
+}
+

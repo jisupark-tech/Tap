@@ -1,0 +1,14 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421cf00
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_SubscriptionPopupAdsSecondView__Translate
+          (Code_Views_SubscriptionPopupAdsSecondView *__this,void *method)
+
+{
+  Code_Extensions_LocalizationExtensions__SetTranslation(__this->_titleText,__this->_titleTerm);
+  Code_Extensions_LocalizationExtensions__SetTranslation(__this->_buttonText,__this->_buttonTerm);
+  return;
+}
+

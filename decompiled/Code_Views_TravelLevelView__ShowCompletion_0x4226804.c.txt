@@ -1,0 +1,108 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4226804
+// Exception landing pads: processed.
+
+RSG_Promise * __stdcall_softfp
+Code_Views_TravelLevelView__ShowCompletion
+          (Code_Views_TravelLevelView *__this,bool32 hasUnclaimedRewards,void *method)
+
+{
+  System_Object *__this_00;
+  RSG_Promise *__this_01;
+  DG_Tweening_Sequence *pDVar1;
+  DG_Tweening_Core_TweenerCore_3 *pDVar2;
+  DG_Tweening_TweenCallback *__this_02;
+  DG_Tweening_Sequence **p;
+  UnityEngine_UI_Image *pUVar3;
+  UnityEngine_Vector2 value;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  
+  if (cRam05cf4f72 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_DOTween_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&RSG_Promise_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_TweenCallback_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_DG_Tweening_TweenSettingsExtensions__OnComplete<Sequence>);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_Code_Views_TravelLevelView_<>c__DisplayClass55_0_<ShowCompletion>b__0);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Code_Views_TravelLevelView___c__DisplayClass55_0_TypeInfo);
+    cRam05cf4f72 = '\x01';
+  }
+  __this_00 = il2cpp_codegen_object_new(Code_Views_TravelLevelView___c__DisplayClass55_0_TypeInfo);
+  System_Object___ctor(__this_00);
+  if (__this_00 == (System_Object *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_00[1].klass = (Il2CppClass *)__this;
+  Il2CppCodeGenWriteBarrier(__this_00 + 1);
+  if (__this->_lockedIconGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_lockedIconGo,1);
+  if (__this->_maskGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_maskGo,1);
+  if (__this->_giftGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_giftGo,hasUnclaimedRewards);
+  if (__this->_maskRect == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  value.y = 0.0;
+  value.x = (__this->_iconSize).x;
+  UnityEngine_RectTransform__set_sizeDelta(__this->_maskRect,value,(void *)0x0);
+  if (__this->_rayGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_rayGo,1);
+  pUVar3 = __this->_rayImage;
+  if (pUVar3 == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (*pUVar3->klass->vtable[0x16].methodPtr)(&uStack_30,pUVar3,pUVar3->klass->vtable[0x16].method);
+  (*pUVar3->klass->vtable[0x17].methodPtr)
+            (pUVar3,uStack_30,uStack_2c,uStack_28,0,pUVar3->klass->vtable[0x17].method);
+  __this_01 = il2cpp_codegen_object_new(RSG_Promise_TypeInfo);
+  RSG_Promise___ctor(__this_01);
+  __this_00[1].monitor = __this_01;
+  Il2CppCodeGenWriteBarrier(&__this_00[1].monitor);
+  if (DG_Tweening_DOTween_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(DG_Tweening_DOTween_TypeInfo);
+  }
+  pDVar1 = DG_Tweening_DOTween__Sequence();
+  p = &__this->_showSequence;
+  *p = pDVar1;
+  Il2CppCodeGenWriteBarrier(p);
+  DG_Tweening_TweenSettingsExtensions__AppendInterval(*p,0.5);
+  pDVar1 = *p;
+  pDVar2 = DG_Tweening_DOTweenModuleUI__DOSizeDelta(__this->_maskRect,__this->_iconSize,1.0,0);
+  DG_Tweening_TweenSettingsExtensions__Append(pDVar1,(DG_Tweening_Tween *)pDVar2);
+  pDVar1 = *p;
+  pDVar2 = DG_Tweening_DOTweenModuleUI__DOFade(__this->_rayImage,1.0,0.1);
+  DG_Tweening_TweenSettingsExtensions__Join(pDVar1,(DG_Tweening_Tween *)pDVar2);
+  pDVar1 = *p;
+  pDVar2 = DG_Tweening_DOTweenModuleUI__DOFade(__this->_rayImage,0.0,0.05);
+  DG_Tweening_TweenSettingsExtensions__Insert(pDVar1,1.45,(DG_Tweening_Tween *)pDVar2,(void *)0x0);
+  pDVar1 = *p;
+  __this_02 = il2cpp_codegen_object_new(DG_Tweening_TweenCallback_TypeInfo);
+  DG_Tweening_TweenCallback___ctor
+            (__this_02,__this_00,
+             Method_Code_Views_TravelLevelView_<>c__DisplayClass55_0_<ShowCompletion>b__0,
+             (void *)0x0);
+  DG_Tweening_TweenSettingsExtensions__OnComplete<Object>((System_Object *)pDVar1,__this_02);
+  return __this_00[1].monitor;
+}
+

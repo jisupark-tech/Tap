@@ -1,0 +1,12 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4225b10
+// Exception landing pads: processed.
+
+int __stdcall_softfp
+Code_Views_TravelEventMainItemView__get_Index
+          (Code_Views_TravelEventMainItemView *__this,void *method)
+
+{
+  return __this->_index;
+}
+

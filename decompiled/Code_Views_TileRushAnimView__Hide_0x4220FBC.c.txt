@@ -1,0 +1,18 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4220fbc
+// Exception landing pads: processed.
+
+RSG_IPromise * __stdcall_softfp
+Code_Views_TileRushAnimView__Hide(Code_Views_TileRushAnimView *__this,void *method)
+
+{
+  RSG_IPromise *pRVar1;
+  
+  DG_Tweening_ShortcutExtensions__DOKill
+            ((UnityEngine_Component *)__this->_raysTilesRect,0,(void *)0x0);
+  DG_Tweening_ShortcutExtensions__DOKill
+            ((UnityEngine_Component *)__this->_raysCoinsRect,0,(void *)0x0);
+  pRVar1 = Code_Ui_UiWindow__Hide((Code_Ui_UiWindow *)__this,__this->_back,__this->_panel);
+  return pRVar1;
+}
+

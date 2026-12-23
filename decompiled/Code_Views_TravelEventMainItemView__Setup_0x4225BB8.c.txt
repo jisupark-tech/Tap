@@ -1,0 +1,35 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4225bb8
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TravelEventMainItemView__Setup
+          (Code_Views_TravelEventMainItemView *__this,System_String *levelId,bool32 isCompleted,
+          bool32 lastLevel,bool32 isCurrent,int index,void *method)
+
+{
+  if (__this->LevelViewGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->LevelViewGo,1);
+  if (__this->_lineSolidGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_lineSolidGo,isCompleted);
+  if (__this->_lineDashedGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_lineDashedGo,isCompleted ^ 1);
+  Code_Views_TravelEventMainItemView__SetDashesAlpha(__this,1.0);
+  if (__this->_levelView == (Code_Views_TravelLevelView *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  Code_Views_TravelLevelView__Setup
+            (__this->_levelView,isCompleted,lastLevel,isCurrent,index,levelId);
+  return;
+}
+

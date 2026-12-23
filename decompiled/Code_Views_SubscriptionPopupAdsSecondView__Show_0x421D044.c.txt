@@ -1,0 +1,58 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x421d044
+// Exception landing pads: processed.
+
+RSG_IPromise * __stdcall_softfp
+Code_Views_SubscriptionPopupAdsSecondView__Show
+          (Code_Views_SubscriptionPopupAdsSecondView *__this,float bannerOffset,void *method)
+
+{
+  Il2CppArray *promises;
+  Il2CppClass *obj;
+  void *pvVar1;
+  RSG_IPromise *pRVar2;
+  
+  if (cRam05cf4f0d == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&RSG_IPromise___TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&RSG_Promise_TypeInfo);
+    cRam05cf4f0d = '\x01';
+  }
+  promises = SZArrayNew(RSG_IPromise___TypeInfo,2);
+  obj = (Il2CppClass *)Code_Views_SubscriptionPopupAdsSecondView__FadeInPromise(__this);
+  if (promises == (Il2CppArray *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  if ((obj != (Il2CppClass *)0x0) &&
+     (pvVar1 = IsInst(obj,promises->klass->element_class), pvVar1 == (void *)0x0)) {
+    pvVar1 = il2cpp_codegen_get_array_type_mismatch_exception();
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_exception(pvVar1,(void *)0x0);
+  }
+  if (promises->max_length == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_index_out_of_range_exception();
+  }
+  promises[1].klass = obj;
+  Il2CppCodeGenWriteBarrier(promises + 1);
+  pRVar2 = Code_Views_SubscriptionPopupAdsSecondView__MoveInPromise(__this,bannerOffset);
+  if ((pRVar2 != (RSG_IPromise *)0x0) &&
+     (pvVar1 = IsInst(pRVar2,promises->klass->element_class), pvVar1 == (void *)0x0)) {
+    pvVar1 = il2cpp_codegen_get_array_type_mismatch_exception();
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_exception(pvVar1,(void *)0x0);
+  }
+  if (promises->max_length < 2) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_index_out_of_range_exception();
+  }
+  promises[1].monitor = pRVar2;
+  Il2CppCodeGenWriteBarrier(&promises[1].monitor);
+  if (RSG_Promise_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(RSG_Promise_TypeInfo);
+  }
+  pRVar2 = RSG_Promise__All(promises);
+  return pRVar2;
+}
+

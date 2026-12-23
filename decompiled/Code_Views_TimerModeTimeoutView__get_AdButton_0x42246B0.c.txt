@@ -1,0 +1,11 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x42246b0
+// Exception landing pads: processed.
+
+UnityEngine_UI_Button * __stdcall_softfp
+Code_Views_TimerModeTimeoutView__get_AdButton(Code_Views_TimerModeTimeoutView *__this,void *method)
+
+{
+  return __this->_adButton;
+}
+

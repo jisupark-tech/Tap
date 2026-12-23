@@ -1,0 +1,51 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4223650
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TilesRushMainView__Setup
+          (Code_Views_TilesRushMainView *__this,int current,int max,void *method)
+
+{
+  System_Object *arg0;
+  System_Object *arg1;
+  System_String *pSVar1;
+  UnityEngine_RectTransform *__this_00;
+  TMPro_TextMeshProUGUI *pTVar2;
+  uint in_fpscr;
+  float fVar3;
+  float fVar4;
+  UnityEngine_Vector2 value;
+  UnityEngine_Vector2 UStack_30;
+  int iStack_28;
+  int iStack_24;
+  
+  if (cRam05cf4f4f == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&StringLiteral__0___1_);
+    cRam05cf4f4f = '\x01';
+  }
+  pTVar2 = __this->_progressText;
+  iStack_24 = current;
+  arg0 = Box(pvRam05d033e4,&iStack_24);
+  iStack_28 = max;
+  arg1 = Box(pvRam05d033e4,&iStack_28);
+  pSVar1 = System_String__Format(StringLiteral__0___1_,arg0,arg1);
+  if (pTVar2 == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (*pTVar2->klass->vtable[0x42].methodPtr)(pTVar2,pSVar1,pTVar2->klass->vtable[0x42].method);
+  __this_00 = __this->_fillRect;
+  if (__this_00 != (UnityEngine_RectTransform *)0x0) {
+    UnityEngine_RectTransform__get_sizeDelta(&UStack_30,__this_00);
+    fVar3 = (float)VectorSignedToFloat(max,(byte)(in_fpscr >> 0x16) & 3);
+    fVar4 = (float)VectorSignedToFloat(current,(byte)(in_fpscr >> 0x16) & 3);
+    value.y = UStack_30.y;
+    value.x = (fVar4 / fVar3) * 658.0;
+    UnityEngine_RectTransform__set_sizeDelta(__this_00,value,(void *)0x0);
+    return;
+  }
+                    /* WARNING: Subroutine does not return */
+  il2cpp_codegen_raise_null_reference_exception();
+}
+

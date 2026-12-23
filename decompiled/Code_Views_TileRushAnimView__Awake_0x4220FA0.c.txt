@@ -1,0 +1,12 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4220fa0
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TileRushAnimView__Awake(Code_Views_TileRushAnimView *__this,void *method)
+
+{
+  Code_Ui_UiWindow__Disable((Code_Ui_UiWindow *)__this);
+  return;
+}
+

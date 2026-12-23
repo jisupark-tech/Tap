@@ -1,0 +1,29 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4228838
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialButton__SubscribeToSelf(Code_Views_TutorialButton *__this,void *method)
+
+{
+  UnityEngine_Events_UnityAction *__this_00;
+  UnityEngine_Events_UnityEvent *__this_01;
+  
+  if (cRam05cf4f85 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&Method_Code_Views_TutorialButton_InvokeOnClick);
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Events_UnityAction_TypeInfo);
+    cRam05cf4f85 = '\x01';
+  }
+  __this_01 = (UnityEngine_Events_UnityEvent *)__this->m_OnClick;
+  __this_00 = il2cpp_codegen_object_new(UnityEngine_Events_UnityAction_TypeInfo);
+  UnityEngine_Events_UnityAction___ctor
+            (__this_00,(System_Object *)__this,Method_Code_Views_TutorialButton_InvokeOnClick,
+             (void *)0x0);
+  if (__this_01 == (UnityEngine_Events_UnityEvent *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Events_UnityEvent__AddListener(__this_01,__this_00);
+  return;
+}
+

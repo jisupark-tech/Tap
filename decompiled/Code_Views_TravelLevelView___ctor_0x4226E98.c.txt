@@ -1,0 +1,14 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4226e98
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TravelLevelView___ctor(Code_Views_TravelLevelView *__this,void *method)
+
+{
+  (__this->_iconSize).x = 280.0;
+  (__this->_iconSize).y = 280.0;
+  UnityEngine_MonoBehaviour___ctor((UnityEngine_MonoBehaviour *)__this);
+  return;
+}
+

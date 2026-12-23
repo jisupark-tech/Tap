@@ -1,0 +1,87 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x42270dc
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialBoosterView__Awake(Code_Views_TutorialBoosterView *__this,void *method)
+
+{
+  UnityEngine_RectTransform *pUVar1;
+  UnityEngine_Events_UnityAction *__this_00;
+  I2_Loc_LocalizationManager_OnLocalizeCallback *__this_01;
+  UnityEngine_UI_Image *pUVar2;
+  UnityEngine_Transform *pUVar3;
+  UnityEngine_Events_UnityEvent *__this_02;
+  UnityEngine_Vector2 UStack_20;
+  float fStack_14;
+  
+  if (cRam05cf4f77 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_UnityEngine_Component__GetComponent<RectTransform>);
+    il2cpp_codegen_initialize_runtime_metadata(&I2_Loc_LocalizationManager_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&I2_Loc_LocalizationManager_OnLocalizeCallback_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&Method_Code_Views_TutorialBoosterView_Translate);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_Code_Views_TutorialBoosterView_<Awake>b__28_0);
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Events_UnityAction_TypeInfo);
+    cRam05cf4f77 = '\x01';
+  }
+  pUVar2 = __this->_bg;
+  if (pUVar2 == (UnityEngine_UI_Image *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  (*pUVar2->klass->vtable[0x16].methodPtr)(&UStack_20,pUVar2,pUVar2->klass->vtable[0x16].method);
+  __this->_bgAlpha = fStack_14;
+  if (__this->_rewardRect == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__get_anchoredPosition(&UStack_20,__this->_rewardRect);
+  pUVar3 = (UnityEngine_Transform *)__this->_rewardRect;
+  (__this->_rewardDefaultPos).x = UStack_20.x;
+  (__this->_rewardDefaultPos).y = UStack_20.y;
+  (__this->_rewardDefaultPos).z = 0.0;
+  if (pUVar3 == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar3 = UnityEngine_Transform__get_parent(pUVar3,(void *)0x0);
+  if (pUVar3 == (UnityEngine_Transform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar1 = (UnityEngine_RectTransform *)
+           UnityEngine_Component__GetComponent<Object>
+                     ((UnityEngine_Component *)pUVar3,
+                      Method_UnityEngine_Component__GetComponent<RectTransform>);
+  __this->_rewardRectParent = pUVar1;
+  Il2CppCodeGenWriteBarrier(&__this->_rewardRectParent);
+  if (__this->_claimButton == (UnityEngine_UI_Button *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_02 = (UnityEngine_Events_UnityEvent *)__this->_claimButton->m_OnClick;
+  __this_00 = il2cpp_codegen_object_new(UnityEngine_Events_UnityAction_TypeInfo);
+  UnityEngine_Events_UnityAction___ctor
+            (__this_00,(System_Object *)__this,Method_Code_Views_TutorialBoosterView_<Awake>b__28_0,
+             (void *)0x0);
+  if (__this_02 == (UnityEngine_Events_UnityEvent *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Events_UnityEvent__AddListener(__this_02,__this_00);
+  __this_01 = il2cpp_codegen_object_new(I2_Loc_LocalizationManager_OnLocalizeCallback_TypeInfo);
+  I2_Loc_LocalizationManager_OnLocalizeCallback___ctor
+            (__this_01,(System_Object *)__this,Method_Code_Views_TutorialBoosterView_Translate,
+             (void *)0x0);
+  if (I2_Loc_LocalizationManager_TypeInfo->cctor_finished_or_no_cctor == 0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_runtime_class_init(I2_Loc_LocalizationManager_TypeInfo);
+  }
+  I2_Loc_LocalizationManager__add_OnLocalizeEvent(__this_01);
+  Code_Ui_UiWindow__Disable((Code_Ui_UiWindow *)__this);
+  return;
+}
+

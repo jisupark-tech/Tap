@@ -1,0 +1,13 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4222898
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TileRushRewardItemView__RecycleView
+          (Code_Views_TileRushRewardItemView *__this,void *method)
+
+{
+  ThirdParty_npg_ObjectPool_ObjectPoolExtensions__Recycle((UnityEngine_Component *)__this,0.0);
+  return;
+}
+

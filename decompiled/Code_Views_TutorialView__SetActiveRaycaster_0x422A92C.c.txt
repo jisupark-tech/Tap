@@ -1,0 +1,20 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422a92c
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TutorialView__SetActiveRaycaster
+          (Code_Views_TutorialView *__this,bool32 value,void *method)
+
+{
+  UnityEngine_UI_GraphicRaycaster *__this_00;
+  
+  __this_00 = Code_Ui_UiWindow__get_GraphicRaycaster((Code_Ui_UiWindow *)__this);
+  if (__this_00 == (UnityEngine_UI_GraphicRaycaster *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_Behaviour__set_enabled((UnityEngine_Behaviour *)__this_00,value);
+  return;
+}
+

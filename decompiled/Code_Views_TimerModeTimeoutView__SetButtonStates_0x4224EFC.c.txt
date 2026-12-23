@@ -1,0 +1,80 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4224efc
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TimerModeTimeoutView__SetButtonStates
+          (Code_Views_TimerModeTimeoutView *__this,bool32 priceActive,bool32 adActive,void *method)
+
+{
+  float fVar1;
+  UnityEngine_GameObject *pUVar2;
+  float fVar3;
+  float fVar4;
+  UnityEngine_Vector2 value;
+  UnityEngine_Vector2 value_00;
+  UnityEngine_Vector2 UStack_28;
+  
+  if (__this->_coinButtonRect == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__get_anchoredPosition(&UStack_28,__this->_coinButtonRect);
+  fVar1 = UStack_28.y;
+  if (__this->_watchButtonRect == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__get_anchoredPosition(&UStack_28,__this->_watchButtonRect);
+  if ((UnityEngine_Component *)__this->_coinButtonRect == (UnityEngine_Component *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar2 = UnityEngine_Component__get_gameObject((UnityEngine_Component *)__this->_coinButtonRect);
+  if (pUVar2 == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(pUVar2,priceActive);
+  if ((UnityEngine_Component *)__this->_watchButtonRect == (UnityEngine_Component *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pUVar2 = UnityEngine_Component__get_gameObject((UnityEngine_Component *)__this->_watchButtonRect);
+  if (pUVar2 == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(pUVar2,adActive);
+  if (adActive == 0) {
+    __this->_currentViewState = 1;
+  }
+  else {
+    if (priceActive != 0) {
+      fVar3 = __this->_twoButtonOffset;
+      __this->_currentViewState = 2;
+      fVar4 = -fVar3;
+      goto LAB_04225010;
+    }
+    __this->_currentViewState = 0;
+  }
+  fVar4 = 0.0;
+  fVar3 = 0.0;
+LAB_04225010:
+  if (__this->_watchButtonRect == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  value.y = UStack_28.y;
+  value.x = fVar3;
+  UnityEngine_RectTransform__set_anchoredPosition(__this->_watchButtonRect,value,(void *)0x0);
+  if (__this->_coinButtonRect == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  value_00.y = fVar1;
+  value_00.x = fVar4;
+  UnityEngine_RectTransform__set_anchoredPosition(__this->_coinButtonRect,value_00,(void *)0x0);
+  return;
+}
+

@@ -1,0 +1,13 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4220f28
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TicketsBarView__ToggleCanvas
+          (Code_Views_TicketsBarView *__this,bool32 isVisible,void *method)
+
+{
+  Code_Extensions_TweenExtensions__ToggleCanvas(__this->_mainCanvasGroup,isVisible,1);
+  return;
+}
+

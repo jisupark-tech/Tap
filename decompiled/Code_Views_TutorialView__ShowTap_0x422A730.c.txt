@@ -1,0 +1,71 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x422a730
+// Exception landing pads: processed.
+
+RSG_IPromise * __stdcall_softfp
+Code_Views_TutorialView__ShowTap(Code_Views_TutorialView *__this,void *method)
+
+{
+  System_Object *__this_00;
+  Il2CppClass *__this_01;
+  DG_Tweening_Tween *pDVar1;
+  DG_Tweening_TweenCallback *__this_02;
+  DG_Tweening_Tween **p;
+  
+  if (cRam05cf4f97 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&RSG_Promise_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata(&DG_Tweening_TweenCallback_TypeInfo);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_DG_Tweening_TweenSettingsExtensions__OnComplete<Tween>);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Method_Code_Views_TutorialView_<>c__DisplayClass32_0_<ShowTap>b__0);
+    il2cpp_codegen_initialize_runtime_metadata
+              (&Code_Views_TutorialView___c__DisplayClass32_0_TypeInfo);
+    cRam05cf4f97 = '\x01';
+  }
+  __this_00 = il2cpp_codegen_object_new(Code_Views_TutorialView___c__DisplayClass32_0_TypeInfo);
+  System_Object___ctor(__this_00);
+  __this_01 = il2cpp_codegen_object_new(RSG_Promise_TypeInfo);
+  RSG_Promise___ctor((RSG_Promise *)__this_01);
+  if (__this_00 == (System_Object *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_00[1].klass = __this_01;
+  Il2CppCodeGenWriteBarrier(__this_00 + 1);
+  p = &__this->_tapTween;
+  if (*p != (DG_Tweening_Tween *)0x0) {
+    DG_Tweening_TweenExtensions__Kill(*p,0);
+  }
+  if (__this->_tapText == (Code_Views_FwayTMPUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  Code_Views_FwayTMPUI__SetTranslation(__this->_tapText,__this->_tapTerm);
+  if (__this->_tapText == (Code_Views_FwayTMPUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  Code_Views_FwayTMPUI__set_alpha(__this->_tapText,0.0);
+  if (__this->_tapGo == (UnityEngine_GameObject *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_GameObject__SetActive(__this->_tapGo,1);
+  if (__this->_tapText == (Code_Views_FwayTMPUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  pDVar1 = Code_Views_FwayTMPUI__DOFade(__this->_tapText,1.0,__this->_duration);
+  __this_02 = il2cpp_codegen_object_new(DG_Tweening_TweenCallback_TypeInfo);
+  DG_Tweening_TweenCallback___ctor
+            (__this_02,__this_00,Method_Code_Views_TutorialView_<>c__DisplayClass32_0_<ShowTap>b__0,
+             (void *)0x0);
+  pDVar1 = (DG_Tweening_Tween *)
+           DG_Tweening_TweenSettingsExtensions__OnComplete<Object>
+                     ((System_Object *)pDVar1,__this_02);
+  *p = pDVar1;
+  Il2CppCodeGenWriteBarrier(p);
+  return (RSG_IPromise *)__this_00[1].klass;
+}
+

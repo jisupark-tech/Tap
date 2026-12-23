@@ -1,0 +1,63 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4219f2c
+// Exception landing pads: processed.
+
+/* IL2CPP hidden argument `MethodInfo* method` is never read by this body: dropped from the
+   signature so callers do not show the stale register passed in it
+   (Tools/RecoverMappedFunctions.java). */
+
+void __stdcall_softfp
+Code_Views_SubscriptionPopUpMainView__Translate(Code_Views_SubscriptionPopUpMainView *__this)
+
+{
+  UnityEngine_RectTransform *__this_00;
+  System_String *pSVar1;
+  TMPro_TextMeshProUGUI *text;
+  System_String *pSVar2;
+  
+  if (__this->_termsText == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  __this_00 = TMPro_TMP_Text__get_rectTransform((TMPro_TMP_Text *)__this->_termsText);
+  if (cRam05ceaae3 == '\0') {
+    il2cpp_codegen_initialize_runtime_metadata(&UnityEngine_Vector2_TypeInfo);
+    cRam05ceaae3 = '\x01';
+  }
+  if (__this_00 == (UnityEngine_RectTransform *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  UnityEngine_RectTransform__set_anchoredPosition
+            (__this_00,UnityEngine_Vector2_TypeInfo->static_fields->zeroVector,(void *)0x0);
+  Code_Extensions_LocalizationExtensions__SetTranslation(__this->_restoreText,__this->_restoreTerm);
+  Code_Extensions_LocalizationExtensions__SetTranslation(__this->_titleText,__this->_titleTerm);
+  Code_Extensions_LocalizationExtensions__SetTranslation
+            (__this->_descriptionText,__this->_descriptionTerm);
+  Code_Extensions_LocalizationExtensions__SetTranslation
+            (__this->_continueButtonText,__this->_continueButtonTerm);
+  Code_Extensions_LocalizationExtensions__SetTranslation
+            (__this->_termsOfUseText,__this->_termsOfUseTerm);
+  Code_Extensions_LocalizationExtensions__SetTranslation
+            (__this->_privacyTextText,__this->_privacyTextTerm);
+  Code_Extensions_LocalizationExtensions__SetTranslation
+            (__this->_layoutPanelText,__this->_layoutPanelTerm);
+  text = __this->_termsText;
+  if (__this->_plansViewType == 0) {
+    pSVar2 = __this->_googlePlayTerm;
+    pSVar1 = Code_Extensions_LocalizationExtensions__GetTranslation(__this->_termsTextTerm);
+    pSVar2 = Code_Extensions_LocalizationExtensions__GetTranslation(pSVar2);
+    pSVar1 = System_String__Format(pSVar1,(System_Object *)pSVar2);
+    if (text == (TMPro_TextMeshProUGUI *)0x0) {
+                    /* WARNING: Subroutine does not return */
+      il2cpp_codegen_raise_null_reference_exception();
+    }
+    (*text->klass->vtable[0x42].methodPtr)(text,pSVar1,text->klass->vtable[0x42].method);
+  }
+  else {
+    Code_Extensions_LocalizationExtensions__SetTranslation(text,__this->_termsTextTermGoogle);
+  }
+  Code_Views_SubscriptionPopUpMainView__RebuildLayouts(__this);
+  return;
+}
+

@@ -1,0 +1,23 @@
+// RVA-to-file bytes verified; decompiled analysis, not restored C#.
+// RVA 0x4224214
+// Exception landing pads: processed.
+
+void __stdcall_softfp
+Code_Views_TimerEventHintView___Awake_b__21_1(Code_Views_TimerEventHintView *__this,void *method)
+
+{
+  RSG_Promise **p;
+  RSG_Promise *__this_00;
+  
+  p = &__this->_promise;
+  __this_00 = *p;
+  *p = (RSG_Promise *)0x0;
+  Il2CppCodeGenWriteBarrier(p);
+  if (__this_00 == (RSG_Promise *)0x0) {
+                    /* WARNING: Subroutine does not return */
+    il2cpp_codegen_raise_null_reference_exception();
+  }
+  RSG_Promise__Resolve(__this_00);
+  return;
+}
+
